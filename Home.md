@@ -1,17 +1,15 @@
 # Turok: Rage Wars Decomp
 
-This wiki documents the RageWarsDecomp project. The project reconstructs C source that rebuilds the original ROM byte for byte.
+RageWarsDecomp reconstructs C source that rebuilds the original ROM byte for byte.
 
-## Pages
+## ROM Map
 
-- [64 Bit Portability and Pointer Hazards](64-Bit-Portability-and-Pointer-Hazards)
-- [Subsystems](Subsystems)
-- [ROM Versions and Build](ROM-Versions-and-Build)
+[ROM Map](https://itsmo.me/attic/cake-unbake/nrw/) is the site map image of the ROM. It shows decompilation progress per region.
 
-## Rules
+## Guide
 
-- Source MUST match the original ROM for all five versions.
-- Contributors MUST NOT commit ROMs or build output.
-- Pages MUST be edited under `wiki/` in the repository.
-- Pages MUST stay under 150 lines and 8 KiB.
-- Pages MUST use short plain technical sentences.
+- [Subsystems](Subsystems) maps source locations to engine parts.
+- [RomVersionsAndBuild](RomVersionsAndBuild) lists the five versions, inputs, toolchain and make targets.
+- [PointerHazards](PointerHazards) catalogs original game UB and 64 bit pointer patterns.
+- [UnbakeRules](UnbakeRules) defines the four decompilation stages.
+- [DocumentationMeta](DocumentationMeta) defines how to write and maintain these pages.
