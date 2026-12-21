@@ -59,7 +59,7 @@ The decomp pages follow the anatomy of the binary, in four top level areas.
 
 ## Docblock tags
 
-Ruling 2645, CodeSourcedWikiArchitecture, makes the code the source of every module fact. A docblock is a `/** ... */` block that ends directly above its symbol.
+The code is the source of every module fact. A docblock is a `/** ... */` block that ends directly above its symbol.
 
 - `@module` names what the unit is for. The block documents no symbol.
 - `@behavior` states what a symbol does as seen from outside. Every public function and struct MUST have one.
