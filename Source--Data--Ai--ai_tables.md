@@ -1,0 +1,45 @@
+<!-- cakeunbake:generated, do not edit by hand -->
+
+[Prev](Source--Data--tsmos_setmodeoneflag) | [Up](Home) | [Next](Source--Data--Engine--breakable_motion_zeros)
+
+# ai_tables
+
+Source: `Source/Data/Ai/ai_tables.c`
+
+## Data
+
+### struct Position
+
+```c
+struct Position
+```
+
+No docblock yet.
+
+### struct TravelTarget
+
+```c
+struct TravelTarget
+```
+
+No docblock yet.
+
+### struct PlayerModelDefinition
+
+```c
+struct PlayerModelDefinition
+```
+
+No docblock yet.
+
+## Functions
+
+None.
+
+---
+
+## Related
+
+- Uses: [Include/Ai/Weapon/weapon](Include--Ai--Weapon--weapon), [weaponai](Source--Ai--weaponai)
+- Used By: none
+- Related Blobs: none

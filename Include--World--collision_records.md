@@ -1,0 +1,37 @@
+<!-- cakeunbake:generated, do not edit by hand -->
+
+[Prev](Include--World--actor_motion_event) | [Up](Home) | [Next](Source--achieve)
+
+# collision_records
+
+Source: `Include/World/collision_records.h`
+
+## Data
+
+### struct Block70
+
+```c
+struct Block70
+```
+
+No docblock yet.
+
+### struct CollisionSegmentLimit
+
+```c
+struct CollisionSegmentLimit
+```
+
+No docblock yet.
+
+## Functions
+
+None.
+
+---
+
+## Related
+
+- Uses: [types](Include--types)
+- Used By: [output](Include--Common--output), [snapshot_actor](Include--Common--snapshot_actor)
+- Related Blobs: none

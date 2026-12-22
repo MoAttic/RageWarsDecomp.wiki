@@ -1,0 +1,29 @@
+<!-- cakeunbake:generated, do not edit by hand -->
+
+[Prev](Include--Menu--optioneditstate) | [Up](Home) | [Next](Include--Menu--pak_action_prompt)
+
+# options_types
+
+Source: `Include/Menu/options_types.h`
+
+## Data
+
+### struct Shared_OptionsScreen
+
+```c
+struct Shared_OptionsScreen
+```
+
+No docblock yet.
+
+## Functions
+
+None.
+
+---
+
+## Related
+
+- Uses: [Include/Frontend/frontend](Include--Frontend--frontend), [types](Include--types)
+- Used By: [menu_options_and_results](Include--Common--menu_options_and_results), [shared_optionsscreen](Include--Common--shared_optionsscreen)
+- Related Blobs: none

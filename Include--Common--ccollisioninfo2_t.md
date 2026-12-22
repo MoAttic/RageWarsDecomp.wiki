@@ -1,0 +1,29 @@
+<!-- cakeunbake:generated, do not edit by hand -->
+
+[Prev](Include--Common--cartridgereadworker) | [Up](Home) | [Next](Include--Common--ccollisionsetup_t)
+
+# ccollisioninfo2_t
+
+Source: `Include/Common/ccollisioninfo2_t.h`
+
+## Data
+
+### struct CCollisionInfo2_t
+
+```c
+struct CCollisionInfo2_t
+```
+
+No docblock yet.
+
+## Functions
+
+None.
+
+---
+
+## Related
+
+- Uses: [types](Include--types)
+- Used By: [ccollisionsetup_t](Include--Common--ccollisionsetup_t), [motion_step](Include--Common--motion_step), [runtime_declarations](Include--Common--runtime_declarations), [shared_particleinstance](Include--Common--shared_particleinstance), [frontend_symbols](Include--frontend_symbols)
+- Related Blobs: none
