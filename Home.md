@@ -28,6 +28,7 @@
 - Actors
   - [vertex_light_and_actor_views](Include--Actors--vertex_light_and_actor_views): 7 types, 0 functions
 - Ai
+  - [early_movement](Include--Ai--early_movement): 3 types, 0 functions
   - [nav_behavior_callback_rows](Include--Ai--nav_behavior_callback_rows): 1 type, 0 functions
   - [player_updatefragtagselection](Include--Ai--player_updatefragtagselection): 3 types, 0 functions
   - [playerai_updatedelayeddamage__player](Include--Ai--playerai_updatedelayeddamage__player): 1 type, 0 functions

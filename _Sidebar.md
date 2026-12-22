@@ -23,6 +23,7 @@
   - Actors
     - [vertex_light_and_actor_views](Include--Actors--vertex_light_and_actor_views)
   - Ai
+    - [early_movement](Include--Ai--early_movement)
     - [nav_behavior_callback_rows](Include--Ai--nav_behavior_callback_rows)
     - [player_updatefragtagselection](Include--Ai--player_updatefragtagselection)
     - [playerai_updatedelayeddamage__player](Include--Ai--playerai_updatedelayeddamage__player)

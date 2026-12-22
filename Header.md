@@ -145,6 +145,14 @@ Page: [cteamselect](Source--Ai--cteamselect)
 - [cteamselect struct Shared_MenuItemRecord](Source--Ai--cteamselect#struct-shared_menuitemrecord): No docblock yet.
 - [cteamselect struct Shared_MenuItemList](Source--Ai--cteamselect#struct-shared_menuitemlist): No docblock yet.
 
+## Include/Ai/early_movement.h
+
+Page: [early_movement](Include--Ai--early_movement)
+
+- [early_movement struct EarlyMovementTargets](Include--Ai--early_movement#struct-earlymovementtargets): No docblock yet.
+- [early_movement struct EarlyMovementSettings](Include--Ai--early_movement#struct-earlymovementsettings): No docblock yet.
+- [early_movement struct EarlyMovementRow](Include--Ai--early_movement#struct-earlymovementrow): No docblock yet.
+
 ## Include/Ai/nav_behavior_callback_rows.h
 
 Page: [nav_behavior_callback_rows](Include--Ai--nav_behavior_callback_rows)
