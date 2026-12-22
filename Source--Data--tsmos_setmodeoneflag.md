@@ -24,6 +24,6 @@ None.
 
 ## Related
 
-- Uses: [effectcontribution](Include--Common--effectcontribution)
+- Uses: [effectcontribution](Include--Common--effectcontribution), [ribbon_blend_resource_data](Include--Data--Ui--ribbon_blend_resource_data)
 - Used By: none
 - Related Blobs: none
