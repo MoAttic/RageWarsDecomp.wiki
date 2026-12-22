@@ -41,5 +41,5 @@ None.
 ## Related
 
 - Uses: [types](Include--types)
-- Used By: [runtime_declarations](Include--Common--runtime_declarations)
+- Used By: [runtime_declarations](Include--Common--runtime_declarations), [weapon_state_tables](Include--WeaponStateTables--weapon_state_tables)
 - Related Blobs: none
