@@ -304,6 +304,6 @@ Store two values in the paired global words.
 
 ## Related
 
-- Uses: [resmgr_string_memory](Include--Resmgr--resmgr_string_memory), [stdarg](Include--stdarg)
+- Uses: [resmgr_string_memory](Include--Resmgr--resmgr_string_memory), [engine_data_source](Include--System--engine_data_source), [stdarg](Include--stdarg)
 - Used By: none
 - Related Blobs: none

@@ -2538,9 +2538,7 @@ Page: [rest_source_records](Include--Data--rest_source_records)
 - [rest_source_records struct RestlightVolumeConeDistanceLookupLayout311](Include--Data--rest_source_records#struct-restlightvolumeconedistancelookuplayout311): No docblock yet.
 - [rest_source_records struct RestlightVolumeConeDistanceLookupLayout312](Include--Data--rest_source_records#struct-restlightvolumeconedistancelookuplayout312): No docblock yet.
 - [rest_source_records struct RestAudioFourByteDoubleConstant](Include--Data--rest_source_records#struct-restaudiofourbytedoubleconstant): No docblock yet.
-- [rest_source_records struct PlayerMovementTuningAndLookupUsRev1Layout](Include--Data--rest_source_records#struct-playermovementtuningandlookupusrev1layout): No docblock yet.
 - [rest_source_records struct RewardItemTierPairsUsRev1Layout](Include--Data--rest_source_records#struct-rewarditemtierpairsusrev1layout): No docblock yet.
-- [rest_source_records struct DecodeEncodedWordsBlock1Layout](Include--Data--rest_source_records#struct-decodeencodedwordsblock1layout): No docblock yet.
 - [rest_source_records struct LoadoutEquipmentItemsUsRev1Layout](Include--Data--rest_source_records#struct-loadoutequipmentitemsusrev1layout): No docblock yet.
 - [rest_source_records struct LoadoutWeaponItemsLayout](Include--Data--rest_source_records#struct-loadoutweaponitemslayout): No docblock yet.
 - [rest_source_records struct LoadoutAbilitiesItemsUsRev1Layout](Include--Data--rest_source_records#struct-loadoutabilitiesitemsusrev1layout): No docblock yet.
@@ -2572,21 +2570,13 @@ Page: [rest_source_records](Include--Data--rest_source_records)
 - [rest_source_records struct SmackFormatTableLayoutC](Include--Data--rest_source_records#struct-smackformattablelayoutc): No docblock yet.
 - [rest_source_records struct SmackFormatTableLayoutD](Include--Data--rest_source_records#struct-smackformattablelayoutd): No docblock yet.
 - [rest_source_records struct SmackFormatTableAltLayout](Include--Data--rest_source_records#struct-smackformattablealtlayout): No docblock yet.
-- [rest_source_records struct XplusNextrandomintegerEncodedWordsLayout](Include--Data--rest_source_records#struct-xplusnextrandomintegerencodedwordslayout): No docblock yet.
-- [rest_source_records struct XplusSeedRandomGeneratorWordsDeLayout](Include--Data--rest_source_records#struct-xplusseedrandomgeneratorwordsdelayout): No docblock yet.
 - [rest_source_records struct XPlusWritableWords_us_rev1Layout](Include--Data--rest_source_records#struct-xpluswritablewords_us_rev1layout): No docblock yet.
-- [rest_source_records struct XPlusWritableWords_usLayout](Include--Data--rest_source_records#struct-xpluswritablewords_uslayout): No docblock yet.
 - [rest_source_records struct MaterialPlusModeConstantsUsRev1Layout](Include--Data--rest_source_records#struct-materialplusmodeconstantsusrev1layout): No docblock yet.
-- [rest_source_records struct RestConstantsData](Include--Data--rest_source_records#struct-restconstantsdata): No docblock yet.
-- [rest_source_records struct ConstantsEncodedWordsBlock1Layout](Include--Data--rest_source_records#struct-constantsencodedwordsblock1layout): No docblock yet.
 - [rest_source_records struct PlayerActionStateRecord](Include--Data--rest_source_records#struct-playeractionstaterecord): No docblock yet.
 - [rest_source_records struct PlayerActionStateTableWordsUsLayout](Include--Data--rest_source_records#struct-playeractionstatetablewordsuslayout): No docblock yet.
 - [rest_source_records struct SceneEffectTuningUsRev1Layout](Include--Data--rest_source_records#struct-sceneeffecttuningusrev1layout): No docblock yet.
 - [rest_source_records struct SceneEffectLookupWordsEuEncodedHalfwordsLayout](Include--Data--rest_source_records#struct-sceneeffectlookupwordseuencodedhalfwordslayout): No docblock yet.
-- [rest_source_records struct SceneEffectTuningDeLayout](Include--Data--rest_source_records#struct-sceneeffecttuningdelayout): No docblock yet.
 - [rest_source_records struct GeometryDrawResourceModelWritableWords_euLayout](Include--Data--rest_source_records#struct-geometrydrawresourcemodelwritablewords_eulayout): No docblock yet.
-- [rest_source_records struct GeometryDrawresourcemodelEncodedWordsBlock2Layout](Include--Data--rest_source_records#struct-geometrydrawresourcemodelencodedwordsblock2layout): No docblock yet.
-- [rest_source_records struct GeometryDrawresourcemodelEncodedWordsLayout](Include--Data--rest_source_records#struct-geometrydrawresourcemodelencodedwordslayout): No docblock yet.
 - [rest_source_records struct ResourceModelColorMasksLayout](Include--Data--rest_source_records#struct-resourcemodelcolormaskslayout): No docblock yet.
 - [rest_source_records struct VideoScaleUnsignedBias_StorageWordsLayout](Include--Data--rest_source_records#struct-videoscaleunsignedbias_storagewordslayout): No docblock yet.
 - [rest_source_records struct PlayerControllerStateAndTuningWordsUsLayout](Include--Data--rest_source_records#struct-playercontrollerstateandtuningwordsuslayout): No docblock yet.
@@ -2663,7 +2653,6 @@ Page: [rest_source_records](Include--Data--rest_source_records)
 - [rest_source_records struct KeyboardKeyLabelWordsLayout](Include--Data--rest_source_records#struct-keyboardkeylabelwordslayout): No docblock yet.
 - [rest_source_records struct OverlayOneCFloatConstantWordsLayout](Include--Data--rest_source_records#struct-overlayonecfloatconstantwordslayout): No docblock yet.
 - [rest_source_records struct EventHandlerAddressTable_euLayout](Include--Data--rest_source_records#struct-eventhandleraddresstable_eulayout): No docblock yet.
-- [rest_source_records struct SndplayerEncodedWordsLayout](Include--Data--rest_source_records#struct-sndplayerencodedwordslayout): No docblock yet.
 - [rest_source_records struct CharacterPreviewRecordWordsUsLayout](Include--Data--rest_source_records#struct-characterpreviewrecordwordsuslayout): No docblock yet.
 - [rest_source_records struct BossActivTextLayout](Include--Data--rest_source_records#struct-bossactivtextlayout): No docblock yet.
 - [rest_source_records struct ScenariosetupHidearenacataloguewidgetsEncodedWordsLayout866](Include--Data--rest_source_records#struct-scenariosetuphidearenacataloguewidgetsencodedwordslayout866): No docblock yet.
@@ -4006,7 +3995,6 @@ Page: [engine_data_source](Include--System--engine_data_source)
 - [engine_data_source struct EngineRenderState](Include--System--engine_data_source#struct-enginerenderstate): No docblock yet.
 - [engine_data_source struct EnginePreviewRenderState](Include--System--engine_data_source#struct-enginepreviewrenderstate): No docblock yet.
 - [engine_data_source struct EngineGeometryState](Include--System--engine_data_source#struct-enginegeometrystate): No docblock yet.
-- [engine_data_source struct EngineRuntimeIoState](Include--System--engine_data_source#struct-engineruntimeiostate): No docblock yet.
 - [engine_data_source struct EngineStdioCarriageReturn](Include--System--engine_data_source#struct-enginestdiocarriagereturn): No docblock yet.
 - [engine_data_source struct EngineMenuModelDefinition](Include--System--engine_data_source#struct-enginemenumodeldefinition): No docblock yet.
 

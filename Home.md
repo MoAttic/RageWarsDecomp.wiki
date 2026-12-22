@@ -261,7 +261,7 @@
 - Data
   - [g_unlockgatedlistscreen](Include--Data--g_unlockgatedlistscreen): 1 type, 0 functions
   - [initialized_runtime_buffers](Include--Data--initialized_runtime_buffers): 2 types, 0 functions
-  - [rest_source_records](Include--Data--rest_source_records): 197 types, 0 functions
+  - [rest_source_records](Include--Data--rest_source_records): 186 types, 0 functions
   - [rom_callback_word](Include--Data--rom_callback_word): 1 type, 0 functions
   - [sn_link_records](Include--Data--sn_link_records): 12 types, 0 functions
   - [totals_panels](Include--Data--totals_panels): 5 types, 0 functions
@@ -415,7 +415,7 @@
   - [player_movement_scalar_view](Include--Sound--player_movement_scalar_view): 1 type, 0 functions
 - System
   - [contact_effect](Include--System--contact_effect): 1 type, 0 functions
-  - [engine_data_source](Include--System--engine_data_source): 9 types, 0 functions
+  - [engine_data_source](Include--System--engine_data_source): 8 types, 0 functions
   - [polytrak2_decodescalarsamples_data](Include--System--polytrak2_decodescalarsamples_data): 10 types, 0 functions
   - [timed_effect_and_item_menu_views](Include--System--timed_effect_and_item_menu_views): 2 types, 0 functions
 - Texture

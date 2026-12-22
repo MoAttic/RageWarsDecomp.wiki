@@ -320,26 +320,10 @@ struct RestAudioFourByteDoubleConstant (typedef __attribute__)
 
 No docblock yet.
 
-### struct PlayerMovementTuningAndLookupUsRev1Layout
-
-```c
-struct PlayerMovementTuningAndLookupUsRev1Layout
-```
-
-No docblock yet.
-
 ### struct RewardItemTierPairsUsRev1Layout
 
 ```c
 struct RewardItemTierPairsUsRev1Layout
-```
-
-No docblock yet.
-
-### struct DecodeEncodedWordsBlock1Layout
-
-```c
-struct DecodeEncodedWordsBlock1Layout
 ```
 
 No docblock yet.
@@ -592,22 +576,6 @@ struct SmackFormatTableAltLayout
 
 No docblock yet.
 
-### struct XplusNextrandomintegerEncodedWordsLayout
-
-```c
-struct XplusNextrandomintegerEncodedWordsLayout
-```
-
-No docblock yet.
-
-### struct XplusSeedRandomGeneratorWordsDeLayout
-
-```c
-struct XplusSeedRandomGeneratorWordsDeLayout
-```
-
-No docblock yet.
-
 ### struct XPlusWritableWords_us_rev1Layout
 
 ```c
@@ -616,34 +584,10 @@ struct XPlusWritableWords_us_rev1Layout
 
 No docblock yet.
 
-### struct XPlusWritableWords_usLayout
-
-```c
-struct XPlusWritableWords_usLayout
-```
-
-No docblock yet.
-
 ### struct MaterialPlusModeConstantsUsRev1Layout
 
 ```c
 struct MaterialPlusModeConstantsUsRev1Layout
-```
-
-No docblock yet.
-
-### struct RestConstantsData
-
-```c
-struct RestConstantsData
-```
-
-No docblock yet.
-
-### struct ConstantsEncodedWordsBlock1Layout
-
-```c
-struct ConstantsEncodedWordsBlock1Layout
 ```
 
 No docblock yet.
@@ -680,34 +624,10 @@ struct SceneEffectLookupWordsEuEncodedHalfwordsLayout
 
 No docblock yet.
 
-### struct SceneEffectTuningDeLayout
-
-```c
-struct SceneEffectTuningDeLayout
-```
-
-No docblock yet.
-
 ### struct GeometryDrawResourceModelWritableWords_euLayout
 
 ```c
 struct GeometryDrawResourceModelWritableWords_euLayout
-```
-
-No docblock yet.
-
-### struct GeometryDrawresourcemodelEncodedWordsBlock2Layout
-
-```c
-struct GeometryDrawresourcemodelEncodedWordsBlock2Layout
-```
-
-No docblock yet.
-
-### struct GeometryDrawresourcemodelEncodedWordsLayout
-
-```c
-struct GeometryDrawresourcemodelEncodedWordsLayout
 ```
 
 No docblock yet.
@@ -1320,14 +1240,6 @@ struct EventHandlerAddressTable_euLayout
 
 No docblock yet.
 
-### struct SndplayerEncodedWordsLayout
-
-```c
-struct SndplayerEncodedWordsLayout
-```
-
-No docblock yet.
-
 ### struct CharacterPreviewRecordWordsUsLayout
 
 ```c
@@ -1592,6 +1504,6 @@ None.
 
 ## Related
 
-- Uses: [event_handler_record](Include--Data--Ui--event_handler_record), [rom_callback_word](Include--Data--rom_callback_word), [debug_memory](Include--Io--debug_memory), [weapon_state_tables](Include--WeaponStateTables--weapon_state_tables), [types](Include--types)
+- Uses: [event_handler_record](Include--Data--Ui--event_handler_record), [rom_callback_word](Include--Data--rom_callback_word), [weapon_state_tables](Include--WeaponStateTables--weapon_state_tables), [types](Include--types)
 - Used By: [decode](Include--Data--Decode--decode), [lighting](Source--Engine--lighting), [x_plus](Source--Ui--XFiles--x_plus)
 - Related Blobs: none

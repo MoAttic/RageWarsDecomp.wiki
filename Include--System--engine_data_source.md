@@ -56,14 +56,6 @@ struct EngineGeometryState
 
 No docblock yet.
 
-### struct EngineRuntimeIoState
-
-```c
-struct EngineRuntimeIoState
-```
-
-No docblock yet.
-
 ### struct EngineStdioCarriageReturn
 
 ```c
@@ -89,5 +81,5 @@ None.
 ## Related
 
 - Uses: [memory_stream_buffer](Include--Common--memory_stream_buffer), [types](Include--types)
-- Used By: [channel](Source--Engine--Audio--channel), [geometry](Source--Engine--geometry), [Source/Engine/scene](Source--Engine--scene), [Source/Engine/session](Source--Engine--session), [N64_Eng](Source--Ui--Quag--N64_Eng)
+- Used By: [channel](Source--Engine--Audio--channel), [geometry](Source--Engine--geometry), [Source/Engine/scene](Source--Engine--scene), [Source/Engine/session](Source--Engine--session), [N64_Eng](Source--Ui--Quag--N64_Eng), [x_stdio](Source--Ui--XFiles--x_stdio)
 - Related Blobs: none
