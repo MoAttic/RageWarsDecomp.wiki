@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Source--Ovlgame--scene) | [Up](Home) | [Next](Source--Ui--smos)
+[Prev](Source--Pickup--early_definitions) | [Up](Home) | [Next](Source--Ui--smos)
 
 # n64eng
 

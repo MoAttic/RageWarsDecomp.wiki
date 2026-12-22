@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Source--Ovlgame--player) | [Up](Home) | [Next](Source--Ui--n64eng)
+[Prev](Source--Ovlgame--player) | [Up](Home) | [Next](Source--Pickup--early_definitions)
 
 # scene
 

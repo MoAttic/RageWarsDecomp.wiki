@@ -569,7 +569,7 @@
     - [T2SoundElement](Source--Engine--Audio--T2SoundElement): 0 types, 32 functions
     - [audioworld](Source--Engine--Audio--audioworld): 6 types, 73 functions
     - [audqueue](Source--Engine--Audio--audqueue): 0 types, 1 function
-    - [channel](Source--Engine--Audio--channel): 17 types, 60 functions
+    - [channel](Source--Engine--Audio--channel): 16 types, 60 functions
     - [decoder](Source--Engine--Audio--decoder): 1 type, 25 functions
     - [sequencer](Source--Engine--Audio--sequencer): 4 types, 13 functions
     - [soundinfo](Source--Engine--Audio--soundinfo): 0 types, 14 functions
@@ -704,6 +704,8 @@
   - [dynlight](Source--Ovlgame--dynlight): 0 types, 1 function
   - [player](Source--Ovlgame--player): 2 types, 15 functions
   - [scene](Source--Ovlgame--scene): 2 types, 24 functions
+- Pickup
+  - [early_definitions](Source--Pickup--early_definitions): 3 types, 0 functions
 - Ui
   - [n64eng](Source--Ui--n64eng): 0 types, 3 functions
   - [smos](Source--Ui--smos): 0 types, 3 functions

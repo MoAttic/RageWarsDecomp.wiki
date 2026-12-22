@@ -697,6 +697,8 @@
     - [dynlight](Source--Ovlgame--dynlight)
     - [player](Source--Ovlgame--player)
     - [scene](Source--Ovlgame--scene)
+  - Pickup
+    - [early_definitions](Source--Pickup--early_definitions)
   - Ui
     - [n64eng](Source--Ui--n64eng)
     - [smos](Source--Ui--smos)
