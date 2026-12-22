@@ -453,6 +453,7 @@
   - Ai
     - [cbarrel](Source--Ai--cbarrel)
     - [cteamselect](Source--Ai--cteamselect)
+    - [early_actor_states](Source--Ai--early_actor_states)
     - [nav](Source--Ai--nav)
     - [player](Source--Ai--player)
     - [player_updateplayercamera](Source--Ai--player_updateplayercamera)

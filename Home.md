@@ -460,6 +460,7 @@
 - Ai
   - [cbarrel](Source--Ai--cbarrel): 11 types, 38 functions
   - [cteamselect](Source--Ai--cteamselect): 11 types, 21 functions
+  - [early_actor_states](Source--Ai--early_actor_states): 1 type, 0 functions
   - [nav](Source--Ai--nav): 0 types, 76 functions
   - [player](Source--Ai--player): 3 types, 204 functions
   - [player_updateplayercamera](Source--Ai--player_updateplayercamera): 3 types, 17 functions
