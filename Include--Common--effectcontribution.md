@@ -57,5 +57,5 @@ None.
 ## Related
 
 - Uses: [aiprofile](Include--Common--aiprofile), [hud_effects](Include--Common--hud_effects), [sharedplayer](Include--Common--sharedplayer), [small_records](Include--Common--small_records), [vector4f](Include--Common--vector4f), [types](Include--types)
-- Used By: [animation_frame_and_ribbon_views](Include--Render--animation_frame_and_ribbon_views), [tsmos_setmodeoneflag](Source--Data--tsmos_setmodeoneflag), [geometry](Source--Engine--geometry), [fx](Source--fx), [ovlgame](Source--ovlgame)
+- Used By: [animation_frame_and_ribbon_views](Include--Render--animation_frame_and_ribbon_views), [linktables](Source--Data--Overlays--Actor--linktables), [tsmos_setmodeoneflag](Source--Data--tsmos_setmodeoneflag), [geometry](Source--Engine--geometry), [fx](Source--fx), [ovlgame](Source--ovlgame)
 - Related Blobs: none
