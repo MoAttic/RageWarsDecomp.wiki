@@ -531,6 +531,7 @@
   - [control](Source--Engine--control): 12 types, 51 functions
   - [curve](Source--Engine--curve): 0 types, 5 functions
   - [defs](Source--Engine--defs): 1 type, 21 functions
+  - [early_math_literals](Source--Engine--early_math_literals): 1 type, 0 functions
   - [events](Source--Engine--events): 27 types, 27 functions
   - [gdynlight](Source--Engine--gdynlight): 0 types, 6 functions
   - [geometry](Source--Engine--geometry): 3 types, 19 functions

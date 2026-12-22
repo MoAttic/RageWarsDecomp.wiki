@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Source--Engine--defs) | [Up](Home) | [Next](Source--Engine--gdynlight)
+[Prev](Source--Engine--early_math_literals) | [Up](Home) | [Next](Source--Engine--gdynlight)
 
 # events
 

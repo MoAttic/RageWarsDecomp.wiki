@@ -524,6 +524,7 @@
     - [control](Source--Engine--control)
     - [curve](Source--Engine--curve)
     - [defs](Source--Engine--defs)
+    - [early_math_literals](Source--Engine--early_math_literals)
     - [events](Source--Engine--events)
     - [gdynlight](Source--Engine--gdynlight)
     - [geometry](Source--Engine--geometry)
