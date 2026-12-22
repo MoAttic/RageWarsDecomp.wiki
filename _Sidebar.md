@@ -581,6 +581,8 @@
       - [insthdr](Source--Engine--Instance--insthdr)
       - [simpinst](Source--Engine--Instance--simpinst)
       - [statinst](Source--Engine--Instance--statinst)
+    - Ppdecom
+      - [early_register_tables](Source--Engine--Ppdecom--early_register_tables)
     - Unicol
       - [PLTFMCOL](Source--Engine--Unicol--PLTFMCOL)
       - [accepts](Source--Engine--Unicol--accepts)
