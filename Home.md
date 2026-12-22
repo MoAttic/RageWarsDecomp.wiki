@@ -260,7 +260,7 @@
 - Data
   - [g_unlockgatedlistscreen](Include--Data--g_unlockgatedlistscreen): 1 type, 0 functions
   - [initialized_runtime_buffers](Include--Data--initialized_runtime_buffers): 2 types, 0 functions
-  - [rest_source_records](Include--Data--rest_source_records): 288 types, 0 functions
+  - [rest_source_records](Include--Data--rest_source_records): 284 types, 0 functions
   - [rom_callback_word](Include--Data--rom_callback_word): 1 type, 0 functions
   - [totals_panels](Include--Data--totals_panels): 5 types, 0 functions
   - CharacterPreview
@@ -503,7 +503,7 @@
   - [particle_quad_render_setup](Source--Data--particle_quad_render_setup): 2 types, 0 functions
   - [selection_message_stage](Source--Data--selection_message_stage): 1 type, 0 functions
   - [sky_postscaledscreenmessage_encoded_words](Source--Data--sky_postscaledscreenmessage_encoded_words): 1 type, 0 functions
-  - [tsmos_setmodeoneflag](Source--Data--tsmos_setmodeoneflag): 1 type, 0 functions
+  - [tsmos_setmodeoneflag](Source--Data--tsmos_setmodeoneflag): 2 types, 0 functions
   - Ai
     - [ai_tables](Source--Data--Ai--ai_tables): 3 types, 0 functions
   - Engine
