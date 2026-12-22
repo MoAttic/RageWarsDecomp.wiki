@@ -218,7 +218,7 @@
   - [round_state_variants](Include--Common--round_state_variants): 0 types, 8 functions
   - [route_chase_records](Include--Common--route_chase_records): 4 types, 0 functions
   - [route_cursor](Include--Common--route_cursor): 1 type, 0 functions
-  - [runtime_declarations](Include--Common--runtime_declarations): 84 types, 0 functions
+  - [runtime_declarations](Include--Common--runtime_declarations): 85 types, 0 functions
   - [scene_switch](Include--Common--scene_switch): 4 types, 0 functions
   - [selectionscreenstate](Include--Common--selectionscreenstate): 6 types, 0 functions
   - [self](Include--Common--self): 7 types, 0 functions
@@ -293,7 +293,7 @@
 - Frontend
   - [archivedata](Include--Frontend--archivedata): 8 types, 0 functions
   - [frontend](Include--Frontend--frontend): 20 types, 0 functions
-  - [frontend_address_symbols](Include--Frontend--frontend_address_symbols): 2 types, 0 functions
+  - [frontend_address_symbols](Include--Frontend--frontend_address_symbols): 3 types, 0 functions
   - [frontend_dispatchplayercountevent](Include--Frontend--frontend_dispatchplayercountevent): 1 type, 0 functions
   - [frontend_drawmodelpreview](Include--Frontend--frontend_drawmodelpreview): 3 types, 0 functions
   - [game_options_labels](Include--Frontend--game_options_labels): 0 types, 1 function
