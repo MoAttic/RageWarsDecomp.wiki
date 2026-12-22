@@ -712,14 +712,6 @@ struct ConstantsEncodedWordsBlock21Layout
 
 No docblock yet.
 
-### struct ConstantsEncodedWordsBlock7Layout
-
-```c
-struct ConstantsEncodedWordsBlock7Layout
-```
-
-No docblock yet.
-
 ### struct ConstantsEncodedWordsBlock9Layout
 
 ```c
@@ -1360,14 +1352,6 @@ struct RestsmpEventHandlerTablesLayout881
 
 No docblock yet.
 
-### struct RestTrigConstantPool3
-
-```c
-struct RestTrigConstantPool3 (typedef __attribute__)
-```
-
-No docblock yet.
-
 ### struct RestDecimalPowersPool5
 
 ```c
@@ -1396,22 +1380,6 @@ No docblock yet.
 
 ```c
 struct RestDecimalPowersPool621
-```
-
-No docblock yet.
-
-### struct RestTrigConstantPool624
-
-```c
-struct RestTrigConstantPool624 (typedef __attribute__)
-```
-
-No docblock yet.
-
-### struct RestTrigConstantPool790
-
-```c
-struct RestTrigConstantPool790 (typedef __attribute__)
 ```
 
 No docblock yet.
@@ -1484,14 +1452,6 @@ No docblock yet.
 
 ```c
 struct DebugColorThicknessLabels
-```
-
-No docblock yet.
-
-### struct WeaponSlotPresentationRow
-
-```c
-struct WeaponSlotPresentationRow
 ```
 
 No docblock yet.

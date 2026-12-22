@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Source--Data--Overlays--Controller--resources) | [Up](Home) | [Next](Source--Engine--animpool)
+[Prev](Source--Data--Overlays--Weaponslot--constants) | [Up](Home) | [Next](Source--Engine--animpool)
 
 # actor_state_bits
 

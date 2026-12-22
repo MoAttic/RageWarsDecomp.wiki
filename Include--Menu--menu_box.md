@@ -25,5 +25,5 @@ None.
 ## Related
 
 - Uses: [types](Include--types)
-- Used By: [constants](Source--Data--Frontend--J--constants), [Source/Menu/pak](Source--Menu--pak)
+- Used By: [Source/Data/Frontend/J/constants](Source--Data--Frontend--J--constants), [Source/Menu/pak](Source--Menu--pak)
 - Related Blobs: none

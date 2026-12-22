@@ -25,5 +25,5 @@ None.
 ## Related
 
 - Uses: [weapon_fire_state_table](Include--Data--WeaponCallbacks--weapon_fire_state_table)
-- Used By: [rest_source_records](Include--Data--rest_source_records)
+- Used By: [rest_source_records](Include--Data--rest_source_records), [Source/Data/Overlays/Weaponslot/constants](Source--Data--Overlays--Weaponslot--constants)
 - Related Blobs: none

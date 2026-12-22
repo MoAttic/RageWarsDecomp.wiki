@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Data--CharacterPreview--character_preview) | [Up](Home) | [Next](Include--Data--Overlays--Weaponslot--weapon_slot_block)
+[Prev](Include--Data--CharacterPreview--character_preview) | [Up](Home) | [Next](Include--Data--Ui--event_handler_record)
 
 # decode
 

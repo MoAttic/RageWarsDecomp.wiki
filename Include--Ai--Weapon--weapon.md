@@ -25,5 +25,5 @@ None.
 ## Related
 
 - Uses: [small_records](Include--Common--small_records), [types](Include--types)
-- Used By: [cteamselect](Source--Ai--cteamselect), [nav](Source--Ai--nav), [Source/Ai/player](Source--Ai--player), [player_updateplayercamera](Source--Ai--player_updateplayercamera), [playerai](Source--Ai--playerai), [Source/Ai/weapon](Source--Ai--weapon), [weaponai](Source--Ai--weaponai), [ai_tables](Source--Data--Ai--ai_tables), [ai](Source--ai)
+- Used By: [cteamselect](Source--Ai--cteamselect), [nav](Source--Ai--nav), [Source/Ai/player](Source--Ai--player), [player_updateplayercamera](Source--Ai--player_updateplayercamera), [playerai](Source--Ai--playerai), [Source/Ai/weapon](Source--Ai--weapon), [weaponai](Source--Ai--weaponai), [ai_tables](Source--Data--Ai--ai_tables), [Source/Data/Overlays/Weaponslot/constants](Source--Data--Overlays--Weaponslot--constants), [ai](Source--ai)
 - Related Blobs: none

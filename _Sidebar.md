@@ -264,9 +264,6 @@
       - [character_preview](Include--Data--CharacterPreview--character_preview)
     - Decode
       - [decode](Include--Data--Decode--decode)
-    - Overlays
-      - Weaponslot
-        - [weapon_slot_block](Include--Data--Overlays--Weaponslot--weapon_slot_block)
     - Ui
       - [event_handler_record](Include--Data--Ui--event_handler_record)
       - [numeric_widget_event_table](Include--Data--Ui--numeric_widget_event_table)
@@ -518,6 +515,8 @@
         - [linktables](Source--Data--Overlays--Actor--linktables)
       - Controller
         - [resources](Source--Data--Overlays--Controller--resources)
+      - Weaponslot
+        - [constants](Source--Data--Overlays--Weaponslot--constants)
   - Engine
     - [actor_state_bits](Source--Engine--actor_state_bits)
     - [animpool](Source--Engine--animpool)
