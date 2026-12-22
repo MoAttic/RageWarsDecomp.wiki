@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Data--rom_callback_word) | [Up](Home) | [Next](Include--Data--CharacterPreview--character_preview)
+[Prev](Include--Data--sn_link_records) | [Up](Home) | [Next](Include--Data--CharacterPreview--character_preview)
 
 # totals_panels
 

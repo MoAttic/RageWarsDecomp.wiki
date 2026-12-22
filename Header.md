@@ -2665,8 +2665,6 @@ Page: [rest_source_records](Include--Data--rest_source_records)
 - [rest_source_records struct ResourceModelColorMasksLayout](Include--Data--rest_source_records#struct-resourcemodelcolormaskslayout): No docblock yet.
 - [rest_source_records struct VideoScaleUnsignedBias_StorageWordsLayout](Include--Data--rest_source_records#struct-videoscaleunsignedbias_storagewordslayout): No docblock yet.
 - [rest_source_records struct PlayerControllerStateAndTuningWordsUsLayout](Include--Data--rest_source_records#struct-playercontrollerstateandtuningwordsuslayout): No docblock yet.
-- [rest_source_records struct PlayerControllerStateHeaderUsRev1Layout](Include--Data--rest_source_records#struct-playercontrollerstateheaderusrev1layout): No docblock yet.
-- [rest_source_records struct PlayerControllerStateHeaderAlternateUsRev1Layout](Include--Data--rest_source_records#struct-playercontrollerstateheaderalternateusrev1layout): No docblock yet.
 - [rest_source_records struct WeaponControllerAndMovementTuningUsRev1Layout](Include--Data--rest_source_records#struct-weaponcontrollerandmovementtuningusrev1layout): No docblock yet.
 - [rest_source_records struct ConstantsEncodedWordsBlock11Layout](Include--Data--rest_source_records#struct-constantsencodedwordsblock11layout): No docblock yet.
 - [rest_source_records struct ConstantsEncodedWordsBlock13Layout](Include--Data--rest_source_records#struct-constantsencodedwordsblock13layout): No docblock yet.
@@ -2767,8 +2765,6 @@ Page: [rest_source_records](Include--Data--rest_source_records)
 - [rest_source_records struct RestTrigConstantPool3](Include--Data--rest_source_records#struct-resttrigconstantpool3): No docblock yet.
 - [rest_source_records struct RestDecimalPowersPool5](Include--Data--rest_source_records#struct-restdecimalpowerspool5): No docblock yet.
 - [rest_source_records struct PlayerPoolInitWords](Include--Data--rest_source_records#struct-playerpoolinitwords): No docblock yet.
-- [rest_source_records struct PlayerControllerStateThirteenWords](Include--Data--rest_source_records#struct-playercontrollerstatethirteenwords): No docblock yet.
-- [rest_source_records struct PlayerControllerStateEndWords](Include--Data--rest_source_records#struct-playercontrollerstateendwords): No docblock yet.
 - [rest_source_records struct RestBytes2](Include--Data--rest_source_records#struct-restbytes2): No docblock yet.
 - [rest_source_records struct RestDecimalPowersPool621](Include--Data--rest_source_records#struct-restdecimalpowerspool621): No docblock yet.
 - [rest_source_records struct RestTrigConstantPool624](Include--Data--rest_source_records#struct-resttrigconstantpool624): No docblock yet.
@@ -2789,6 +2785,23 @@ Page: [rest_source_records](Include--Data--rest_source_records)
 Page: [rom_callback_word](Include--Data--rom_callback_word)
 
 - [rom_callback_word struct RomCallbackWord](Include--Data--rom_callback_word#struct-romcallbackword): No docblock yet.
+
+## Include/Data/sn_link_records.h
+
+Page: [sn_link_records](Include--Data--sn_link_records)
+
+- [sn_link_records struct SnLinkMark](Include--Data--sn_link_records#struct-snlinkmark): No docblock yet.
+- [sn_link_records struct SnLinkDelta](Include--Data--sn_link_records#struct-snlinkdelta): No docblock yet.
+- [sn_link_records struct SnLinkLine](Include--Data--sn_link_records#struct-snlinkline): No docblock yet.
+- [sn_link_records struct SnLinkFileLine](Include--Data--sn_link_records#struct-snlinkfileline): No docblock yet.
+- [sn_link_records struct SnLinkSection](Include--Data--sn_link_records#struct-snlinksection): No docblock yet.
+- [sn_link_records struct SnLinkCode](Include--Data--sn_link_records#struct-snlinkcode): No docblock yet.
+- [sn_link_records struct SnLinkRelocation](Include--Data--sn_link_records#struct-snlinkrelocation): No docblock yet.
+- [sn_link_records struct SnLinkReference](Include--Data--sn_link_records#struct-snlinkreference): No docblock yet.
+- [sn_link_records struct SnLinkConstant](Include--Data--sn_link_records#struct-snlinkconstant): No docblock yet.
+- [sn_link_records struct SnLinkPatch](Include--Data--sn_link_records#struct-snlinkpatch): No docblock yet.
+- [sn_link_records struct SnLinkSectionOffset](Include--Data--sn_link_records#struct-snlinksectionoffset): No docblock yet.
+- [sn_link_records struct SnLinkSymbolOffset](Include--Data--sn_link_records#struct-snlinksymboloffset): No docblock yet.
 
 ## Include/Data/totals_panels.h
 

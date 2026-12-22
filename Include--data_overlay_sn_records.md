@@ -33,5 +33,5 @@ None.
 ## Related
 
 - Uses: [types](Include--types)
-- Used By: [pakinterfacescreen](Source--Ui--Tsmos--Screens--pakinterfacescreen)
+- Used By: [sn_link_records](Include--Data--sn_link_records), [pakinterfacescreen](Source--Ui--Tsmos--Screens--pakinterfacescreen)
 - Related Blobs: none

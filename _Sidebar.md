@@ -258,6 +258,7 @@
     - [initialized_runtime_buffers](Include--Data--initialized_runtime_buffers)
     - [rest_source_records](Include--Data--rest_source_records)
     - [rom_callback_word](Include--Data--rom_callback_word)
+    - [sn_link_records](Include--Data--sn_link_records)
     - [totals_panels](Include--Data--totals_panels)
     - CharacterPreview
       - [character_preview](Include--Data--CharacterPreview--character_preview)
