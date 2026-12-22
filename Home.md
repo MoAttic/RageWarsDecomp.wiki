@@ -261,7 +261,7 @@
 - Data
   - [g_unlockgatedlistscreen](Include--Data--g_unlockgatedlistscreen): 1 type, 0 functions
   - [initialized_runtime_buffers](Include--Data--initialized_runtime_buffers): 2 types, 0 functions
-  - [rest_source_records](Include--Data--rest_source_records): 181 types, 0 functions
+  - [rest_source_records](Include--Data--rest_source_records): 180 types, 0 functions
   - [rom_callback_word](Include--Data--rom_callback_word): 1 type, 0 functions
   - [sn_link_records](Include--Data--sn_link_records): 12 types, 0 functions
   - [totals_panels](Include--Data--totals_panels): 5 types, 0 functions
@@ -359,6 +359,7 @@
   - [widget_records](Include--Menu--widget_records): 7 types, 0 functions
   - Build
     - [definition_data](Include--Menu--Build--definition_data): 3 types, 0 functions
+    - [earlier_menu](Include--Menu--Build--earlier_menu): 4 types, 0 functions
   - Items
     - [game_and_player_options](Include--Menu--Items--game_and_player_options): 2 types, 1 function
     - Batch
@@ -458,6 +459,7 @@
 - Ai
   - [cbarrel](Source--Ai--cbarrel): 11 types, 38 functions
   - [cteamselect](Source--Ai--cteamselect): 11 types, 21 functions
+  - [earlier_weapon_requirements](Source--Ai--earlier_weapon_requirements): 2 types, 0 functions
   - [early_actor_states](Source--Ai--early_actor_states): 1 type, 0 functions
   - [nav](Source--Ai--nav): 0 types, 76 functions
   - [player](Source--Ai--player): 3 types, 204 functions
@@ -532,6 +534,7 @@
   - [control](Source--Engine--control): 12 types, 51 functions
   - [curve](Source--Engine--curve): 0 types, 5 functions
   - [defs](Source--Engine--defs): 1 type, 21 functions
+  - [earlier_credits](Source--Engine--earlier_credits): 1 type, 0 functions
   - [early_math_literals](Source--Engine--early_math_literals): 1 type, 0 functions
   - [events](Source--Engine--events): 27 types, 27 functions
   - [gdynlight](Source--Engine--gdynlight): 0 types, 6 functions

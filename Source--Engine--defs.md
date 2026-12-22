@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Source--Engine--curve) | [Up](Home) | [Next](Source--Engine--early_math_literals)
+[Prev](Source--Engine--curve) | [Up](Home) | [Next](Source--Engine--earlier_credits)
 
 # defs
 

@@ -2628,7 +2628,6 @@ Page: [rest_source_records](Include--Data--rest_source_records)
 - [rest_source_records struct RestPlayerDispatchPlayerSettingsEventDataVariant2](Include--Data--rest_source_records#struct-restplayerdispatchplayersettingseventdatavariant2): No docblock yet.
 - [rest_source_records struct RestPlayerDispatchPlayerSettingsEventDataVariant3](Include--Data--rest_source_records#struct-restplayerdispatchplayersettingseventdatavariant3): No docblock yet.
 - [rest_source_records struct PlayerSettingsEventHandlersUsLayout](Include--Data--rest_source_records#struct-playersettingseventhandlersuslayout): No docblock yet.
-- [rest_source_records struct AudioDecodeframeEncodedWordsLayout](Include--Data--rest_source_records#struct-audiodecodeframeencodedwordslayout): No docblock yet.
 - [rest_source_records struct EncodedConstantRow](Include--Data--rest_source_records#struct-encodedconstantrow): No docblock yet.
 - [rest_source_records struct EncodedPackedRow](Include--Data--rest_source_records#struct-encodedpackedrow): No docblock yet.
 - [rest_source_records struct SelfLinkedFloatRow](Include--Data--rest_source_records#struct-selflinkedfloatrow): No docblock yet.
@@ -3310,6 +3309,15 @@ Page: [definition_data](Include--Menu--Build--definition_data)
 - [definition_data struct MenuBuildItemData](Include--Menu--Build--definition_data#struct-menubuilditemdata): No docblock yet.
 - [definition_data struct MenuBuildDefinitionData](Include--Menu--Build--definition_data#struct-menubuilddefinitiondata): No docblock yet.
 - [definition_data struct MenuCheatCodeData](Include--Menu--Build--definition_data#struct-menucheatcodedata): No docblock yet.
+
+## Include/Menu/Build/earlier_menu.h
+
+Page: [earlier_menu](Include--Menu--Build--earlier_menu)
+
+- [earlier_menu struct EarlierMenuItem](Include--Menu--Build--earlier_menu#struct-earliermenuitem): No docblock yet.
+- [earlier_menu struct EarlierMenuScreen](Include--Menu--Build--earlier_menu#struct-earliermenuscreen): No docblock yet.
+- [earlier_menu struct EarlierMenuKey](Include--Menu--Build--earlier_menu#struct-earliermenukey): No docblock yet.
+- [earlier_menu struct EarlierOptionFlag](Include--Menu--Build--earlier_menu#struct-earlieroptionflag): No docblock yet.
 
 ## Include/Menu/Items/Batch/batch_symbols.h
 

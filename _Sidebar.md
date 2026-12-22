@@ -354,6 +354,7 @@
     - [widget_records](Include--Menu--widget_records)
     - Build
       - [definition_data](Include--Menu--Build--definition_data)
+      - [earlier_menu](Include--Menu--Build--earlier_menu)
     - Items
       - [game_and_player_options](Include--Menu--Items--game_and_player_options)
       - Batch
@@ -451,6 +452,7 @@
   - Ai
     - [cbarrel](Source--Ai--cbarrel)
     - [cteamselect](Source--Ai--cteamselect)
+    - [earlier_weapon_requirements](Source--Ai--earlier_weapon_requirements)
     - [early_actor_states](Source--Ai--early_actor_states)
     - [nav](Source--Ai--nav)
     - [player](Source--Ai--player)
@@ -525,6 +527,7 @@
     - [control](Source--Engine--control)
     - [curve](Source--Engine--curve)
     - [defs](Source--Engine--defs)
+    - [earlier_credits](Source--Engine--earlier_credits)
     - [early_math_literals](Source--Engine--early_math_literals)
     - [events](Source--Engine--events)
     - [gdynlight](Source--Engine--gdynlight)

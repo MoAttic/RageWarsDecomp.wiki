@@ -25,5 +25,5 @@ None.
 ## Related
 
 - Uses: [types](Include--types)
-- Used By: none
+- Used By: [earlier_weapon_requirements](Source--Ai--earlier_weapon_requirements)
 - Related Blobs: none
