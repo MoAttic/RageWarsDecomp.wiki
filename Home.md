@@ -556,7 +556,6 @@
   - [tengine](Source--Engine--tengine): 0 types, 3 functions
   - [textload](Source--Engine--textload): 1 type, 28 functions
   - [trigger_links](Source--Engine--trigger_links): 1 type, 21 functions
-  - [virtual](Source--Engine--virtual): 0 types, 1 function
   - [visdata](Source--Engine--visdata): 2 types, 6 functions
   - [visdata_decoderegiongrid](Source--Engine--visdata_decoderegiongrid): 0 types, 17 functions
   - [volume](Source--Engine--volume): 0 types, 58 functions
@@ -568,8 +567,7 @@
     - [AUDIOMGR](Source--Engine--Audio--AUDIOMGR): 1 type, 5 functions
     - [RAXPlayer](Source--Engine--Audio--RAXPlayer): 1 type, 9 functions
     - [T2SoundElement](Source--Engine--Audio--T2SoundElement): 0 types, 32 functions
-    - [audioworld](Source--Engine--Audio--audioworld): 4 types, 73 functions
-    - [audqueue](Source--Engine--Audio--audqueue): 0 types, 1 function
+    - [audioworld](Source--Engine--Audio--audioworld): 4 types, 74 functions
     - [channel](Source--Engine--Audio--channel): 7 types, 60 functions
     - [decoder](Source--Engine--Audio--decoder): 1 type, 25 functions
     - [sequencer](Source--Engine--Audio--sequencer): 4 types, 13 functions
@@ -601,7 +599,7 @@
     - [polycol](Source--Engine--Unicol--polycol): 0 types, 12 functions
     - [unicol](Source--Engine--Unicol--unicol): 0 types, 5 functions
   - Virtual
-    - [vhandler](Source--Engine--Virtual--vhandler): 6 types, 27 functions
+    - [vhandler](Source--Engine--Virtual--vhandler): 6 types, 28 functions
 - Frontend
   - [achievement](Source--Frontend--achievement): 0 types, 1 function
   - [equip](Source--Frontend--equip): 1 type, 7 functions
@@ -638,7 +636,7 @@
   - [character_unlocks](Source--Menu--character_unlocks): 0 types, 8 functions
   - [choice](Source--Menu--choice): 2 types, 10 functions
   - [course](Source--Menu--course): 1 type, 1 function
-  - [encoded](Source--Menu--encoded): 0 types, 15 functions
+  - [encoded](Source--Menu--encoded): 0 types, 16 functions
   - [extraoptions](Source--Menu--extraoptions): 0 types, 14 functions
   - [floatconvert](Source--Menu--floatconvert): 1 type, 3 functions
   - [gfx](Source--Menu--gfx): 0 types, 15 functions
@@ -662,18 +660,15 @@
     - [slider](Source--Menu--Event--slider): 0 types, 2 functions
     - [widget](Source--Menu--Event--widget): 0 types, 2 functions
   - Gfx
-    - [combine](Source--Menu--Gfx--combine): 0 types, 20 functions
+    - [combine](Source--Menu--Gfx--combine): 0 types, 21 functions
     - [debug](Source--Menu--Gfx--debug): 0 types, 2 functions
     - [image](Source--Menu--Gfx--image): 0 types, 4 functions
     - [init](Source--Menu--Gfx--init): 0 types, 2 functions
     - [printf](Source--Menu--Gfx--printf): 1 type, 6 functions
-    - [video](Source--Menu--Gfx--video): 0 types, 1 function
   - Items
     - [batch](Source--Menu--Items--batch): 1 type, 2 functions
     - [character](Source--Menu--Items--character): 1 type, 2 functions
-    - [game](Source--Menu--Items--game): 1 type, 30 functions
-    - [gameover](Source--Menu--Items--gameover): 0 types, 1 function
-    - [items_preparemenureturneux](Source--Menu--Items--items_preparemenureturneux): 0 types, 1 function
+    - [game](Source--Menu--Items--game): 1 type, 31 functions
     - [language](Source--Menu--Items--language): 0 types, 3 functions
     - [option](Source--Menu--Items--option): 0 types, 32 functions
     - [player](Source--Menu--Items--player): 0 types, 30 functions
@@ -684,7 +679,6 @@
     - [session](Source--Menu--Items--session): 0 types, 2 functions
   - Level
     - [event](Source--Menu--Level--event): 0 types, 1 function
-    - [select](Source--Menu--Level--select): 0 types, 1 function
   - Misc
     - [playerstate](Source--Menu--Misc--playerstate): 0 types, 18 functions
   - Pak

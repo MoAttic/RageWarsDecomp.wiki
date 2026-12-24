@@ -549,7 +549,6 @@
     - [tengine](Source--Engine--tengine)
     - [textload](Source--Engine--textload)
     - [trigger_links](Source--Engine--trigger_links)
-    - [virtual](Source--Engine--virtual)
     - [visdata](Source--Engine--visdata)
     - [visdata_decoderegiongrid](Source--Engine--visdata_decoderegiongrid)
     - [volume](Source--Engine--volume)
@@ -562,7 +561,6 @@
       - [RAXPlayer](Source--Engine--Audio--RAXPlayer)
       - [T2SoundElement](Source--Engine--Audio--T2SoundElement)
       - [audioworld](Source--Engine--Audio--audioworld)
-      - [audqueue](Source--Engine--Audio--audqueue)
       - [channel](Source--Engine--Audio--channel)
       - [decoder](Source--Engine--Audio--decoder)
       - [sequencer](Source--Engine--Audio--sequencer)
@@ -660,13 +658,10 @@
       - [image](Source--Menu--Gfx--image)
       - [init](Source--Menu--Gfx--init)
       - [printf](Source--Menu--Gfx--printf)
-      - [video](Source--Menu--Gfx--video)
     - Items
       - [batch](Source--Menu--Items--batch)
       - [character](Source--Menu--Items--character)
       - [game](Source--Menu--Items--game)
-      - [gameover](Source--Menu--Items--gameover)
-      - [items_preparemenureturneux](Source--Menu--Items--items_preparemenureturneux)
       - [language](Source--Menu--Items--language)
       - [option](Source--Menu--Items--option)
       - [player](Source--Menu--Items--player)
@@ -677,7 +672,6 @@
       - [session](Source--Menu--Items--session)
     - Level
       - [event](Source--Menu--Level--event)
-      - [select](Source--Menu--Level--select)
     - Misc
       - [playerstate](Source--Menu--Misc--playerstate)
     - Pak

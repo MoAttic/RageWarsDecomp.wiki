@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Source--Menu--Items--session) | [Up](Home) | [Next](Source--Menu--Level--select)
+[Prev](Source--Menu--Items--session) | [Up](Home) | [Next](Source--Menu--Misc--playerstate)
 
 # event
 
@@ -34,6 +34,6 @@ Returns: the handler table, or null for an unknown id.
 
 ## Related
 
-- Uses: none
+- Uses: [navigation_graph](Include--Common--navigation_graph), [particle_lighting](Include--Common--particle_lighting), [sharedplayer](Include--Common--sharedplayer), [types](Include--types)
 - Used By: none
 - Related Blobs: none

@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Source--Menu--Gfx--video) | [Up](Home) | [Next](Source--Menu--Items--character)
+[Prev](Source--Menu--Gfx--printf) | [Up](Home) | [Next](Source--Menu--Items--character)
 
 # batch
 
