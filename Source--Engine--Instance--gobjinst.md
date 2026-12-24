@@ -8,29 +8,17 @@ Source: `Include/Engine/Instance/gobjinst.h`, `Source/Engine/Instance/gobjinst.c
 
 ## Data
 
-### struct BoneTwistAxis
-
-```c
-struct BoneTwistAxis
-```
-
-Twist axis of a bone.
-
-Behavior:
-
-- Holds the twist axis vector at offset 0x18.
-
 ### struct MenuPanelRoot
 
 ```c
 struct MenuPanelRoot
 ```
 
-Root record of a menu panel.
+Actor seen by the animated model request.
 
 Behavior:
 
-- Holds the panel resource and its size, the selected entry and its resource, and the window.
+- A variant change MUST relocate the model section before it is requested.
 
 ### struct ActorAnimationEventTable
 
@@ -42,7 +30,7 @@ Animation event table of an actor.
 
 Behavior:
 
-- Holds the byte size of one record and the number of records, followed by the variable-stride model and event records.
+- Records MUST be indexed with entrySize, not with the size of a C type.
 
 ### struct Table
 
@@ -54,7 +42,7 @@ Table of packed vertex deltas.
 
 Behavior:
 
-- Holds the delta count and the packed delta words that follow.
+- Readers MUST NOT index past count.
 
 ### struct ActorInstanceHeader
 
@@ -66,7 +54,7 @@ Header of an actor instance.
 
 Behavior:
 
-- Holds two leading words, the actor position and the remaining words of the header.
+- Movement probes MUST restore the header they save.
 
 ### struct LitModelResourceHeader
 
@@ -86,7 +74,11 @@ Behavior:
 struct Shared_PoseJointRef
 ```
 
-No docblock yet.
+Track keys of one joint.
+
+Behavior:
+
+- A key of -1 MUST select the default pose.
 
 ### struct Shared_PoseDefaultFrame
 
@@ -94,7 +86,11 @@ No docblock yet.
 struct Shared_PoseDefaultFrame
 ```
 
-No docblock yet.
+Default pose of one joint.
+
+Behavior:
+
+- Untracked joints MUST take their pose from this record.
 
 ### struct Shared_PoseTrack
 
@@ -102,7 +98,11 @@ No docblock yet.
 struct Shared_PoseTrack
 ```
 
-No docblock yet.
+Sampled animation used to pose a skeleton.
+
+Behavior:
+
+- Frame offsets MUST be prepared before a joint is sampled.
 
 ### struct Shared_PoseFlags
 
@@ -110,7 +110,11 @@ No docblock yet.
 struct Shared_PoseFlags
 ```
 
-No docblock yet.
+Switches of one pose build.
+
+Behavior:
+
+- Each switch MUST be set before the joint loop starts.
 
 ### struct DrawContext
 
@@ -118,7 +122,11 @@ No docblock yet.
 struct DrawContext
 ```
 
-No docblock yet.
+Arguments recorded for a cached actor draw.
+
+Behavior:
+
+- The draw callback MUST NOT keep a pointer to the record.
 
 ## Functions
 
@@ -386,7 +394,7 @@ Parameters:
 ### Gobjinst_UpdateActorRootDisplacement
 
 ```c
-void Gobjinst_UpdateActorRootDisplacement(Actor36 *actor);
+void Gobjinst_UpdateActorRootDisplacement(SceneObject *actor);
 ```
 
 Advances an actor's root motion and applies it through collision.
@@ -518,12 +526,12 @@ Starts a twisting reaction of a bone chain to an impact.
 
 Behavior:
 
-- Does nothing for twist state 60, a twist count of 23 or more, or a bone flagged to not twist. Stores the hit bone and three ancestors, sets the count to 25 and stores a unit twist axis built from the impact point and direction about the bone's origin.
+- Does nothing in AI mode 60, with a flinch countdown of 23 or more, or for a bone flagged to not twist. Stores the hit bone and three ancestors, sets the countdown to 25 and stores a unit flinch axis built from the impact point and direction about the bone's origin.
 
 Parameters:
 
 - `actor`: Actor that was hit.
-- `twistState`: Twist state to update.
+- `twistState`: AI state of the actor to update.
 - `boneMatrix`: Float matrix of the hit bone.
 - `impactPosition`: Impact point.
 - `impactDirection`: Impact direction.
@@ -875,7 +883,7 @@ Parameters:
 ### Gobjinst_FindNearestBoneBounds
 
 ```c
-s32 Gobjinst_FindNearestBoneBounds(char *obj, CVector3 point, Box70 *out);
+s32 Gobjinst_FindNearestBoneBounds(char *obj, CVector3 point, ModelBoneRecord *out);
 ```
 
 Finds the hit box of an actor's bones nearest to a point.
@@ -1567,7 +1575,7 @@ Returns: The record, possibly 0.
 ### Gobjinst_ApplyBoneTwistImpulse
 
 ```c
-void Gobjinst_ApplyBoneTwistImpulse(s32 operationContext, Shared_PosePart *source,BodyGobjinstApplyBoneTwistImpulse *body, s32 owner, s32 kind);
+void Gobjinst_ApplyBoneTwistImpulse(s32 operationContext, Shared_PosePart *source,Matrix *body, s32 owner, s32 kind);
 ```
 
 Twists one bone matrix of a chain about the impact axis.
@@ -1580,7 +1588,7 @@ Parameters:
 
 - `operationContext`: Unused.
 - `source`: Part twist state with axis, step and chain.
-- `body`: Bone matrix, changed in place.
+- `body`: Float matrix of the bone, changed in place.
 - `owner`: Bone index.
 - `kind`: Chain weight of the bone.
 

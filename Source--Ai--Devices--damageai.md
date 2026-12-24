@@ -24,7 +24,7 @@ Applies a hit to a damageable object, picks its damage stage and requests the de
 
 Behavior:
 
-- Accepts a hit without flag 0x200 when damage flag 1 is set, and one with 0x200 when damage flag 2 is set. It subtracts the damage from the health, floored at 0, and takes the stage with the lowest nonzero threshold (below 100) above the remaining percentage, or stage 0 if none. It writes that stage's `model` byte to `health->model` and `damageable->stage`, and its `time` byte to `health->time`. At zero health it requests state 2 when damage flag 0x40 is set, else state 1. Compiled for the US, US rev 1 and EU X builds.
+- Accepts a hit without flag 0x200 when damage flag 1 is set, and one with 0x200 when damage flag 2 is set. It subtracts the damage from the health, floored at 0, and takes the stage with the lowest nonzero threshold (below 100) above the remaining percentage, or stage 0 if none. It writes that stage's `model` byte to `health->model` and `damageable->actor.team`, and its `time` byte to `health->time`. At zero health it requests state 2 when damage flag 0x40 is set, else state 1. Compiled for the US, US rev 1 and EU X builds.
 
 Parameters:
 
@@ -44,7 +44,7 @@ Applies a hit to a damageable object, picks its damage stage and requests the de
 
 Behavior:
 
-- Accepts a hit without flag 0x200 when damage flag 1 is set, and one with 0x200 when damage flag 2 is set. It subtracts the damage from the health, floored at 0, and takes the stage with the lowest nonzero threshold (below 100) above the remaining percentage, or stage 0 if none. It writes that stage's `model` byte to `health->model` and `damageable->stage`, and its `time` byte to `health->time`. At zero health it requests state 2 when damage flag 0x40 is set, else state 1. Compiled for the EU build.
+- Accepts a hit without flag 0x200 when damage flag 1 is set, and one with 0x200 when damage flag 2 is set. It subtracts the damage from the health, floored at 0, and takes the stage with the lowest nonzero threshold (below 100) above the remaining percentage, or stage 0 if none. It writes that stage's `model` byte to `health->model` and `damageable->actor.team`, and its `time` byte to `health->time`. At zero health it requests state 2 when damage flag 0x40 is set, else state 1. Compiled for the EU build.
 
 Parameters:
 
@@ -64,7 +64,7 @@ Applies a hit to a damageable object, picks its damage stage and requests the de
 
 Behavior:
 
-- Accepts a hit without flag 0x200 when damage flag 1 is set, and one with 0x200 when damage flag 2 is set. It subtracts the damage from the health, floored at 0, and takes the stage with the lowest nonzero threshold (below 100) above the remaining percentage, or stage 0 if none. It writes that stage's `model` byte to `health->model` and `damageable->stage`, and its `time` byte to `health->time`. At zero health it requests state 2 when damage flag 0x40 is set, else state 1. Compiled for the DE build.
+- Accepts a hit without flag 0x200 when damage flag 1 is set, and one with 0x200 when damage flag 2 is set. It subtracts the damage from the health, floored at 0, and takes the stage with the lowest nonzero threshold (below 100) above the remaining percentage, or stage 0 if none. It writes that stage's `model` byte to `health->model` and `damageable->actor.team`, and its `time` byte to `health->time`. At zero health it requests state 2 when damage flag 0x40 is set, else state 1. Compiled for the DE build.
 
 Parameters:
 
@@ -82,7 +82,7 @@ Installs the handlers of a damageable actor and resets its draw selectors.
 
 Behavior:
 
-- Stores the damage state table and the update, draw and hit entries in the state record, sets its `spawn` word (0x124) to 0 and copies the actor's `renderPass` to `remaining` (0x128).
+- Stores the damage state table and the update, draw and hit entries in the state record, sets `motion.animation` to 0 and copies the actor's `renderPass` to `motion.remainingCount`.
 
 Parameters:
 
@@ -109,14 +109,14 @@ Parameters:
 ### DamageAI_InvokeOwnerCallback
 
 ```c
-void DamageAI_InvokeOwnerCallback(void *callbackContext, Shared_CallbackOwner *callbackOwner);
+void DamageAI_InvokeOwnerCallback(void *callbackContext, ActorMotionState *callbackOwner);
 ```
 
 Runs the update callback of the actor's current state.
 
 Behavior:
 
-- Calls `callbackOwner->hook->callback(callbackContext, callbackOwner)` when both pointers are set.
+- Calls `callbackOwner->hooks->onStep(callbackContext, callbackOwner)` when both pointers are set.
 
 Parameters:
 
@@ -221,6 +221,6 @@ Returns: The 32-bit value.
 
 ## Related
 
-- Uses: [animationtriggerdefinition](Include--Common--animationtriggerdefinition), [breakable_hits](Include--Common--breakable_hits), [game_session](Include--Common--game_session), [shared_voidcallback](Include--Common--shared_voidcallback), [world](Include--Common--world), [types](Include--types)
+- Uses: [animationtriggerdefinition](Include--Common--animationtriggerdefinition), [breakable_hits](Include--Common--breakable_hits), [game_session](Include--Common--game_session), [rec](Include--Common--rec), [world](Include--Common--world), [types](Include--types)
 - Used By: none
 - Related Blobs: none

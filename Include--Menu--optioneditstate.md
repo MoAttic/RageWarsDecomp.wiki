@@ -14,23 +14,11 @@ Source: `Include/Menu/optioneditstate.h`
 struct OptionsPakAdjustPackedButtonOption
 ```
 
-Partial view of a packed button option with its flags and its value at offset 0x10.
+The head of the saved game options, up to the gamma word a packed button row adjusts.
 
 Behavior:
 
-- Lets the pak options adjust the value of a packed button choice.
-
-### struct OptionEditState
-
-```c
-struct OptionEditState
-```
-
-Partial view of the model editor state with its text address, selected object, controller, model index and model owner.
-
-Behavior:
-
-- Gives the model editor the object it edits and the controller that edits it.
+- The row MUST adjust value and leave the earlier options alone.
 
 ### struct ModelEditRecord
 

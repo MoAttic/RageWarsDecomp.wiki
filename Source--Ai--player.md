@@ -251,7 +251,7 @@ Updates a player's aim point, target lock and crosshair positions for the frame.
 
 Behavior:
 
-- Casts aim rays from the view, writing aim, target and aim2 and, when enabled, the sight matrices. Chooses the crosshair icon from the weapon and fire mode. Weapons 1 and 18 lock a target through a lockState machine with a delay; other weapons with an active controller only bend player->rotation. Springs the smooth and out positions toward the aim and writes aimModelResource and lockedAimModelResource.
+- Casts aim rays from the view, writing aimPoint, aimTarget and aimPoint2 and, when enabled, the sight matrices. Chooses the crosshair icon from the weapon and fire mode. Weapons 1 and 18 lock a target through a lockState machine with a delay; other weapons with auto aim on only bend player->rotation. Springs the smooth and out positions toward the aim and writes aimModelResource and lockedAimModelResource.
 
 Parameters:
 
@@ -1105,7 +1105,7 @@ Ends the running round and puts every player into the round end state.
 
 Behavior:
 
-- Does nothing unless counters elapsed and state are both 0. Sets controller mode 0. In team play sets round to 1 and enters state 21 only if round was 0; otherwise sets elapsed to 1 and enters state 21. Then raises g_playerRoundEndSignal and sets roundEndTimer 0 and roundFlags[1] on every player.
+- Does nothing unless counters elapsed and state are both 0. Sets controller mode 0. In team play sets round to 1 and enters state 21 only if round was 0; otherwise sets elapsed to 1 and enters state 21. Then raises g_playerRoundEndSignal and sets playerStateDirty to 0 and roundFlags[1] on every player.
 
 Parameters:
 
@@ -1141,7 +1141,7 @@ Stops all rumble on every player's controller.
 
 Behavior:
 
-- For each player frees the controller's rumble pool nodes and clears its word at 0xD0.
+- For each player frees the controller's rumble pool nodes and clears its `pakAmount`.
 
 Parameters:
 
@@ -1259,15 +1259,15 @@ s32 Playerai_GetWeaponFireMode(AimPlayer *aimPlayer, s32 weaponId);
 
 Pointer hazard: weaponId is not bounds checked.
 
-Selects the fire mode value of a weapon for the player's action mode.
+Selects the fire mode value of a weapon for the player's gear.
 
 Behavior:
 
-- Returns primaryFireMode when weaponActionMode is 1, otherwise alternateFireMode, from g_weaponInfoByType[weaponId].
+- Returns weaponClass when gear is 1, otherwise alternateClass, from g_weaponInfoByType[weaponId].
 
 Parameters:
 
-- `aimPlayer`: Player with the action mode.
+- `aimPlayer`: Player with the gear.
 - `weaponId`: Weapon table index.
 
 Returns: The selected fire mode value.
@@ -3574,6 +3574,6 @@ Returns: Number of trailing spaces, equal to length for an all space text.
 
 ## Related
 
-- Uses: [Include/Ai/Weapon/weapon](Include--Ai--Weapon--weapon), [Include/Ai/player_layouts](Include--Ai--player_layouts), [playerai_updatedelayeddamage__player](Include--Ai--playerai_updatedelayeddamage__player), [ai_behaviour_types](Include--Common--ai_behaviour_types), [animationtriggerdefinition](Include--Common--animationtriggerdefinition), [output](Include--Common--output), [pakqueuestate](Include--Common--pakqueuestate), [player_action_and_pose_views](Include--Common--player_action_and_pose_views), [track_spline](Include--Common--track_spline), [audio](Include--Engine--Audio--audio), [Include/Frontend/frontend](Include--Frontend--frontend), [player_updatefragtagselection_data](Include--Gfx--player_updatefragtagselection_data), [pak_load](Include--Menu--pak_load), [shared_reactioninteraction](Include--Render--shared_reactioninteraction), [weapon_initializechargeandstartupcues_data](Include--Render--weapon_initializechargeandstartupcues_data), [weapon_switch_actions](Include--Weapons--weapon_switch_actions), [cbarrel](Source--Ai--cbarrel), [cteamselect](Source--Ai--cteamselect), [player_updateplayercamera](Source--Ai--player_updateplayercamera), [instcol](Source--Engine--Unicol--instcol), [contpad](Source--Engine--contpad), [gregion](Source--Engine--gregion), [Source/Engine/session](Source--Engine--session)
+- Uses: [Include/Ai/Weapon/weapon](Include--Ai--Weapon--weapon), [Include/Ai/player_layouts](Include--Ai--player_layouts), [playerai_updatedelayeddamage__player](Include--Ai--playerai_updatedelayeddamage__player), [ai_behaviour_types](Include--Common--ai_behaviour_types), [animationtriggerdefinition](Include--Common--animationtriggerdefinition), [output](Include--Common--output), [pakqueuestate](Include--Common--pakqueuestate), [player_action_and_pose_views](Include--Common--player_action_and_pose_views), [track_spline](Include--Common--track_spline), [audio](Include--Engine--Audio--audio), [Include/Frontend/frontend](Include--Frontend--frontend), [player_updatefragtagselection_data](Include--Gfx--player_updatefragtagselection_data), [pak_load](Include--Menu--pak_load), [shared_reactioninteraction](Include--Render--shared_reactioninteraction), [weapon_initializechargeandstartupcues_data](Include--Render--weapon_initializechargeandstartupcues_data), [weapon_switch_actions](Include--Weapons--weapon_switch_actions), [cbarrel](Source--Ai--cbarrel), [cteamselect](Source--Ai--cteamselect), [player_updateplayercamera](Source--Ai--player_updateplayercamera), [playerai](Source--Ai--playerai), [instcol](Source--Engine--Unicol--instcol), [contpad](Source--Engine--contpad), [gregion](Source--Engine--gregion), [Source/Engine/session](Source--Engine--session)
 - Used By: none
 - Related Blobs: none

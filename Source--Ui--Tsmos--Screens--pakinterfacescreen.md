@@ -26,7 +26,7 @@ Behavior:
 struct PAKGlobalPlayer
 ```
 
-A global player record of 400 bytes.
+A global player record: a saved profile, with the fields the pak screen uses under its own names.
 
 Behavior:
 
@@ -38,11 +38,11 @@ Behavior:
 struct PAKUserWidget
 ```
 
-A widget of one user's list.
+A display list widget of the pak screen: a panel, a label or a list row.
 
 Behavior:
 
-- Links a display node to the list item it draws, so panels can change its alpha and neighbours.
+- Links a display node to its first child, so panels can change its alpha, text, player and neighbours.
 
 ### struct PAKNoteRow
 
@@ -67,18 +67,6 @@ A name entry character widget.
 Behavior:
 
 - Chains the labels that show a typed name, so name entry can change one letter at a time.
-
-### struct PAKLabel
-
-```c
-struct PAKLabel
-```
-
-A list row label.
-
-Behavior:
-
-- Exposes the alpha and text of a row so the pak screen can pulse it and set its words.
 
 ### struct PAKInterfacePlayer
 
@@ -152,18 +140,6 @@ Behavior:
 
 - Exposes the active, pending and start pressed flags that the pak update code tests for each entry.
 
-### struct PAKListItem
-
-```c
-struct PAKListItem
-```
-
-A list widget row that stands for a player.
-
-Behavior:
-
-- Joins the row widget to the global player it shows, so selecting the row selects that player.
-
 ### struct PAKPlayerSetup
 
 ```c
@@ -188,30 +164,6 @@ Behavior:
 
 - Gives access to the frontend mode, player setup and language fields that decide how the pak screen behaves.
 
-### struct PAKListTextItem
-
-```c
-struct PAKListTextItem
-```
-
-A list widget row that carries text.
-
-Behavior:
-
-- Joins the row widget to a text string, which the management list shows in place of a player.
-
-### struct PAKDialogMessage
-
-```c
-struct PAKDialogMessage
-```
-
-A dialog message of the pak screen.
-
-Behavior:
-
-- Carries the control that triggered a dialog event, which the handler table matches against.
-
 ### struct PAKDialogHandler
 
 ```c
@@ -222,7 +174,7 @@ One row of the pak dialog handler table.
 
 Behavior:
 
-- Pairs a message control with the function that handles it, so the dispatcher can find the right handler.
+- Pairs an event and a widget id with the function that handles it, so the dispatcher can find the right handler.
 
 ### struct PakPanelPulseConstants
 
@@ -1466,6 +1418,6 @@ Returns: Always 0.
 
 ## Related
 
-- Uses: [pak_save_text](Include--Common--pak_save_text), [rg](Include--Common--rg), [archivedata](Include--Frontend--archivedata), [Include/Frontend/frontend](Include--Frontend--frontend), [bound](Include--Menu--bound), [menu_item_views](Include--Menu--menu_item_views), [pak_load](Include--Menu--pak_load), [ovl1_j](Include--Pakinterfacescreen--ovl1_j), [material_color_and_fog_views](Include--Render--material_color_and_fog_views), [rangenode](Include--Render--rangenode), [resmgr_string_memory](Include--Resmgr--resmgr_string_memory), [data_overlay_sn_records](Include--data_overlay_sn_records), [types](Include--types)
+- Uses: [pak_save_text](Include--Common--pak_save_text), [rg](Include--Common--rg), [sharedplayer](Include--Common--sharedplayer), [archivedata](Include--Frontend--archivedata), [Include/Frontend/frontend](Include--Frontend--frontend), [bound](Include--Menu--bound), [menu_item_views](Include--Menu--menu_item_views), [pak_load](Include--Menu--pak_load), [ovl1_j](Include--Pakinterfacescreen--ovl1_j), [material_color_and_fog_views](Include--Render--material_color_and_fog_views), [rangenode](Include--Render--rangenode), [resmgr_string_memory](Include--Resmgr--resmgr_string_memory), [data_overlay_sn_records](Include--data_overlay_sn_records), [types](Include--types)
 - Used By: [alsequenceplayer](Include--Common--alsequenceplayer), [match_settings](Include--Common--match_settings), [pak_save_text](Include--Common--pak_save_text), [weapon_switch_actions](Include--Weapons--weapon_switch_actions), [playerai](Source--Ai--playerai), [list](Source--Engine--Cache--list), [pakinterface_updatestartgroup](Source--Ui--Tsmos--pakinterface_updatestartgroup), [screens](Source--Ui--Tsmos--screens)
 - Related Blobs: none

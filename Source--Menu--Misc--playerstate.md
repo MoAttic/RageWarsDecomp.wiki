@@ -332,7 +332,7 @@ Row callback that toggles the selecting player's profile mode between 0 and 1 fr
 
 Behavior:
 
-- Steps profileMode with Menu_AdjustValue over 0 to 1 with wrapping and stores the result.
+- Steps controlMode with Menu_AdjustValue over 0 to 1 with wrapping and stores the result.
 
 Parameters:
 
@@ -403,7 +403,7 @@ Returns: Always 1, even when allocation fails.
 ### CMenuProfile_UpdateProfileModeLabel
 
 ```c
-s32 CMenuProfile_UpdateProfileModeLabel(MenuBuildEntry *modeLabel, struct MenuCMenuProfileUpdateProfileModeLabel *menu);
+s32 CMenuProfile_UpdateProfileModeLabel(MenuBuildEntry *modeLabel, MenuPlayerContext *menu);
 ```
 
 Row callback that labels a row from the owner's profile mode.
@@ -522,6 +522,6 @@ Returns: 1 when A was newly pressed, otherwise 0.
 
 ## Related
 
-- Uses: [Include/Ai/Nav/Patrol/patrol](Include--Ai--Nav--Patrol--patrol), [pakqueuestate](Include--Common--pakqueuestate), [shared_gameslot](Include--Common--shared_gameslot), [Include/Menu/Misc/cmenuprofile_opentimedplayerdialog](Include--Menu--Misc--cmenuprofile_opentimedplayerdialog), [Include/Menu/cmenuprofile_opentimedplayerdialog](Include--Menu--cmenuprofile_opentimedplayerdialog), [menu_createmenufromparameters](Include--Menu--menu_createmenufromparameters), [teammenu](Include--Menu--teammenu), [scene_dispatchandrecyclequeuedtriggers](Include--Ovlgame--scene_dispatchandrecyclequeuedtriggers), [rangenode](Include--Render--rangenode), [events](Source--Engine--events)
+- Uses: [Include/Ai/Nav/Patrol/patrol](Include--Ai--Nav--Patrol--patrol), [pakqueuestate](Include--Common--pakqueuestate), [shared_gameslot](Include--Common--shared_gameslot), [cmenuprofile_opentimedplayerdialog](Include--Menu--Misc--cmenuprofile_opentimedplayerdialog), [menu_createmenufromparameters](Include--Menu--menu_createmenufromparameters), [player_settings_text](Include--Menu--player_settings_text), [teammenu](Include--Menu--teammenu), [scene_dispatchandrecyclequeuedtriggers](Include--Ovlgame--scene_dispatchandrecyclequeuedtriggers), [rangenode](Include--Render--rangenode), [events](Source--Engine--events)
 - Used By: none
 - Related Blobs: none

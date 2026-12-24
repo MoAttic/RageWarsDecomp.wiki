@@ -14,11 +14,23 @@ Source: `Include/Menu/Misc/cmenuprofile_opentimedplayerdialog.h`
 struct Arg1Struct
 ```
 
-Partial view of the menu context of the timed player dialog, with its player at offset 0x1C and controller at 0x20.
+A live menu as the timed player dialog reads it.
 
 Behavior:
 
 - Tells the timed dialog which player and controller opened it.
+
+### struct Obj1C
+
+```c
+struct Obj1C
+```
+
+A player record as the player dialog menus read it.
+
+Behavior:
+
+- Gives the player dialog menus the fields they read to open a dialog for a player.
 
 ## Functions
 
@@ -28,6 +40,6 @@ None.
 
 ## Related
 
-- Uses: [playersettings](Include--Menu--playersettings)
+- Uses: [aiprofile](Include--Common--aiprofile), [built_menu](Include--Menu--built_menu), [playersettings](Include--Menu--playersettings)
 - Used By: [playerstate](Source--Menu--Misc--playerstate), [initial](Source--Multi--initial)
 - Related Blobs: none

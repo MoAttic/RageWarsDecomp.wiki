@@ -14,11 +14,11 @@ Source: `Include/Engine/Virtual/vhandler.h`, `Source/Engine/Virtual/vhandler.c`
 struct VirtualRegionOwnerState
 ```
 
-State of the owner of a virtual region.
+Request that releases a virtual region.
 
 Behavior:
 
-- Holds the owner handle and the queue its page requests are sent to.
+- Holds the request type, the region address and the queue that receives the region record.
 
 ### struct RegionDesc
 
@@ -26,35 +26,11 @@ Behavior:
 struct RegionDesc
 ```
 
-Description of a virtual region.
+Request that places a new virtual region.
 
 Behavior:
 
-- Holds the region size, the region record and the page mapping table.
-
-### struct ResourcePageThread
-
-```c
-struct ResourcePageThread
-```
-
-Thread that waits for a resource page.
-
-Behavior:
-
-- Holds the thread state, the TLB slot, and the message and address of the page fault it waits on.
-
-### struct ResourcePageJob
-
-```c
-struct ResourcePageJob
-```
-
-Job that loads one resource page.
-
-Behavior:
-
-- Holds the source address, the byte size, the page number, the page mapping, the waiting thread and the TLB slot of the page.
+- Holds the request type, the region size, the region record and the reply queue.
 
 ### struct PageList
 
@@ -62,7 +38,11 @@ Behavior:
 struct PageList
 ```
 
-No docblock yet.
+The usage list as the pager helpers see it.
+
+Behavior:
+
+- Overlays g_pagerLruHead and g_pagerLruTail so both ends are reached through one list pointer.
 
 ### struct PageChain
 
@@ -70,7 +50,11 @@ No docblock yet.
 struct PageChain
 ```
 
-No docblock yet.
+Ends of a chain of page mappings.
+
+Behavior:
+
+- Both ends are NULL for an empty chain.
 
 ## Functions
 
@@ -287,7 +271,7 @@ Ages the page mappings and records pager statistics.
 
 Behavior:
 
-- Adds 1 to the age of all 24 page mappings and writes into the pager counters, from byte 0x10, the oldest and youngest prior age, the age of the least recently used mapping, and the total bytes of all regions.
+- Adds 1 to the age of all 24 page mappings and stores oldestAge, youngestAge, leastRecentAge and regionBytes of the pager counters. The two extremes are the ages before the increment.
 
 ### Vhandler_MapBootstrapAddressRange
 
@@ -536,6 +520,6 @@ Behavior:
 
 ## Related
 
-- Uses: [sky_layers](Include--Common--sky_layers), [virtual_pager](Include--Common--virtual_pager), [debug_memory](Include--Io--debug_memory), [sky_postscreenmessage](Include--Sched--sky_postscreenmessage), [types](Include--types), [loader](Source--Engine--Cache--loader), [Source/Engine/session](Source--Engine--session), [textload](Source--Engine--textload)
+- Uses: [sky_layers](Include--Common--sky_layers), [virtual_pager](Include--Common--virtual_pager), [debug_memory](Include--Io--debug_memory), [sky_postscreenmessage](Include--Sched--sky_postscreenmessage), [types](Include--types), [Source/Engine/session](Source--Engine--session), [textload](Source--Engine--textload)
 - Used By: none
 - Related Blobs: none

@@ -77,5 +77,5 @@ None.
 ## Related
 
 - Uses: [manager](Include--Common--manager), [probe](Include--Common--probe), [resident_event_handler](Include--Common--resident_event_handler), [runtime_declarations](Include--Common--runtime_declarations), [sharedplayer](Include--Common--sharedplayer), [types](Include--types)
-- Used By: [Include/Engine/Instance/Statinst/statinst](Include--Engine--Instance--Statinst--statinst), [simpinst](Source--Engine--Instance--simpinst), [Source/Engine/Instance/statinst](Source--Engine--Instance--statinst), [linked](Source--Ui--Tsmos--Smp--linked)
+- Used By: [simpinst](Source--Engine--Instance--simpinst), [statinst](Source--Engine--Instance--statinst), [linked](Source--Ui--Tsmos--Smp--linked)
 - Related Blobs: none

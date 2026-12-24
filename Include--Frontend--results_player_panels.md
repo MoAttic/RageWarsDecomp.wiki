@@ -14,7 +14,7 @@ Source: `Include/Frontend/results_player_panels.h`
 struct ResultsPlayerPanel
 ```
 
-One player's panel on the equipment and results screen, with its preview transform, state, selection, values and item widget.
+One player's panel on the equipment and results screen, with its preview, state, selection, values and item widget.
 
 Behavior:
 
@@ -40,6 +40,6 @@ None.
 
 ## Related
 
-- Uses: [label](Include--Common--label), [menu_overlay](Include--Common--menu_overlay), [resident_event_handler](Include--Common--resident_event_handler), [Include/Frontend/frontend](Include--Frontend--frontend), [types](Include--types)
+- Uses: [label](Include--Common--label), [resident_event_handler](Include--Common--resident_event_handler), [Include/Frontend/frontend](Include--Frontend--frontend), [types](Include--types)
 - Used By: [archivedata](Include--Frontend--archivedata), [menuimage](Source--Frontend--menuimage)
 - Related Blobs: none

@@ -14,11 +14,11 @@ Source: `Include/Ai/Enemies/turretai_layouts.h`
 struct NavResult
 ```
 
-The result of a turret's target search.
+The stack space of a turret's target search.
 
 Behavior:
 
-- A turret search records the kind and the target it found, with how far in front of the turret it lies.
+- A turret search records what it found in targetInfo; the frame holds a second record's worth of space behind it that nothing reads.
 
 ## Functions
 
@@ -28,6 +28,6 @@ None.
 
 ## Related
 
-- Uses: [types](Include--types)
+- Uses: [types](Include--types), [cbarrel](Source--Ai--cbarrel)
 - Used By: [turretai](Source--Ai--Enemies--turretai)
 - Related Blobs: none

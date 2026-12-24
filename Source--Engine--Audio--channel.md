@@ -14,11 +14,11 @@ Source: `Include/Engine/Audio/channel.h`, `Source/Engine/Audio/channel.c`
 struct AudioVolumeMix
 ```
 
-Volume mix record of one sound voice.
+Volume mix of one sound voice, from the start frame to the pitch ramp.
 
 Behavior:
 
-- Holds the frame, the left and right levels, the distance attenuation, the base attenuation, the priority and channel, the sound position and tracked position pointer, and the attenuation curve id.
+- The part of a voice record that volume setup and update address as one block.
 
 ### struct AudioVolumeControl
 
@@ -42,7 +42,7 @@ Sound voice as the volume update reads it.
 
 Behavior:
 
-- Holds the voice keys, the volume mix, the volume envelope, the pan envelope, the playback state, the audio context and the volume scale.
+- Holds the voice keys, the volume mix, the volume envelope, the pan ramp, the playback state, the audio context and the volume scale.
 
 ### struct Channel
 
@@ -62,11 +62,11 @@ Behavior:
 struct Wave
 ```
 
-Shake wave descriptor.
+Shake wave descriptor, with the layout of one shake axis.
 
 Behavior:
 
-- Holds the wave kind, then the amplitude and phase at offsets 0xC and 0x10.
+- Holds the wave kind, the shake level and its peak, then the amplitude and the phase.
 
 ### struct SoundEnvelopeControl
 
@@ -74,7 +74,11 @@ Behavior:
 struct SoundEnvelopeControl
 ```
 
-No docblock yet.
+Volume envelope view of a voice.
+
+Behavior:
+
+- Overlays the levels, ramp frames and start delay of the voice envelope.
 
 ### struct SoundPlayer
 
@@ -82,7 +86,11 @@ No docblock yet.
 struct SoundPlayer
 ```
 
-No docblock yet.
+Voice pool as the note starter reads it.
+
+Behavior:
+
+- Holds the owning audio context followed by the voice records.
 
 ## Functions
 
@@ -252,7 +260,7 @@ Behavior:
 
 Parameters:
 
-- `emitter`: Voice record viewed as an emitter.
+- `emitter`: Voice record in its emitter layout.
 
 ### selectChannel
 
@@ -961,7 +969,7 @@ Reads the sound handle of a slot.
 
 Behavior:
 
-- Returns the handle stored for the slot index in the sound bank state.
+- Returns the handle stored for the slot index.
 
 Parameters:
 
@@ -1178,6 +1186,6 @@ Behavior:
 
 ## Related
 
-- Uses: [externs](Include--Audio--externs), [aiprofile](Include--Common--aiprofile), [gameplay_camera](Include--Common--gameplay_camera), [sharedplayer](Include--Common--sharedplayer), [channel_layouts](Include--Engine--Audio--channel_layouts), [engine_data_source](Include--System--engine_data_source), [types](Include--types)
+- Uses: [externs](Include--Audio--externs), [aiprofile](Include--Common--aiprofile), [cartridgereadworker](Include--Common--cartridgereadworker), [gameplay_camera](Include--Common--gameplay_camera), [sharedplayer](Include--Common--sharedplayer), [channel_layouts](Include--Engine--Audio--channel_layouts), [engine_data_source](Include--System--engine_data_source), [types](Include--types)
 - Used By: [game_session](Include--Common--game_session), [cteamselect](Source--Ai--cteamselect), [weaponai](Source--Ai--weaponai), [gsky](Source--Camera--gsky), [audioworld](Source--Engine--Audio--audioworld)
 - Related Blobs: none

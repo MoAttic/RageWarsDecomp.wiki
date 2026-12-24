@@ -8,29 +8,17 @@ Source: `Include/Common/match_settings.h`
 
 ## Data
 
-### struct Shared_Rec3
-
-```c
-struct Shared_Rec3
-```
-
-No docblock yet.
-
-Behavior:
-
-- Per-player record exposing an active flag at offset 0x91 and the player's rank byte.
-
 ### struct StateFrontendUpdatePlayerCountScreen
 
 ```c
 struct StateFrontendUpdatePlayerCountScreen
 ```
 
-No docblock yet.
+State of the player count screen.
 
 Behavior:
 
-- State of the player count screen, holding its parent menu, option list widget, input delay and target value.
+- Head of the player count screen state: the slide-out menu, its widgets and the countdown that leads to the next screen.
 
 ### struct ResourceBank
 
@@ -38,7 +26,7 @@ Behavior:
 struct ResourceBank
 ```
 
-No docblock yet.
+Table of resource identifiers.
 
 Behavior:
 
@@ -50,7 +38,7 @@ Behavior:
 struct MatchScoreScreen
 ```
 
-No docblock yet.
+State of the match score screen.
 
 Behavior:
 
@@ -64,6 +52,6 @@ None.
 
 ## Related
 
-- Uses: [active](Include--Common--active), [runtime_declarations](Include--Common--runtime_declarations), [Include/Frontend/frontend](Include--Frontend--frontend), [types](Include--types), [pakinterfacescreen](Source--Ui--Tsmos--Screens--pakinterfacescreen)
+- Uses: [runtime_declarations](Include--Common--runtime_declarations), [Include/Frontend/frontend](Include--Frontend--frontend), [types](Include--types), [pakinterfacescreen](Source--Ui--Tsmos--Screens--pakinterfacescreen)
 - Used By: [navigation_actor_search_views](Include--Common--navigation_actor_search_views), [runtime_declarations](Include--Common--runtime_declarations), [frontend_address_symbols](Include--Frontend--frontend_address_symbols), [frontend_dispatchplayercountevent](Include--Frontend--frontend_dispatchplayercountevent)
 - Related Blobs: none

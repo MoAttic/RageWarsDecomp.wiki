@@ -14,11 +14,11 @@ Source: `Include/Engine/Audio/AUDIOMGR.h`, `Source/Engine/Audio/AUDIOMGR.c`
 struct AudioFrameTask
 ```
 
-Audio task queued for one frame.
+Audio work of one frame, as the frame renderer fills it.
 
 Behavior:
 
-- Holds an owner, a task id, a 64 byte payload, and a base pointer with an offset.
+- Holds the sample buffer, its sample count and the scheduler task that runs the frame's command list.
 
 ## Functions
 
@@ -107,6 +107,6 @@ Returns: 1 when a task was run and its samples queued, 0 when the synthesizer pr
 
 ## Related
 
-- Uses: [cartridgereadworker](Include--Common--cartridgereadworker), [types](Include--types), [heap](Source--Engine--Cache--heap), [loader](Source--Engine--Cache--loader)
+- Uses: [cartridgereadworker](Include--Common--cartridgereadworker), [types](Include--types), [heap](Source--Engine--Cache--heap)
 - Used By: none
 - Related Blobs: none

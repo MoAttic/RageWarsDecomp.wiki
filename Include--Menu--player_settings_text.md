@@ -14,35 +14,23 @@ Source: `Include/Menu/player_settings_text.h`
 struct PlayerOptions
 ```
 
-A player's option record: the record an owner holds at 0x5D8, or the defaults g_playerPartnerNameFallback.
+A player's option record as the settings screens edit it: the record an owner holds at 0x5D8, or the defaults g_playerPartnerNameFallback.
 
 Behavior:
 
-- Holds the name text and option bytes of a player, which the settings screens show when they list the player.
+- Settings rows MUST edit this record through the player of the menu, or the fallback record when there is none.
 
-### struct PlayerSettingsTextHolder
+### struct MenuPlayerContext
 
 ```c
-struct PlayerSettingsTextHolder
+struct MenuPlayerContext
 ```
 
-Partial view of a settings text holder whose owner pointer sits at offset 0x1C.
+The head of a live menu block, up to the player the menu belongs to.
 
 Behavior:
 
-- Lets the settings text code reach the owner whose option record it prints.
-
-### struct SceneMaskLabelItem
-
-```c
-struct SceneMaskLabelItem
-```
-
-Partial view of a scene mask label item with its flag word at offset 8 and its text table at 0x14.
-
-Behavior:
-
-- Gives the scene mask label the flags that choose its text and the table it picks from.
+- Menu callbacks MUST reach the menu entries and the owning player through this layout.
 
 ## Functions
 
@@ -52,6 +40,6 @@ None.
 
 ## Related
 
-- Uses: [textlayermetrics](Include--Common--textlayermetrics), [types](Include--types)
-- Used By: [game_and_player_options](Include--Menu--Items--game_and_player_options), [initial](Source--Multi--initial), [confirming](Source--Ovlgame--confirming)
+- Uses: [textlayermetrics](Include--Common--textlayermetrics), [built_menu](Include--Menu--built_menu), [types](Include--types)
+- Used By: [game_and_player_options](Include--Menu--Items--game_and_player_options), [playerai](Source--Ai--playerai), [playerstate](Source--Menu--Misc--playerstate), [initial](Source--Multi--initial), [confirming](Source--Ovlgame--confirming)
 - Related Blobs: none

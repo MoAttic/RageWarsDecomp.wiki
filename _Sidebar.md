@@ -29,7 +29,6 @@
     - [player_layouts](Include--Ai--player_layouts)
     - [player_updatefragtagselection](Include--Ai--player_updatefragtagselection)
     - [playerai_updatedelayeddamage__player](Include--Ai--playerai_updatedelayeddamage__player)
-    - [shared_pickupgoalnode](Include--Ai--shared_pickupgoalnode)
     - [weapon_fire_state_table_row](Include--Ai--weapon_fire_state_table_row)
     - Devices
       - [actionai_layouts](Include--Ai--Devices--actionai_layouts)
@@ -41,7 +40,6 @@
     - Nav
       - [farthest](Include--Ai--Nav--farthest)
       - [nav_controller_states](Include--Ai--Nav--nav_controller_states)
-      - [searchnode](Include--Ai--Nav--searchnode)
       - Patrol
         - [patrol](Include--Ai--Nav--Patrol--patrol)
     - Playerai
@@ -64,7 +62,6 @@
     - [collision_sweep_views](Include--Camera--collision_sweep_views)
     - [fade_and_color_blend_views](Include--Camera--fade_and_color_blend_views)
   - Common
-    - [active](Include--Common--active)
     - [actor_definition](Include--Common--actor_definition)
     - [actor_header](Include--Common--actor_header)
     - [actorrec](Include--Common--actorrec)
@@ -111,7 +108,6 @@
     - [game_session](Include--Common--game_session)
     - [gameplay_camera](Include--Common--gameplay_camera)
     - [gameplay_movement](Include--Common--gameplay_movement)
-    - [gameplay_reaction_rules](Include--Common--gameplay_reaction_rules)
     - [gameplay_reactions](Include--Common--gameplay_reactions)
     - [gameplay_settings](Include--Common--gameplay_settings)
     - [gameplay_sound_table](Include--Common--gameplay_sound_table)
@@ -143,7 +139,6 @@
     - [menu_match_globals](Include--Common--menu_match_globals)
     - [menu_model_preview](Include--Common--menu_model_preview)
     - [menu_options_and_results](Include--Common--menu_options_and_results)
-    - [menu_overlay](Include--Common--menu_overlay)
     - [menu_screen_elements](Include--Common--menu_screen_elements)
     - [menu_screen_setup](Include--Common--menu_screen_setup)
     - [menu_ui_providers](Include--Common--menu_ui_providers)
@@ -193,7 +188,6 @@
     - [rendersortrecord](Include--Common--rendersortrecord)
     - [resident_event_handler](Include--Common--resident_event_handler)
     - [residentstate](Include--Common--residentstate)
-    - [respawn_menu_actor](Include--Common--respawn_menu_actor)
     - [response](Include--Common--response)
     - [results](Include--Common--results)
     - [results_text](Include--Common--results_text)
@@ -214,7 +208,6 @@
     - [shared_optionsscreen](Include--Common--shared_optionsscreen)
     - [shared_particleinstance](Include--Common--shared_particleinstance)
     - [shared_scratch](Include--Common--shared_scratch)
-    - [shared_voidcallback](Include--Common--shared_voidcallback)
     - [sharedplayer](Include--Common--sharedplayer)
     - [sky_layers](Include--Common--sky_layers)
     - [small_records](Include--Common--small_records)
@@ -274,8 +267,6 @@
     - Instance
       - [gobjinst_layouts](Include--Engine--Instance--gobjinst_layouts)
       - [insthdr_layouts](Include--Engine--Instance--insthdr_layouts)
-      - Statinst
-        - [statinst](Include--Engine--Instance--Statinst--statinst)
     - Unicol
       - [instcol_layouts](Include--Engine--Unicol--instcol_layouts)
       - Polycol
@@ -319,8 +310,6 @@
   - Menu
     - [bound](Include--Menu--bound)
     - [built_menu](Include--Menu--built_menu)
-    - [cmenuprofile_opentimedplayerdialog](Include--Menu--cmenuprofile_opentimedplayerdialog)
-    - [frame_sequence](Include--Menu--frame_sequence)
     - [handle_unlocked_level_selection_body](Include--Menu--handle_unlocked_level_selection_body)
     - [image_and_display_command_views](Include--Menu--image_and_display_command_views)
     - [levelselect_types](Include--Menu--levelselect_types)
@@ -342,7 +331,6 @@
     - [scene_resource_preview_and_collision_views](Include--Menu--scene_resource_preview_and_collision_views)
     - [scroll](Include--Menu--scroll)
     - [smp_records](Include--Menu--smp_records)
-    - [state](Include--Menu--state)
     - [teammenu](Include--Menu--teammenu)
     - [track_tables](Include--Menu--track_tables)
     - [track_types](Include--Menu--track_types)
@@ -352,7 +340,6 @@
       - [earlier_menu](Include--Menu--Build--earlier_menu)
     - Items
       - [game_and_player_options](Include--Menu--Items--game_and_player_options)
-      - [player_layouts](Include--Menu--Items--player_layouts)
       - Batch
         - [batch_symbols](Include--Menu--Items--Batch--batch_symbols)
     - Misc
@@ -414,9 +401,6 @@
   - Ui
     - Smos
       - [SM_Xlate_layouts](Include--Ui--Smos--SM_Xlate_layouts)
-    - Tsmos
-      - Screens
-        - [scenariosetupscreen_layouts](Include--Ui--Tsmos--Screens--scenariosetupscreen_layouts)
   - WeaponStateTables
     - [weapon_state_tables](Include--WeaponStateTables--weapon_state_tables)
   - Weapons
@@ -424,7 +408,6 @@
     - [player_inventory](Include--Weapons--player_inventory)
     - [weapon_switch_actions](Include--Weapons--weapon_switch_actions)
   - World
-    - [actor_motion_event](Include--World--actor_motion_event)
     - [collision_records](Include--World--collision_records)
 - Source
   - [achieve](Source--achieve)

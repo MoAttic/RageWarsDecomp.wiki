@@ -8,53 +8,17 @@ Source: `Include/Common/integerstate2c.h`
 
 ## Data
 
-### struct CountedEffectActionConfig
-
-```c
-struct CountedEffectActionConfig
-```
-
-No docblock yet.
-
-Behavior:
-
-- Tuning values of the counted effect action, giving the base and spread of the first and second wait times.
-
-### struct CountedEffectActionState
-
-```c
-struct CountedEffectActionState
-```
-
-No docblock yet.
-
-Behavior:
-
-- Controller state read by the counted effect action, holding the target view, effect count shortfall flag, action flag frames, phase countdown and wait timer.
-
-### struct Shared_Node
-
-```c
-struct Shared_Node
-```
-
-No docblock yet.
-
-Behavior:
-
-- Navigation search node holding a node key, the next node link and the actor linked to the node.
-
 ### struct Shared_Arg0
 
 ```c
 struct Shared_Arg0
 ```
 
-No docblock yet.
+The navigation graph as object linking sees it.
 
 Behavior:
 
-- Navigation data header holding the point storage pointer and the list of search nodes.
+- Linking MUST visit every search node of the graph.
 
 ### struct NavigationRawByteStorage
 
@@ -62,11 +26,11 @@ Behavior:
 struct NavigationRawByteStorage
 ```
 
-No docblock yet.
+A byte window onto loaded navigation data.
 
 Behavior:
 
-- Raw byte window onto navigation data, accessed by indexing past its single declared byte.
+- Indexing MUST stay inside the loaded data.
 
 ### struct Shared_WeaponSlot
 
@@ -74,11 +38,11 @@ Behavior:
 struct Shared_WeaponSlot
 ```
 
-No docblock yet.
+A level actor as object linking sees it.
 
 Behavior:
 
-- Weapon slot view holding a position byte, the model blend pointer and the object identifier.
+- Linking MUST match the actor type or model against the point.
 
 ### struct AiCharacterDefinition
 
@@ -86,11 +50,11 @@ Behavior:
 struct AiCharacterDefinition
 ```
 
-No docblock yet.
+A character definition as the computer player reads it.
 
 Behavior:
 
-- AI character definition holding aggression, engagement, attack range and character setting scales plus the starting loadout item identifiers.
+- Difficulty scaling MUST start from these character values.
 
 ### struct AiConfig
 
@@ -98,11 +62,11 @@ Behavior:
 struct AiConfig
 ```
 
-No docblock yet.
+Timing settings of one computer player action.
 
 Behavior:
 
-- AI action timing configuration with base and spread values for primary and alternate delays, durations, countdown and meter cooldown, plus pulse chance and meter threshold.
+- Each roll MUST add a spread share to its base.
 
 ## Functions
 
@@ -112,6 +76,6 @@ None.
 
 ## Related
 
-- Uses: [ai_behaviour_types](Include--Common--ai_behaviour_types), [aiprofile](Include--Common--aiprofile), [sharedplayer](Include--Common--sharedplayer), [types](Include--types)
+- Uses: [actor_definition](Include--Common--actor_definition), [ai_behaviour_types](Include--Common--ai_behaviour_types), [aiprofile](Include--Common--aiprofile), [navigation_graph](Include--Common--navigation_graph), [sharedplayer](Include--Common--sharedplayer), [types](Include--types)
 - Used By: [Source/Ai/Nav/player](Source--Ai--Nav--player), [playerai](Source--Ai--playerai)
 - Related Blobs: none

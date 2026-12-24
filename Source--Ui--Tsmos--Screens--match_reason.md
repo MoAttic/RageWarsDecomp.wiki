@@ -194,6 +194,6 @@ Returns: always 0.
 
 ## Related
 
-- Uses: [Include/Achieve/achieve](Include--Achieve--achieve), [level_goal](Include--Common--level_goal), [statepair](Include--Common--statepair), [Include/Frontend/frontend](Include--Frontend--frontend), [material_color_and_fog_views](Include--Render--material_color_and_fog_views), [types](Include--types), [menuimage](Source--Frontend--menuimage)
+- Uses: [Include/Achieve/achieve](Include--Achieve--achieve), [gameplay_settings](Include--Common--gameplay_settings), [level_goal](Include--Common--level_goal), [statepair](Include--Common--statepair), [Include/Frontend/frontend](Include--Frontend--frontend), [material_color_and_fog_views](Include--Render--material_color_and_fog_views), [types](Include--types), [menuimage](Source--Frontend--menuimage)
 - Used By: none
 - Related Blobs: none

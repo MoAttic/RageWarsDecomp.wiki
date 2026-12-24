@@ -50,7 +50,11 @@ Behavior:
 struct ResourceBlock
 ```
 
-No docblock yet.
+Sectioned resource block.
+
+Behavior:
+
+- Offsets MUST be measured from the block start.
 
 ### struct ResourceHandle
 
@@ -58,15 +62,11 @@ No docblock yet.
 struct ResourceHandle
 ```
 
-No docblock yet.
+Resident block of a resource.
 
-### struct CAnimCompInfo
+Behavior:
 
-```c
-struct CAnimCompInfo
-```
-
-No docblock yet.
+- The block MUST be replaced through the resource cache.
 
 ## Functions
 

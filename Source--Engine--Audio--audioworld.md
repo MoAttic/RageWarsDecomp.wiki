@@ -4,21 +4,9 @@
 
 # audioworld
 
-Source: `Include/Engine/Audio/audioworld.h`, `Source/Engine/Audio/audioworld.c`
+Source: `Source/Engine/Audio/audioworld.c`
 
 ## Data
-
-### struct SortTable
-
-```c
-struct SortTable
-```
-
-Short table of 32-bit values that is sorted in place.
-
-Behavior:
-
-- Skips a 14 byte header, then holds the 16-bit entry count and the entries.
 
 ### struct AudioBankHeader
 
@@ -26,7 +14,11 @@ Behavior:
 struct AudioBankHeader
 ```
 
-No docblock yet.
+Header of the loaded sound bank region.
+
+Behavior:
+
+- Gives the sequence table address and the bank file pointer.
 
 ### struct SoundVoiceGroup
 
@@ -34,7 +26,11 @@ No docblock yet.
 struct SoundVoiceGroup
 ```
 
-No docblock yet.
+Header of a variant's voice records.
+
+Behavior:
+
+- Holds the record stride and count; the records follow it.
 
 ## Functions
 
@@ -504,7 +500,7 @@ Parameters:
 s32 Audio_PlayPositionedSoundWithScale(GameAudioContext *context, s32 track, CVector3 position, s32 spatialMode, s32 owner, f32 volumeScale);
 ```
 
-Plays a sound with a temporary volume scale.
+Plays a sound with a temporary pitch scale.
 
 Behavior:
 
@@ -517,7 +513,7 @@ Parameters:
 - `position`: Sound position.
 - `spatialMode`: Spatial mode.
 - `owner`: Owner key.
-- `volumeScale`: Scale applied while the sound starts.
+- `volumeScale`: Pitch scale applied while the sound starts, despite its name.
 
 Returns: The play id, or -1.
 
@@ -955,18 +951,18 @@ Parameters:
 ### Audio_SortTableEntries
 
 ```c
-void Audio_SortTableEntries(SortTable *table);
+void Audio_SortTableEntries(ALInstrument *instrument);
 ```
 
-Sorts a table of words into ascending unsigned order.
+Sorts the sounds of an instrument into ascending address order.
 
 Behavior:
 
-- Exchanges out-of-order pairs in place, quadratic in the count.
+- Exchanges out-of-order pairs of the sound array in place, quadratic in the sound count.
 
 Parameters:
 
-- `table`: Table with count and entries.
+- `instrument`: Instrument whose sound array is sorted.
 
 ### Audio_FindVoiceSlotById
 
@@ -1057,10 +1053,10 @@ Behavior:
 
 Parameters:
 
-- `obj`: Audio context viewed by its selection and voice slots.
+- `obj`: Audio context whose selected slot and voice sound ids are tested.
 - `id`: Sound id.
 
-Returns: 1 while the selection field is not -1 or six slots play the id, otherwise 0.
+Returns: 1 while a slot is selected or six voices play the id, otherwise 0.
 
 ### append
 
@@ -1299,7 +1295,7 @@ Discards the pending sounds of an owner key.
 
 Behavior:
 
-- Moves nodes whose word at 0xBC matches to the unused list.
+- Moves nodes whose voice owner key matches to the unused list.
 
 Parameters:
 
@@ -1309,18 +1305,18 @@ Parameters:
 ### AudioWorld_RecyclePendingSoundsByFlags
 
 ```c
-void AudioWorld_RecyclePendingSoundsByFlags(Lists *lists, s32 matchingFlags);
+void AudioWorld_RecyclePendingSoundsByFlags(ChannelSet *set, s32 matchingFlags);
 ```
 
 Discards the pending sounds whose flags match a mask.
 
 Behavior:
 
-- Moves matching nodes from the first list to the second.
+- Moves matching nodes from the pending list (the set's free link) to the unused list (its active link).
 
 Parameters:
 
-- `lists`: Pending and unused lists.
+- `set`: Channel set of the pending sound pool.
 - `matchingFlags`: Flag mask.
 
 ### AudioWorld_HasPendingSoundWithKey
@@ -1365,6 +1361,6 @@ Parameters:
 
 ## Related
 
-- Uses: [list_and_channel_views](Include--Audio--list_and_channel_views), [listnode](Include--Common--listnode), [self](Include--Common--self), [sharedplayer](Include--Common--sharedplayer), [small_records](Include--Common--small_records), [vector4f](Include--Common--vector4f), [channel_layouts](Include--Engine--Audio--channel_layouts), [cartridge_dma_and_audio_timing_views](Include--Texture--cartridge_dma_and_audio_timing_views), [types](Include--types), [RAXPlayer](Source--Engine--Audio--RAXPlayer), [channel](Source--Engine--Audio--channel), [loader](Source--Engine--Cache--loader), [Source/Engine/session](Source--Engine--session)
+- Uses: [self](Include--Common--self), [sharedplayer](Include--Common--sharedplayer), [vector4f](Include--Common--vector4f), [channel_layouts](Include--Engine--Audio--channel_layouts), [cartridge_dma_and_audio_timing_views](Include--Texture--cartridge_dma_and_audio_timing_views), [types](Include--types), [RAXPlayer](Source--Engine--Audio--RAXPlayer), [channel](Source--Engine--Audio--channel), [Source/Engine/session](Source--Engine--session)
 - Used By: none
 - Related Blobs: none

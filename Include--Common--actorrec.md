@@ -14,23 +14,11 @@ Source: `Include/Common/actorrec.h`
 struct ObjNavComputeScaledPointCentroid
 ```
 
-No docblock yet.
+The brain as the detour centroid step sees it.
 
 Behavior:
 
-- Scratch view for the scaled point centroid computation. Holds up to ten input points, their count and the resulting centroid.
-
-### struct NavigationStage
-
-```c
-struct NavigationStage
-```
-
-No docblock yet.
-
-Behavior:
-
-- One leg of a navigation route. Stores the source node, destination node and the distance between them.
+- The step MUST average the candidate directions into the aim point.
 
 ### struct SelectionNavAppendDirectionalRouteStage
 
@@ -38,23 +26,11 @@ Behavior:
 struct SelectionNavAppendDirectionalRouteStage
 ```
 
-No docblock yet.
+The brain as the detour scoring and splicing steps see it.
 
 Behavior:
 
-- Working state for appending a directional route stage. Holds candidate ids and objects, up to ten stages with directions, and the result vector.
-
-### struct BallisticInstance
-
-```c
-struct BallisticInstance
-```
-
-No docblock yet.
-
-Behavior:
-
-- Full ballistic instance. Extends the 20 byte instance header with the trajectory mode stored at 0x62E.
+- Scoring MUST finish before a leg is spliced into the route.
 
 ### struct ActorRec
 
@@ -62,11 +38,11 @@ Behavior:
 struct ActorRec
 ```
 
-No docblock yet.
+The brain as the ballistic pitch solver sees it.
 
 Behavior:
 
-- Ballistic aiming record of an actor. Holds the instance pointer, pitch history, destination, trajectory flags and the pitch search bounds.
+- The solver MUST keep its state here between calls.
 
 ### struct ObjNavFindSpecialLinkedCandidate
 
@@ -74,11 +50,11 @@ Behavior:
 struct ObjNavFindSpecialLinkedCandidate
 ```
 
-No docblock yet.
+The brain as the detour node search sees it.
 
 Behavior:
 
-- Working state for finding a special linked navigation candidate. Holds four node ids, a hit count, the chosen node and a pending count.
+- The search MUST test the four queued nodes in order.
 
 ### struct BallisticResourceKeys
 
@@ -86,11 +62,11 @@ Behavior:
 struct BallisticResourceKeys
 ```
 
-No docblock yet.
+The resource key section of the ballistic pack.
 
 Behavior:
 
-- Ballistic resource section returned by SetN64_GetPackSection for selector 1. Holds a tag, a count and the array of resource keys.
+- The solver MUST load it by selector 1.
 
 ### struct BallisticResourceRecords
 
@@ -98,11 +74,11 @@ Behavior:
 struct BallisticResourceRecords
 ```
 
-No docblock yet.
+The particle record section of the ballistic pack.
 
 Behavior:
 
-- Ballistic resource section returned by SetN64_GetPackSection for selector 2. Holds a tag, a count and the array of particle descriptors.
+- The solver MUST load it by selector 2.
 
 ## Functions
 
@@ -112,6 +88,6 @@ None.
 
 ## Related
 
-- Uses: [aiprofile](Include--Common--aiprofile), [resident_event_handler](Include--Common--resident_event_handler), [sharedplayer](Include--Common--sharedplayer), [widget_records](Include--Menu--widget_records), [types](Include--types)
+- Uses: [aiprofile](Include--Common--aiprofile), [brain](Include--Common--brain), [resident_event_handler](Include--Common--resident_event_handler), [sharedplayer](Include--Common--sharedplayer), [widget_records](Include--Menu--widget_records), [types](Include--types)
 - Used By: [reselect](Source--Ai--Nav--reselect)
 - Related Blobs: none

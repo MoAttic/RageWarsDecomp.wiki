@@ -8,17 +8,29 @@ Source: `Include/Ai/player_updateplayercamera.h`, `Source/Ai/player_updateplayer
 
 ## Data
 
+### struct PlayerIntelligence
+
+```c
+struct PlayerIntelligence
+```
+
+The intelligence block of a player character definition.
+
+Behavior:
+
+- Computer players read their skill, comfort ranges, weapon lists, body size and ammo caps from it.
+
 ### struct Desc
 
 ```c
 struct Desc
 ```
 
-A character description with its ammo caps.
+A character definition: the common intelligence header followed by the player block.
 
 Behavior:
 
-- Ammo limits of a character come from the four caps stored here.
+- Ammo limits of a character come from intelligence.ammoMax.
 
 ### struct ViewTuning
 
@@ -352,6 +364,6 @@ Parameters:
 
 ## Related
 
-- Uses: [Include/Ai/Weapon/weapon](Include--Ai--Weapon--weapon), [playerai_updatedelayeddamage__player](Include--Ai--playerai_updatedelayeddamage__player), [shared_pickupgoalnode](Include--Ai--shared_pickupgoalnode), [game_session](Include--Common--game_session), [gameplay_camera](Include--Common--gameplay_camera), [player_action_and_pose_views](Include--Common--player_action_and_pose_views), [small_records](Include--Common--small_records), [types](Include--types), [cteamselect](Source--Ai--cteamselect), [insthdr](Source--Engine--Instance--insthdr), [PLTFMCOL](Source--Engine--Unicol--PLTFMCOL), [instcol](Source--Engine--Unicol--instcol), [gregion](Source--Engine--gregion)
-- Used By: [multiplayeroptions](Include--Common--multiplayeroptions), [Source/Ai/player](Source--Ai--player), [Source/Menu/pak](Source--Menu--pak)
+- Uses: [Include/Ai/Weapon/weapon](Include--Ai--Weapon--weapon), [playerai_updatedelayeddamage__player](Include--Ai--playerai_updatedelayeddamage__player), [game_session](Include--Common--game_session), [gameplay_camera](Include--Common--gameplay_camera), [player_action_and_pose_views](Include--Common--player_action_and_pose_views), [small_records](Include--Common--small_records), [vector](Include--Common--vector), [types](Include--types), [cteamselect](Source--Ai--cteamselect), [insthdr](Source--Engine--Instance--insthdr), [PLTFMCOL](Source--Engine--Unicol--PLTFMCOL), [instcol](Source--Engine--Unicol--instcol), [gregion](Source--Engine--gregion)
+- Used By: [multiplayeroptions](Include--Common--multiplayeroptions), [attack_selectweightedattackbehavior](Include--Game--attack_selectweightedattackbehavior), [Source/Ai/player](Source--Ai--player), [Source/Menu/pak](Source--Menu--pak)
 - Related Blobs: none

@@ -8,29 +8,17 @@ Source: `Include/Common/statepair.h`
 
 ## Data
 
-### struct LinkedCommandEntry
-
-```c
-struct LinkedCommandEntry
-```
-
-No docblock yet.
-
-Behavior:
-
-- Command list entry with a next link, a kind code and a command byte, as established by command list consumers.
-
 ### struct CommandListMenu
 
 ```c
 struct CommandListMenu
 ```
 
-No docblock yet.
+A slider widget seen by the list input handlers.
 
 Behavior:
 
-- Command list menu with a pointer to its first linked command entry and a state word at offset 0x54.
+- Holds the entry widgets that the handlers dim and the step mode that a held control sets.
 
 ## Functions
 
@@ -40,6 +28,6 @@ None.
 
 ## Related
 
-- Uses: [selectionscreenstate](Include--Common--selectionscreenstate), [types](Include--types)
+- Uses: [menu_screen_elements](Include--Common--menu_screen_elements), [selectionscreenstate](Include--Common--selectionscreenstate), [types](Include--types), [Source/menu](Source--menu)
 - Used By: [resident](Source--Frontend--resident), [optiontransition](Source--Menu--optiontransition), [N64_Eng](Source--Ui--Quag--N64_Eng), [match_reason](Source--Ui--Tsmos--Screens--match_reason), [smp_list](Source--Ui--Tsmos--Smp--smp_list), [TSMOS](Source--Ui--Tsmos--TSMOS), [tsmos_settimerstate](Source--Ui--Tsmos--tsmos_settimerstate), [Source/menu](Source--menu)
 - Related Blobs: none

@@ -389,6 +389,6 @@ Parameters:
 
 ## Related
 
-- Uses: [aiprofile](Include--Common--aiprofile), [game_session](Include--Common--game_session), [osviscale](Include--Common--osviscale), [pakqueuestate](Include--Common--pakqueuestate), [player_item_inventory](Include--Common--player_item_inventory), [Include/Menu/Misc/cmenuprofile_opentimedplayerdialog](Include--Menu--Misc--cmenuprofile_opentimedplayerdialog), [built_menu](Include--Menu--built_menu), [player_settings_text](Include--Menu--player_settings_text), [initial_layouts](Include--Multi--initial_layouts)
+- Uses: [aiprofile](Include--Common--aiprofile), [game_session](Include--Common--game_session), [osviscale](Include--Common--osviscale), [pakqueuestate](Include--Common--pakqueuestate), [player_item_inventory](Include--Common--player_item_inventory), [cmenuprofile_opentimedplayerdialog](Include--Menu--Misc--cmenuprofile_opentimedplayerdialog), [built_menu](Include--Menu--built_menu), [player_settings_text](Include--Menu--player_settings_text), [initial_layouts](Include--Multi--initial_layouts)
 - Used By: [item](Source--Multi--item), [variable](Source--Multi--variable), [Source/Ovlgame/player](Source--Ovlgame--player)
 - Related Blobs: none

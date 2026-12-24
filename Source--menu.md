@@ -18,7 +18,7 @@ Arguments of a menu draw event.
 
 Behavior:
 
-- A menu draw handler reads the event words, floats and bytes from this record.
+- Draw handlers MUST place and clip their output by the position, scale, alpha and clip region held here.
 
 ### struct GameOptionsScreen
 
@@ -493,5 +493,5 @@ Returns: zero.
 ## Related
 
 - Uses: [callback](Include--Common--callback), [game_session](Include--Common--game_session), [osviscale](Include--Common--osviscale), [player_join_requests](Include--Common--player_join_requests), [statepair](Include--Common--statepair), [frontend_drawmodelpreview](Include--Frontend--frontend_drawmodelpreview), [game_options_labels](Include--Frontend--game_options_labels), [built_menu](Include--Menu--built_menu), [scroll](Include--Menu--scroll), [rangenode](Include--Render--rangenode), [types](Include--types), [menuimage](Source--Frontend--menuimage), [N64_Eng](Source--Ui--Quag--N64_Eng), [TSMOS](Source--Ui--Tsmos--TSMOS)
-- Used By: [Source/Frontend/menu](Source--Frontend--menu), [Source/Frontend/player](Source--Frontend--player), [slider](Source--Menu--Event--slider), [Source/Menu/Event/widget](Source--Menu--Event--widget), [math_controller_events](Source--Ui--Smos--Controller--math_controller_events), [SM_SMngr](Source--Ui--Smos--SM_SMngr), [Source/Ui/Smos/menu](Source--Ui--Smos--menu), [smp_overlay](Source--Ui--Tsmos--Smp--smp_overlay), [tsmos_updatefrontend](Source--Ui--Tsmos--tsmos_updatefrontend), [smos_screen_events](Source--Ui--smos_screen_events), [Source/frontend](Source--frontend)
+- Used By: [statepair](Include--Common--statepair), [SM_Xlate_layouts](Include--Ui--Smos--SM_Xlate_layouts), [Source/Frontend/menu](Source--Frontend--menu), [Source/Frontend/player](Source--Frontend--player), [slider](Source--Menu--Event--slider), [Source/Menu/Event/widget](Source--Menu--Event--widget), [N64_Eng](Source--Ui--Quag--N64_Eng), [math_controller_events](Source--Ui--Smos--Controller--math_controller_events), [SM_SMngr](Source--Ui--Smos--SM_SMngr), [Source/Ui/Smos/menu](Source--Ui--Smos--menu), [smp_overlay](Source--Ui--Tsmos--Smp--smp_overlay), [tsmos_updatefrontend](Source--Ui--Tsmos--tsmos_updatefrontend), [smos_screen_events](Source--Ui--smos_screen_events), [Source/frontend](Source--frontend)
 - Related Blobs: none

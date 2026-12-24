@@ -14,11 +14,11 @@ Source: `Include/Ui/Quag/N64_Eng.h`, `Source/Ui/Quag/N64_Eng.c`
 struct CommandListController
 ```
 
-Controller state of a command list menu.
+A numeric menu widget seen by its hold repeat handlers.
 
 Behavior:
 
-- Holds the hold repeat state and progress counter that the linked command handlers reset and step while a list entry is held.
+- Holds the children that the command handlers dim or highlight, the value range and the repeat state that a held control steps.
 
 ## Functions
 
@@ -385,6 +385,6 @@ Returns: always 0.
 
 ## Related
 
-- Uses: [record](Include--Common--record), [resident_event_handler](Include--Common--resident_event_handler), [statepair](Include--Common--statepair), [texture](Include--Common--texture), [numeric_widget_event_table](Include--Data--Ui--numeric_widget_event_table), [ribbon_blend_resource_data](Include--Data--Ui--ribbon_blend_resource_data), [rangenode](Include--Render--rangenode), [engine_data_source](Include--System--engine_data_source), [types](Include--types)
+- Uses: [menu_screen_elements](Include--Common--menu_screen_elements), [record](Include--Common--record), [resident_event_handler](Include--Common--resident_event_handler), [statepair](Include--Common--statepair), [texture](Include--Common--texture), [numeric_widget_event_table](Include--Data--Ui--numeric_widget_event_table), [ribbon_blend_resource_data](Include--Data--Ui--ribbon_blend_resource_data), [rangenode](Include--Render--rangenode), [engine_data_source](Include--System--engine_data_source), [types](Include--types), [Source/menu](Source--menu)
 - Used By: [rectangle_draw](Include--Common--rectangle_draw), [node](Source--Frontend--node), [Source/Menu/Event/widget](Source--Menu--Event--widget), [SM_SMngr](Source--Ui--Smos--SM_SMngr), [SM_Xlate](Source--Ui--Smos--SM_Xlate), [Source/Ui/Smos/menu](Source--Ui--Smos--menu), [smp_button](Source--Ui--Tsmos--Smp--smp_button), [smp_overlay](Source--Ui--Tsmos--Smp--smp_overlay), [smp_slider](Source--Ui--Tsmos--Smp--smp_slider), [initfrontendmenus](Source--Ui--Tsmos--initfrontendmenus), [tsmos_initializeeuropeanfrontend](Source--Ui--Tsmos--tsmos_initializeeuropeanfrontend), [tsmos_updatefrontend](Source--Ui--Tsmos--tsmos_updatefrontend), [Source/menu](Source--menu)
 - Related Blobs: none

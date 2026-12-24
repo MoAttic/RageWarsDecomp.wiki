@@ -8,17 +8,31 @@ Source: `Include/Common/brain.h`
 
 ## Data
 
+### struct NavigationStage
+
+```c
+struct NavigationStage
+```
+
+One leg of a navigation route: its two nodes and the score computed for it.
+
+Behavior:
+
+- Route splicing MUST read a stage only after it has been scored.
+
 ### struct Brain
 
 ```c
 struct Brain
 ```
 
-No docblock yet.
+Pointer hazard: Several words hold a different meaning per update; a reader MUST use the member of its own phase.
+
+State of one computer player: route, goals, target, wheel probe, combat timers and ballistic solver.
 
 Behavior:
 
-- Holds computer-player state shared by the frame, pursuit and close-attack updates, including route nodes, goals, target and timers.
+- Frame, pursuit, combat and aiming updates MUST share this one record per computer player.
 
 ## Functions
 
@@ -28,6 +42,6 @@ None.
 
 ## Related
 
-- Uses: [types](Include--types)
-- Used By: [ai_behaviour_types](Include--Common--ai_behaviour_types)
+- Uses: [vector](Include--Common--vector), [types](Include--types)
+- Used By: [actorrec](Include--Common--actorrec), [ai_behaviour_types](Include--Common--ai_behaviour_types), [route_chase_records](Include--Common--route_chase_records), [self](Include--Common--self), [weaponselect](Include--Game--weaponselect)
 - Related Blobs: none

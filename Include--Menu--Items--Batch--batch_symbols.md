@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Menu--Items--player_layouts) | [Up](Home) | [Next](Include--Menu--Misc--cmenuprofile_opentimedplayerdialog)
+[Prev](Include--Menu--Items--game_and_player_options) | [Up](Home) | [Next](Include--Menu--Misc--cmenuprofile_opentimedplayerdialog)
 
 # batch_symbols
 

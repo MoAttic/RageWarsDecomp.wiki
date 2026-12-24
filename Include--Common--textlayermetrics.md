@@ -14,11 +14,11 @@ Source: `Include/Common/textlayermetrics.h`
 struct LayeredText
 ```
 
-No docblock yet.
+A menu entry as the text formatting callbacks read it.
 
 Behavior:
 
-- Layered text entry with a mode, flags, spacing and a per language array of message strings.
+- Text callbacks MUST format into or repoint the message list of this entry.
 
 ### struct StyledMenuTextPanel
 
@@ -26,11 +26,11 @@ Behavior:
 struct StyledMenuTextPanel
 ```
 
-No docblock yet.
+A live menu block as the text drawing code reads it.
 
 Behavior:
 
-- Styled menu text panel with selected index, screen position, entry list and count, alpha and fade, shadow state and bounds data.
+- Text drawing MUST take selection, position, fade and shadow choices from this block.
 
 ### struct PreviewWidget
 
@@ -38,11 +38,11 @@ Behavior:
 struct PreviewWidget
 ```
 
-No docblock yet.
+The 0x188 byte actor definition a preview entry copies and places at the menu.
 
 Behavior:
 
-- Menu preview widget with a position and depth, a direction vector and a size.
+- Preview code MUST copy the whole record, zero its placement words and build its actor from the copy.
 
 ### struct MenuCharacterPreviewState
 
@@ -50,11 +50,11 @@ Behavior:
 struct MenuCharacterPreviewState
 ```
 
-No docblock yet.
+Private block of a menu entry that shows a spinning model.
 
 Behavior:
 
-- Character preview state in a menu holding the selection, a preview widget, an embedded actor, an active flag and a size.
+- Preview code MUST keep the definition copy, the actor and the height together.
 
 ### struct PakMenuVirtualNode
 
@@ -62,11 +62,11 @@ Behavior:
 struct PakMenuVirtualNode
 ```
 
-No docblock yet.
+A live menu block as the list draw dispatcher walks it.
 
 Behavior:
 
-- Controller Pak menu node with a virtual function table pointer at offset 0x14 and a link to the next node.
+- Dispatch MUST call the draw callback of each menu, following the previous links.
 
 ## Functions
 
@@ -76,6 +76,6 @@ None.
 
 ## Related
 
-- Uses: [aiprofile](Include--Common--aiprofile), [level_actor](Include--Common--level_actor), [session_state](Include--Common--session_state), [built_menu](Include--Menu--built_menu), [option_and_text_layer_views](Include--Menu--option_and_text_layer_views), [types](Include--types)
-- Used By: [frontend_video_mode](Include--Common--frontend_video_mode), [respawn_menu_actor](Include--Common--respawn_menu_actor), [timing_world](Include--Common--timing_world), [optioneditstate](Include--Menu--optioneditstate), [player_settings_text](Include--Menu--player_settings_text)
+- Uses: [aiprofile](Include--Common--aiprofile), [level_actor](Include--Common--level_actor), [session_state](Include--Common--session_state), [vector](Include--Common--vector), [built_menu](Include--Menu--built_menu), [option_and_text_layer_views](Include--Menu--option_and_text_layer_views), [types](Include--types)
+- Used By: [frontend_video_mode](Include--Common--frontend_video_mode), [timing_world](Include--Common--timing_world), [optioneditstate](Include--Menu--optioneditstate), [player_settings_text](Include--Menu--player_settings_text)
 - Related Blobs: none

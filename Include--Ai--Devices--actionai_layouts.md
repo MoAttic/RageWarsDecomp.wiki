@@ -18,7 +18,7 @@ Fade input of an action actor.
 
 Behavior:
 
-- An action actor looks more or less see through by the strength stored here.
+- An action actor looks more or less see through by the time stored in motion.timer.
 
 ## Functions
 
@@ -28,6 +28,6 @@ None.
 
 ## Related
 
-- Uses: [types](Include--types)
+- Uses: [rec](Include--Common--rec), [types](Include--types)
 - Used By: [actionai](Source--Ai--Devices--actionai)
 - Related Blobs: none

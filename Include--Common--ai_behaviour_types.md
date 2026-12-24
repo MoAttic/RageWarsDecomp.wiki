@@ -137,5 +137,5 @@ None.
 ## Related
 
 - Uses: [aiprofile](Include--Common--aiprofile), [brain](Include--Common--brain), [resident_event_handler](Include--Common--resident_event_handler), [sharedplayer](Include--Common--sharedplayer), [vector4f](Include--Common--vector4f), [rom_callback_word](Include--Data--rom_callback_word), [types](Include--types)
-- Used By: [farthest](Include--Ai--Nav--farthest), [integerstate2c](Include--Common--integerstate2c), [attack](Source--Ai--Nav--attack), [behaviour](Source--Ai--Nav--behaviour), [targetfollow](Source--Ai--Nav--targetfollow), [Source/Ai/player](Source--Ai--player), [Source/Ai/weapon](Source--Ai--weapon), [weaponai](Source--Ai--weaponai)
+- Used By: [farthest](Include--Ai--Nav--farthest), [integerstate2c](Include--Common--integerstate2c), [route_chase_records](Include--Common--route_chase_records), [attack](Source--Ai--Nav--attack), [behaviour](Source--Ai--Nav--behaviour), [targetfollow](Source--Ai--Nav--targetfollow), [Source/Ai/player](Source--Ai--player), [Source/Ai/weapon](Source--Ai--weapon), [weaponai](Source--Ai--weaponai)
 - Related Blobs: none

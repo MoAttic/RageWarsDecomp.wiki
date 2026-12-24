@@ -8,29 +8,17 @@ Source: `Include/Common/shared_menuselection.h`
 
 ## Data
 
-### struct Shared_MenuSelection
-
-```c
-struct Shared_MenuSelection
-```
-
-No docblock yet.
-
-Behavior:
-
-- Menu selection record that stores the index of the currently selected entry.
-
 ### struct Shared_MenuHandle
 
 ```c
 struct Shared_MenuHandle
 ```
 
-No docblock yet.
+A live menu that links the owning player to the controller that selects.
 
 Behavior:
 
-- Menu handle that links the owning player to the menu selection record.
+- Gives menu handlers the player and the port of the selecting controller.
 
 ### struct Shared_MenuInput
 
@@ -38,11 +26,11 @@ Behavior:
 struct Shared_MenuInput
 ```
 
-No docblock yet.
+A live menu as input handlers read it.
 
 Behavior:
 
-- Menu input record that exposes the controller button bits at offset 0x20.
+- Exposes the controller of the menu to the input tests.
 
 ## Functions
 
@@ -52,6 +40,6 @@ None.
 
 ## Related
 
-- Uses: [runtime_declarations](Include--Common--runtime_declarations), [types](Include--types)
+- Uses: [runtime_declarations](Include--Common--runtime_declarations), [built_menu](Include--Menu--built_menu), [types](Include--types)
 - Used By: [shared_debugfield](Include--Common--shared_debugfield), [handle_unlocked_level_selection_body](Include--Menu--handle_unlocked_level_selection_body)
 - Related Blobs: none

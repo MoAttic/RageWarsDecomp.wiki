@@ -91,14 +91,14 @@ Parameters:
 ### Action_InvokeOwnerCallback
 
 ```c
-void Action_InvokeOwnerCallback(void *callbackContext, Shared_CallbackOwner *callbackOwner);
+void Action_InvokeOwnerCallback(void *callbackContext, ActorMotionState *callbackOwner);
 ```
 
 Runs the update callback of the actor's current state.
 
 Behavior:
 
-- Calls `callbackOwner->hook->callback(callbackContext, callbackOwner)` when both pointers are set.
+- Calls `callbackOwner->hooks->onStep(callbackContext, callbackOwner)` when both pointers are set.
 
 Parameters:
 
@@ -294,7 +294,7 @@ Tests whether the actor's current animation has reached a given fraction of its 
 
 Behavior:
 
-- Passes when `actor->forced` (the animation count at 0xE6) is 1. Otherwise both the current and next animation must equal `cell->pos` (the state's chosen animation), and then either `cell->open` (finished cycles) is nonzero with no blend running (flag 0x400), or the scaled frame count is not above the animation time (blend frames against blend time while blending with fewer than 3 frames).
+- Passes when `actor->forced` (the animation count at 0xE6) is 1. Otherwise both the current and next animation (`teamIdFirst`, `teamIdSecond`) must equal `cell->motion.contactTeam` (the state's chosen animation), and then either `cell->motion.actionPending` (finished cycles) is nonzero with no blend running (flag 0x400), or the scaled frame count is not above the animation time (blend frames against blend time while blending with fewer than 3 frames).
 
 Parameters:
 
@@ -308,6 +308,6 @@ Returns: 1 when the test passes, otherwise 0.
 
 ## Related
 
-- Uses: [animationtriggerdefinition](Include--Common--animationtriggerdefinition), [game_session](Include--Common--game_session), [listheader](Include--Common--listheader), [shared_voidcallback](Include--Common--shared_voidcallback), [world](Include--Common--world), [types](Include--types), [events](Source--Engine--events)
+- Uses: [animationtriggerdefinition](Include--Common--animationtriggerdefinition), [game_session](Include--Common--game_session), [listheader](Include--Common--listheader), [rec](Include--Common--rec), [world](Include--Common--world), [types](Include--types), [events](Source--Engine--events)
 - Used By: none
 - Related Blobs: none

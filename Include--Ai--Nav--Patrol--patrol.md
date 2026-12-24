@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Ai--Nav--searchnode) | [Up](Home) | [Next](Include--Ai--Playerai--playerai_playerai)
+[Prev](Include--Ai--Nav--nav_controller_states) | [Up](Home) | [Next](Include--Ai--Playerai--playerai_playerai)
 
 # patrol
 

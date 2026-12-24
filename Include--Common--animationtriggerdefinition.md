@@ -14,11 +14,11 @@ Source: `Include/Common/animationtriggerdefinition.h`
 struct AnimationTriggerDefinition
 ```
 
-No docblock yet.
+Trigger settings of an actor: flags, animation ids and delay bounds.
 
 Behavior:
 
-- Animation trigger definition. Holds flags, an enabled word, animation ids and minimum and maximum delay bounds, where movement definitions carry event masks instead.
+- Delays MUST be rolled between the two bounds.
 
 ### struct AnimationTriggerResource
 
@@ -26,11 +26,11 @@ Behavior:
 struct AnimationTriggerResource
 ```
 
-No docblock yet.
+An actor definition that wraps an animation trigger.
 
 Behavior:
 
-- Resource record wrapping an animation trigger definition. Holds the resource kind followed by the embedded trigger.
+- The trigger MUST follow the common definition words.
 
 ### struct ActionInfo
 
@@ -38,11 +38,11 @@ Behavior:
 struct ActionInfo
 ```
 
-No docblock yet.
+Action settings of an actor definition.
 
 Behavior:
 
-- Action information block. Holds a flag word and the action duration as a 16 bit value.
+- Timed actions MUST start from these settings.
 
 ### struct Damage
 
@@ -50,11 +50,11 @@ Behavior:
 struct Damage
 ```
 
-No docblock yet.
+Damage stages of an actor definition.
 
 Behavior:
 
-- Damage settings of an actor. Holds flags plus the model, time and threshold byte quads.
+- The lowest threshold above the health share MUST select the stage.
 
 ### struct Health
 
@@ -62,11 +62,11 @@ Behavior:
 struct Health
 ```
 
-No docblock yet.
+Health words of an actor motion state.
 
 Behavior:
 
-- Health state of an actor. Holds the current and maximum health plus the model and time values.
+- Damage MUST NOT leave health below zero.
 
 ### struct Hit
 
@@ -74,11 +74,11 @@ Behavior:
 struct Hit
 ```
 
-No docblock yet.
+A hit delivered to an actor.
 
 Behavior:
 
-- Hit record holding the damage amount at offset 0x4 and the hit flags at offset 0xC.
+- Handlers MUST test the flags before applying damage.
 
 ### struct Action
 
@@ -86,11 +86,11 @@ Behavior:
 struct Action
 ```
 
-No docblock yet.
+The motion state as a timed action uses it.
 
 Behavior:
 
-- Timed action state. Holds the start delay at offset 0x64, plus the timer and duration counters.
+- Setup MUST seed the delay, counter and duration.
 
 ### struct CallbackHolder
 
@@ -98,11 +98,11 @@ Behavior:
 struct CallbackHolder
 ```
 
-No docblock yet.
+The motion hooks as the state callback dispatch sees them.
 
 Behavior:
 
-- Holder of an actor link callback. Stores the callback function pointer at offset 0x8.
+- A null callback MUST be skipped.
 
 ### struct ActorLinkCallbackEvent
 
@@ -110,11 +110,11 @@ Behavior:
 struct ActorLinkCallbackEvent
 ```
 
-No docblock yet.
+The motion state as the state callback dispatch sees it.
 
 Behavior:
 
-- Event passed to an actor link callback. Exposes the callback holder pointer at offset 0x30.
+- A null hook record MUST be skipped.
 
 ### struct Descriptor
 
@@ -122,11 +122,11 @@ Behavior:
 struct Descriptor
 ```
 
-No docblock yet.
+An actor definition as damage handling reads it.
 
 Behavior:
 
-- Actor descriptor view exposing the embedded damage settings at offset 0x14.
+- The damage settings MUST follow the common words.
 
 ### struct Damageable
 
@@ -134,11 +134,11 @@ Behavior:
 struct Damageable
 ```
 
-No docblock yet.
+A level actor that takes damage.
 
 Behavior:
 
-- View of a damageable actor. Exposes the damage stage byte and the descriptor pointer at offset 0x18.
+- Its team byte MUST receive the model stage.
 
 ### struct Cell
 
@@ -146,11 +146,11 @@ Behavior:
 struct Cell
 ```
 
-No docblock yet.
+The motion state as trigger range tests see it.
 
 Behavior:
 
-- View of a map cell. Exposes the position byte at offset 0xCA and the signed open flag after it.
+- The test MUST read the contact team and pending action.
 
 ### struct Access_s32_40
 
@@ -158,11 +158,11 @@ Behavior:
 struct Access_s32_40
 ```
 
-No docblock yet.
+An actor definition as its value word is read.
 
 Behavior:
 
-- Accessor view of a 32 bit integer field located at offset 0x40.
+- The reader MUST NOT modify the definition.
 
 ### struct ActorActionDescriptor
 
@@ -170,11 +170,11 @@ Behavior:
 struct ActorActionDescriptor
 ```
 
-No docblock yet.
+An actor definition as timed action setup reads it.
 
 Behavior:
 
-- Actor descriptor view exposing the embedded action information at offset 0x14.
+- Settings MUST follow the common words.
 
 ### struct Half5324
 
@@ -182,11 +182,11 @@ Behavior:
 struct Half5324
 ```
 
-No docblock yet.
+A sound word split in halves, 0x5324 layout.
 
 Behavior:
 
-- Pair of 16 bit values holding a high half and a sound id for the 0x5324 spawn effect layout.
+- The low half MUST name the sound.
 
 ### struct Word5324
 
@@ -194,11 +194,11 @@ Behavior:
 struct Word5324
 ```
 
-No docblock yet.
+A sound word read whole or in halves, 0x5324 layout.
 
 Behavior:
 
-- Overlays a whole 32 bit word on its high and sound id halves for the 0x5324 spawn effect layout.
+- -1 in the whole word MUST mean no sound.
 
 ### struct Rec5324
 
@@ -206,11 +206,11 @@ Behavior:
 struct Rec5324
 ```
 
-No docblock yet.
+Activation settings in the 0x5324 layout.
 
 Behavior:
 
-- Spawn effect record of the 0x5324 layout. Holds the sound, activation mode, spawn effect kind, sound id word and two effect masks.
+- Activation MUST follow these settings.
 
 ### struct Hold5324
 
@@ -218,11 +218,11 @@ Behavior:
 struct Hold5324
 ```
 
-No docblock yet.
+An actor definition that carries the 0x5324 settings.
 
 Behavior:
 
-- Holder of the 0x5324 spawn effect record, which sits at offset 0x14.
+- The settings MUST follow the common words.
 
 ### struct Pos5324
 
@@ -230,11 +230,11 @@ Behavior:
 struct Pos5324
 ```
 
-No docblock yet.
+An actor position as a vector or three words, 0x5324 layout.
 
 Behavior:
 
-- Position of the 0x5324 spawn object, readable as a vector or as a triple.
+- Both members MUST describe the same point.
 
 ### struct Obj5324
 
@@ -242,11 +242,11 @@ Behavior:
 struct Obj5324
 ```
 
-No docblock yet.
+A level actor as the 0x5324 activation reads it.
 
 Behavior:
 
-- Spawn object of the 0x5324 layout. Holds the position, the holder pointer at offset 0x18 and the flag word at offset 0x108.
+- Activation MUST update the actor flags.
 
 ### struct Half54E0
 
@@ -254,11 +254,11 @@ Behavior:
 struct Half54E0
 ```
 
-No docblock yet.
+A sound word split in halves, 0x54E0 layout.
 
 Behavior:
 
-- Pair of 16 bit values holding a high half and a sound id for the 0x54E0 spawn effect layout.
+- The low half MUST name the sound.
 
 ### struct Word54E0
 
@@ -266,11 +266,11 @@ Behavior:
 struct Word54E0
 ```
 
-No docblock yet.
+A sound word read whole or in halves, 0x54E0 layout.
 
 Behavior:
 
-- Overlays a whole 32 bit word on its high and sound id halves for the 0x54E0 spawn effect layout.
+- -1 in the whole word MUST mean no sound.
 
 ### struct Rec54E0
 
@@ -278,11 +278,11 @@ Behavior:
 struct Rec54E0
 ```
 
-No docblock yet.
+Activation settings in the 0x54E0 layout.
 
 Behavior:
 
-- Spawn effect record of the 0x54E0 layout. Holds the activation mode, spawn effect kind, sound id word and two effect masks.
+- Activation MUST follow these settings.
 
 ### struct Hold54E0
 
@@ -290,11 +290,11 @@ Behavior:
 struct Hold54E0
 ```
 
-No docblock yet.
+An actor definition that carries the 0x54E0 settings.
 
 Behavior:
 
-- Holder of the 0x54E0 spawn effect record, which sits at offset 0x14.
+- The settings MUST follow the common words.
 
 ### struct Pos54E0
 
@@ -302,11 +302,11 @@ Behavior:
 struct Pos54E0
 ```
 
-No docblock yet.
+An actor position as a vector or three words, 0x54E0 layout.
 
 Behavior:
 
-- Position of the 0x54E0 spawn object, readable as a vector or as a triple.
+- Both members MUST describe the same point.
 
 ### struct Obj54E0
 
@@ -314,11 +314,11 @@ Behavior:
 struct Obj54E0
 ```
 
-No docblock yet.
+A level actor as the 0x54E0 activation reads it.
 
 Behavior:
 
-- Spawn object of the 0x54E0 layout. Holds the position, the holder pointer at offset 0x18 and the flag word at offset 0x108.
+- Activation MUST update the actor flags.
 
 ### struct SpawnDefinition
 
@@ -326,11 +326,11 @@ Behavior:
 struct SpawnDefinition
 ```
 
-No docblock yet.
+What a spawner creates.
 
 Behavior:
 
-- Definition of a spawned object. Holds flags, kind, id, selector, initial velocity and spawn count.
+- The kind MUST select the spawn path.
 
 ### struct SpawnDispatchDefinition
 
@@ -338,11 +338,11 @@ Behavior:
 struct SpawnDispatchDefinition
 ```
 
-No docblock yet.
+A spawner definition with its spawn settings.
 
 Behavior:
 
-- Dispatch wrapper of a spawn definition, which sits at offset 0x14 after a header.
+- The settings MUST follow the header.
 
 ### struct SpawnDispatchActor
 
@@ -350,11 +350,11 @@ Behavior:
 struct SpawnDispatchActor
 ```
 
-No docblock yet.
+A spawned level actor and its list link.
 
 Behavior:
 
-- Actor that dispatches spawns. Holds the position, world and definition pointers, the state word and the link to the next actor.
+- A new spawn MUST clear the state word.
 
 ### struct SpawnDispatchObject
 
@@ -362,11 +362,11 @@ Behavior:
 struct SpawnDispatchObject
 ```
 
-No docblock yet.
+A spawner level actor.
 
 Behavior:
 
-- Object created by a spawn dispatch. Holds the position, world, dispatch definition, rotation, motion quaternion and scale.
+- Spawns MUST start at its position.
 
 ### struct SpawnDispatchOwner
 
@@ -374,11 +374,11 @@ Behavior:
 struct SpawnDispatchOwner
 ```
 
-No docblock yet.
+The motion state as spawners and damageable actors install their handlers.
 
 Behavior:
 
-- Owner of a spawn dispatch. Holds the callback table, update, draw and hit handlers, the spawn id and the remaining spawn count.
+- Installation MUST set every handler.
 
 ### struct SpawnDispatchConfig
 
@@ -386,11 +386,11 @@ Behavior:
 struct SpawnDispatchConfig
 ```
 
-No docblock yet.
+Game settings as spawn dispatch reads them.
 
 Behavior:
 
-- Configuration of a spawn dispatch. Exposes the enabled byte at offset 0x1D.
+- Dispatch MUST test the pickup switch.
 
 ## Functions
 
@@ -400,6 +400,6 @@ None.
 
 ## Related
 
-- Uses: [resident_event_handler](Include--Common--resident_event_handler), [sharedplayer](Include--Common--sharedplayer), [vector4f](Include--Common--vector4f), [types](Include--types)
+- Uses: [level_actor](Include--Common--level_actor), [rec](Include--Common--rec), [resident_event_handler](Include--Common--resident_event_handler), [sharedplayer](Include--Common--sharedplayer), [vector4f](Include--Common--vector4f), [types](Include--types)
 - Used By: [actionai](Source--Ai--Devices--actionai), [actionhit](Source--Ai--Devices--actionhit), [damageai](Source--Ai--Devices--damageai), [devicecallback](Source--Ai--Devices--devicecallback), [Source/Ai/Devices/movingai](Source--Ai--Devices--movingai), [playermatrix](Source--Ai--Devices--playermatrix), [spawnai](Source--Ai--Devices--spawnai), [turretai](Source--Ai--Enemies--turretai), [Source/Ai/player](Source--Ai--player), [playerai](Source--Ai--playerai), [Source/Ai/weapon](Source--Ai--weapon), [events](Source--Engine--events), [ghot](Source--Engine--ghot), [particle](Source--Engine--particle), [Source/Engine/scene](Source--Engine--scene), [pickup](Source--pickup)
 - Related Blobs: none

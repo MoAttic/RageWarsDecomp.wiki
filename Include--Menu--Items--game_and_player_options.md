@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Menu--Build--earlier_menu) | [Up](Home) | [Next](Include--Menu--Items--player_layouts)
+[Prev](Include--Menu--Build--earlier_menu) | [Up](Home) | [Next](Include--Menu--Items--Batch--batch_symbols)
 
 # game_and_player_options
 
