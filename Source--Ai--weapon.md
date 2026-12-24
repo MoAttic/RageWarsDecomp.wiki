@@ -643,6 +643,6 @@ Parameters:
 
 ## Related
 
-- Uses: [Include/Ai/Weapon/weapon](Include--Ai--Weapon--weapon), [ai_behaviour_types](Include--Common--ai_behaviour_types), [animationtriggerdefinition](Include--Common--animationtriggerdefinition), [rangenode](Include--Render--rangenode)
+- Uses: [Include/Ai/Weapon/weapon](Include--Ai--Weapon--weapon), [ai_behaviour_types](Include--Common--ai_behaviour_types), [animationtriggerdefinition](Include--Common--animationtriggerdefinition), [rangenode](Include--Render--rangenode), [weapon_initializechargeandstartupcues_data](Include--Render--weapon_initializechargeandstartupcues_data)
 - Used By: none
 - Related Blobs: none

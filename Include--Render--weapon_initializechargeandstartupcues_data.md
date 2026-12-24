@@ -29,5 +29,5 @@ None.
 ## Related
 
 - Uses: [gameplay_transition](Include--Common--gameplay_transition), [player_score_table](Include--Common--player_score_table), [weapon_marker_and_profile_views](Include--Common--weapon_marker_and_profile_views)
-- Used By: [Source/Ai/player](Source--Ai--player), [weaponai](Source--Ai--weaponai), [particle](Source--Engine--particle), [ai](Source--ai)
+- Used By: [Source/Ai/player](Source--Ai--player), [Source/Ai/weapon](Source--Ai--weapon), [weaponai](Source--Ai--weaponai), [particle](Source--Engine--particle), [ai](Source--ai)
 - Related Blobs: none

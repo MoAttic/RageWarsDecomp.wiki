@@ -123,5 +123,5 @@ Parameters:
 ## Related
 
 - Uses: [vertex_light_and_actor_views](Include--Actors--vertex_light_and_actor_views), [gameplay_sound_table](Include--Common--gameplay_sound_table), [level_actor](Include--Common--level_actor), [listheader](Include--Common--listheader), [resident_event_handler](Include--Common--resident_event_handler), [runtime_declarations](Include--Common--runtime_declarations), [trigger_and_float_value_operations](Include--Common--trigger_and_float_value_operations), [vector4f](Include--Common--vector4f), [world](Include--Common--world), [rangenode](Include--Render--rangenode), [types](Include--types), [Source/Engine/session](Source--Engine--session)
-- Used By: [Include/Engine/Instance/Statinst/statinst](Include--Engine--Instance--Statinst--statinst), [Source/Engine/scene](Source--Engine--scene), [trigger_links](Source--Engine--trigger_links)
+- Used By: [Include/Engine/Instance/Statinst/statinst](Include--Engine--Instance--Statinst--statinst), [decmprsr](Source--Engine--Cache--decmprsr), [Source/Engine/scene](Source--Engine--scene), [trigger_links](Source--Engine--trigger_links)
 - Related Blobs: none

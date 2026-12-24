@@ -215,7 +215,14 @@ Parameters:
 static inline s32 Engine_TestInstanceBit(Shared_World *world, ObjB *instance);
 ```
 
-No docblock yet.
+Tests an instance's bit in the state mask of the current level.
+
+Parameters:
+
+- `world`: World that holds the bit sections.
+- `instance`: Placed instance.
+
+Returns: 1 when the bit is set, otherwise 0.
 
 ### Scene_BuildPlacedInstances
 
@@ -305,7 +312,13 @@ Parameters:
 static __inline__ s32 SceneFindShip(SceneModelIdTable *table);
 ```
 
-No docblock yet.
+Finds the ship model, id 51, in a scene model table.
+
+Parameters:
+
+- `table`: Model id table.
+
+Returns: Its index, or -1 when the scene has no ship.
 
 ### Scene_DrawVisibleInstances
 
@@ -328,6 +341,6 @@ Parameters:
 
 ## Related
 
-- Uses: [farthest](Include--Ai--Nav--farthest), [animationtriggerdefinition](Include--Common--animationtriggerdefinition), [colorentry](Include--Common--colorentry), [hud_effects](Include--Common--hud_effects), [level_actor](Include--Common--level_actor), [level_goal](Include--Common--level_goal), [objb](Include--Common--objb), [player_join_requests](Include--Common--player_join_requests), [results_text](Include--Common--results_text), [runtime_declarations](Include--Common--runtime_declarations), [scene_switch](Include--Common--scene_switch), [sharedplayer](Include--Common--sharedplayer), [small_records](Include--Common--small_records), [track_spline](Include--Common--track_spline), [world](Include--Common--world), [character_preview](Include--Data--CharacterPreview--character_preview), [Include/Engine/Instance/Statinst/statinst](Include--Engine--Instance--Statinst--statinst), [frontend_address_symbols](Include--Frontend--frontend_address_symbols), [ovlgame_initializeplayerpool](Include--Ovlgame--ovlgame_initializeplayerpool), [scene_dispatchandrecyclequeuedtriggers](Include--Ovlgame--scene_dispatchandrecyclequeuedtriggers), [sceneprimaryactors](Include--Scene--sceneprimaryactors), [simple_instance_record](Include--Scene--simple_instance_record), [engine_data_source](Include--System--engine_data_source), [types](Include--types), [cbarrel](Source--Ai--cbarrel), [link](Source--Engine--link), [map](Source--Engine--map), [Source/Engine/session](Source--Engine--session)
+- Uses: [farthest](Include--Ai--Nav--farthest), [animationtriggerdefinition](Include--Common--animationtriggerdefinition), [colorentry](Include--Common--colorentry), [hud_effects](Include--Common--hud_effects), [level_actor](Include--Common--level_actor), [level_goal](Include--Common--level_goal), [objb](Include--Common--objb), [player_join_requests](Include--Common--player_join_requests), [results_text](Include--Common--results_text), [runtime_declarations](Include--Common--runtime_declarations), [scene_switch](Include--Common--scene_switch), [sharedplayer](Include--Common--sharedplayer), [small_records](Include--Common--small_records), [track_spline](Include--Common--track_spline), [world](Include--Common--world), [character_preview](Include--Data--CharacterPreview--character_preview), [Include/Engine/Instance/Statinst/statinst](Include--Engine--Instance--Statinst--statinst), [Include/Engine/cache](Include--Engine--cache), [frontend_address_symbols](Include--Frontend--frontend_address_symbols), [ovlgame_initializeplayerpool](Include--Ovlgame--ovlgame_initializeplayerpool), [scene_dispatchandrecyclequeuedtriggers](Include--Ovlgame--scene_dispatchandrecyclequeuedtriggers), [sceneprimaryactors](Include--Scene--sceneprimaryactors), [simple_instance_record](Include--Scene--simple_instance_record), [engine_data_source](Include--System--engine_data_source), [types](Include--types), [cbarrel](Source--Ai--cbarrel), [link](Source--Engine--link), [map](Source--Engine--map), [Source/Engine/session](Source--Engine--session)
 - Used By: [level_spawn](Include--Common--level_spawn), [player_controller_reset_views](Include--Render--player_controller_reset_views), [scene_updateanddrawworld](Include--Scene--scene_updateanddrawworld), [Source/Menu/Items/scene](Source--Menu--Items--scene), [Source/Ovlgame/scene](Source--Ovlgame--scene)
 - Related Blobs: none

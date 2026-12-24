@@ -84,6 +84,8 @@ Parameters:
 
 - `resourceLoadWorker`: Worker to drain.
 
+Returns: No meaningful value. The function ends without a return statement.
+
 ### Cache_RunResourceLoadWorkerUs
 
 ```c
@@ -152,6 +154,6 @@ Parameters:
 
 ## Related
 
-- Uses: [heap_arena](Include--Common--heap_arena), [cache_recycleloadrequest](Include--Texture--cache_recycleloadrequest)
+- Uses: [heap_arena](Include--Common--heap_arena), [cache_recycleloadrequest](Include--Texture--cache_recycleloadrequest), [link](Source--Engine--link)
 - Used By: none
 - Related Blobs: none
