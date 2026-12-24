@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Menu--pak_action_prompt) | [Up](Home) | [Next](Include--Menu--pak_load)
+[Prev](Include--Menu--options_types) | [Up](Home) | [Next](Include--Menu--pak_load)
 
 # pak_directory_views
 
@@ -8,29 +8,17 @@ Source: `Include/Menu/pak_directory_views.h`
 
 ## Data
 
-### struct PakDirectoryEntryKindView
-
-```c
-struct PakDirectoryEntryKindView
-```
-
-No docblock yet.
-
-### struct Device
-
-```c
-struct Device
-```
-
-No docblock yet.
-
 ### struct PakDirectory
 
 ```c
 struct PakDirectory
 ```
 
-No docblock yet.
+A pak directory with its free note count and its 16 note states.
+
+Behavior:
+
+- Lists the notes on a controller pak and how many more fit, which the pak browser reads to show the directory.
 
 ## Functions
 

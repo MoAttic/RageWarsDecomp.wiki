@@ -16,6 +16,10 @@ struct ArgbColor
 
 No docblock yet.
 
+Behavior:
+
+- Big endian AARRGGBB color argument used by the rectangle renderer. Holds alpha at byte 0, then red, green and blue, with no padding.
+
 ## Functions
 
 None.
@@ -25,5 +29,5 @@ None.
 ## Related
 
 - Uses: [types](Include--types)
-- Used By: [source](Include--Ai--source), [navigation_actor_search_views](Include--Common--navigation_actor_search_views), [combine](Source--Menu--Gfx--combine)
+- Used By: [navigation_actor_search_views](Include--Common--navigation_actor_search_views), [combine](Source--Menu--Gfx--combine)
 - Related Blobs: none

@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Common--measured_storage) | [Up](Home) | [Next](Include--Common--menu_initializeoptionsscene)
+[Prev](Include--Common--material_tree) | [Up](Home) | [Next](Include--Common--menu_match_globals)
 
 # memory_stream_buffer
 
@@ -15,6 +15,10 @@ struct MemoryStreamBuffer
 ```
 
 No docblock yet.
+
+Behavior:
+
+- In-memory stream buffer with a data pointer, byte cursor, size, open state and ready flag.
 
 ## Functions
 

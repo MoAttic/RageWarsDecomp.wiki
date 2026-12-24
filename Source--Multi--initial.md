@@ -14,7 +14,11 @@ Source: `Include/Multi/initial.h`, `Source/Multi/initial.c`
 struct HolderMultiIsPlayerItemAvailable
 ```
 
-No docblock yet.
+Holder of the player item availability.
+
+Behavior:
+
+- The item availability code reads the player, fade and alpha through this layout.
 
 ### struct MultiplayerAvailabilityItem
 
@@ -22,15 +26,11 @@ No docblock yet.
 struct MultiplayerAvailabilityItem
 ```
 
-No docblock yet.
+Menu item of multiplayer availability.
 
-### struct MultiplayerItemAvailabilityView
+Behavior:
 
-```c
-struct MultiplayerItemAvailabilityView
-```
-
-No docblock yet.
+- The availability code reads the availability state and the item widget through this layout.
 
 ### struct ControllerPakDialogContext
 
@@ -38,15 +38,11 @@ No docblock yet.
 struct ControllerPakDialogContext
 ```
 
-No docblock yet.
+Context of the controller pak dialogs.
 
-### struct TypedMenuVariableView
+Behavior:
 
-```c
-struct TypedMenuVariableView
-```
-
-No docblock yet.
+- The pak dialogs read the player and the controller port through this layout.
 
 ### struct Part
 
@@ -54,23 +50,11 @@ No docblock yet.
 struct Part
 ```
 
-No docblock yet.
+Part with an active flag.
 
-### struct FlagOwnerMultiResetPlayerGameOverTimer
+Behavior:
 
-```c
-struct FlagOwnerMultiResetPlayerGameOverTimer
-```
-
-No docblock yet.
-
-### struct HolderMultiResetPlayerGameOverTimer
-
-```c
-struct HolderMultiResetPlayerGameOverTimer
-```
-
-No docblock yet.
+- Setup code reads whether the part is active through this layout.
 
 ## Functions
 
@@ -80,7 +64,17 @@ No docblock yet.
 s32 Initial_ToggleMenuRowOption(s32 *optionValue);
 ```
 
-No docblock yet.
+Flips the multiplayer rule that belongs to a menu row.
+
+Behavior:
+
+- Choosing a rule row switches its on or off rule byte in the game settings.
+
+Parameters:
+
+- `optionValue`: Row record whose first word names the rule row.
+
+Returns: Always 0.
 
 ### Initial_OpenMatchSetupMenu
 
@@ -90,13 +84,25 @@ s32 Initial_OpenMatchSetupMenu(void *owner, void *menuOwner, void *menuContext);
 
 Forwards menuOwner through and menuContext as the first parameter, adding the g_matchSetupMenuResource_Initial record.
 
+Behavior:
+
+- The match setup menu opens.
+
 ### Initial_ProbeMenuControllerPak
 
 ```c
 void Initial_ProbeMenuControllerPak(struct Shared_PakMenu *menu);
 ```
 
-No docblock yet.
+Enables the controller pak of the menu owner's port and probes it.
+
+Behavior:
+
+- The pak of the owner's port is switched on and its status is read.
+
+Parameters:
+
+- `menu`: Pak menu whose owner names the port.
 
 ### Initial_EnableMenuControllerPak
 
@@ -104,7 +110,15 @@ No docblock yet.
 void Initial_EnableMenuControllerPak(void *menu);
 ```
 
-No docblock yet.
+Enables the controller pak of the dialog's port.
+
+Behavior:
+
+- The pak of that port is switched on and no pak message is pending.
+
+Parameters:
+
+- `menu`: Dialog context that names the controller.
 
 ### Initial_OpenDialogWithControllerPak
 
@@ -114,21 +128,47 @@ s32 Initial_OpenDialogWithControllerPak(void *owner, ControllerPakDialogContext 
 
 Marks dialog's inner record's byte tag via Control_EnableControllerPak_CmenuprofileOpentimedplayerdialog, then hands the record and dialog's fields to Menu_OpenDialog; ignores owner.
 
+Behavior:
+
+- The pak of the dialog's port is switched on, and the pak enabled dialog opens for that player.
+
 ### Initial_OpenDialogAfterTimerReset
 
 ```c
 s32 Initial_OpenDialogAfterTimerReset(void *owner, Arg1Struct *dialog);
 ```
 
-No docblock yet.
+Clears the pak message timer flag and opens the pak ready dialog.
+
+Behavior:
+
+- The pending pak message is cleared and the pak ready dialog opens for the player.
+
+Parameters:
+
+- `owner`: Menu owner, unused.
+- `dialog`: Dialog context with the player and controller.
+
+Returns: Always 1.
 
 ### Initial_RequestTransitionWithPakDisabled
 
 ```c
-s32 Initial_RequestTransitionWithPakDisabled(void *owner, ControllerPortOwnerView *dialog);
+s32 Initial_RequestTransitionWithPakDisabled(void *owner, MenuBuildState *dialog);
 ```
 
 Clears the g_gameSession record and g_initialMatchStartPending, then re-registers the target through Control_DisableControllerPakDe.
+
+Behavior:
+
+- The session is asked to change state, the pending match start is cleared and the pak of the dialog's port is switched off.
+
+Parameters:
+
+- `owner`: Menu owner, not used.
+- `dialog`: Menu whose input controller names the port to switch off.
+
+Returns: Always 1.
 
 ### Initial_SelectInitialController
 
@@ -136,7 +176,16 @@ Clears the g_gameSession record and g_initialMatchStartPending, then re-register
 void Initial_SelectInitialController(void *owner, struct MenuBuildState *menu);
 ```
 
-No docblock yet.
+Starts a match with the controller that pressed A.
+
+Behavior:
+
+- The match becomes a non local game with all players disabled, the first pad that presses A is remembered, and the match transition begins.
+
+Parameters:
+
+- `owner`: Menu owner, unused.
+- `menu`: Menu build state that receives the selected controller.
 
 ### Initial_UpdateMultiplayerAvailability
 
@@ -146,13 +195,29 @@ s32 Initial_UpdateMultiplayerAvailability(void *owner, MultiplayerAvailabilityIt
 
 Clears or sets bit 24 of item's record's flags depending on how many of Control_CountConnectedControllers_FrontendUpdateplayercountscreen's four slots are active, and demotes item->availability from state 2 to 1 in the low-count case.
 
+Behavior:
+
+- Multiplayer is greyed out when fewer than two controllers are connected, and offered when two or more are.
+
 ### Initial_OpenLocalPlayerSetup
 
 ```c
 s32 Initial_OpenLocalPlayerSetup(void *first, void *second, void *third);
 ```
 
-No docblock yet.
+Opens the local player setup menu.
+
+Behavior:
+
+- The game becomes a local game with all players disabled, and the local player setup menu opens.
+
+Parameters:
+
+- `first`: Unused menu argument.
+- `second`: Menu owner passed to the menu.
+- `third`: Menu context passed to the menu.
+
+Returns: Always 1.
 
 ### Initial_OpenDialogBottomRow
 
@@ -160,7 +225,19 @@ No docblock yet.
 s32 Initial_OpenDialogBottomRow(void *first, void *second, void *third);
 ```
 
-No docblock yet.
+Opens the bottom row dialog menu.
+
+Behavior:
+
+- The bottom row dialog menu opens.
+
+Parameters:
+
+- `first`: Unused menu argument.
+- `second`: Menu owner passed to the menu.
+- `third`: Menu context passed to the menu.
+
+Returns: Always 1.
 
 ### Initial_OpenDialogTopRow
 
@@ -168,7 +245,19 @@ No docblock yet.
 s32 Initial_OpenDialogTopRow(void *first, void *second, void *third);
 ```
 
-No docblock yet.
+Opens the top row dialog menu.
+
+Behavior:
+
+- The top row dialog menu opens.
+
+Parameters:
+
+- `first`: Unused menu argument.
+- `second`: Menu owner passed to the menu.
+- `third`: Menu context passed to the menu.
+
+Returns: Always 1.
 
 ### Initial_OpenDialogMiddleRow
 
@@ -176,7 +265,19 @@ No docblock yet.
 s32 Initial_OpenDialogMiddleRow(void *first, void *second, void *third);
 ```
 
-No docblock yet.
+Opens the middle row dialog menu.
+
+Behavior:
+
+- The middle row dialog menu opens.
+
+Parameters:
+
+- `first`: Unused menu argument.
+- `second`: Menu owner passed to the menu.
+- `third`: Menu context passed to the menu.
+
+Returns: Always 1.
 
 ### Initial_OpenTrackPreviewMenu
 
@@ -184,7 +285,19 @@ No docblock yet.
 s32 Initial_OpenTrackPreviewMenu(void *first, void *second, void *third);
 ```
 
-No docblock yet.
+Opens the music preview menu.
+
+Behavior:
+
+- The current audio stops, the music setting is saved and switched to the preview choice, and the preview menu opens.
+
+Parameters:
+
+- `first`: Unused menu argument.
+- `second`: Menu owner passed to the menu.
+- `third`: Menu context passed to the menu.
+
+Returns: Always 1.
 
 ### Initial_ReturnSuccess
 
@@ -192,7 +305,13 @@ No docblock yet.
 s32 Initial_ReturnSuccess(void);
 ```
 
-No docblock yet.
+Placeholder that reports success by returning one.
+
+Behavior:
+
+- The caller is told the step succeeded.
+
+Returns: Always 1.
 
 ### Initial_RequestSessionTransition
 
@@ -200,7 +319,13 @@ No docblock yet.
 s32 Initial_RequestSessionTransition(void);
 ```
 
-No docblock yet.
+Asks the session to change state.
+
+Behavior:
+
+- The session is asked to move to its transition target.
+
+Returns: Always 1.
 
 ### Initial_OpenInitialDialog
 
@@ -208,7 +333,19 @@ No docblock yet.
 s32 Initial_OpenInitialDialog(void *first, void *second, void *third);
 ```
 
-No docblock yet.
+Opens the first dialog menu.
+
+Behavior:
+
+- The first dialog menu opens.
+
+Parameters:
+
+- `first`: Unused menu argument.
+- `second`: Menu owner passed to the menu.
+- `third`: Menu context passed to the menu.
+
+Returns: Always 1.
 
 ### Initial_ResetPlayerGameOverTimer
 
@@ -216,12 +353,20 @@ No docblock yet.
 void Initial_ResetPlayerGameOverTimer(HolderMultiResetPlayerGameOverTimer *holder);
 ```
 
-No docblock yet.
+Restarts the game over timer.
+
+Behavior:
+
+- The game over timer goes back to 120 and the owner widget loses its flag bit.
+
+Parameters:
+
+- `holder`: Holder whose owner widget loses its flag.
 
 ---
 
 ## Related
 
-- Uses: [game_session](Include--Common--game_session), [pakqueuestate](Include--Common--pakqueuestate), [player_item_inventory](Include--Common--player_item_inventory), [Include/Menu/Misc/cmenuprofile_opentimedplayerdialog](Include--Menu--Misc--cmenuprofile_opentimedplayerdialog), [built_menu](Include--Menu--built_menu), [player_settings_text](Include--Menu--player_settings_text)
+- Uses: [game_session](Include--Common--game_session), [osviscale](Include--Common--osviscale), [pakqueuestate](Include--Common--pakqueuestate), [player_item_inventory](Include--Common--player_item_inventory), [Include/Menu/Misc/cmenuprofile_opentimedplayerdialog](Include--Menu--Misc--cmenuprofile_opentimedplayerdialog), [built_menu](Include--Menu--built_menu), [player_settings_text](Include--Menu--player_settings_text), [initial_layouts](Include--Multi--initial_layouts)
 - Used By: [item](Source--Multi--item), [variable](Source--Multi--variable), [Source/Ovlgame/player](Source--Ovlgame--player)
 - Related Blobs: none

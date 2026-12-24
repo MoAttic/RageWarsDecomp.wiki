@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Menu--Pak--snapshot_payload) | [Up](Home) | [Next](Include--Multi--setup_setupnamespinner)
+[Prev](Include--Multi--initial_layouts) | [Up](Home) | [Next](Include--Multi--setup_setupnamespinner)
 
 # player_slots
 
@@ -14,7 +14,11 @@ Source: `Include/Multi/player_slots.h`
 struct PlayerSlot
 ```
 
-No docblock yet.
+One player slot of the setup screens.
+
+Behavior:
+
+- Setup code reads the state of a slot through this layout.
 
 ### struct PlayerSlotTable
 
@@ -22,7 +26,11 @@ No docblock yet.
 struct PlayerSlotTable
 ```
 
-No docblock yet.
+Table of the four player slots.
+
+Behavior:
+
+- Setup code walks the four player slots through this table.
 
 ## Functions
 
@@ -33,5 +41,5 @@ None.
 ## Related
 
 - Uses: [types](Include--types)
-- Used By: none
+- Used By: [scenariosetupscreen](Source--Ui--Tsmos--Screens--scenariosetupscreen)
 - Related Blobs: none

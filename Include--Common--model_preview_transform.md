@@ -8,22 +8,6 @@ Source: `Include/Common/model_preview_transform.h`
 
 ## Data
 
-### struct ModelPreviewRotationSpeedView
-
-```c
-struct ModelPreviewRotationSpeedView
-```
-
-No docblock yet.
-
-### struct ModelPreviewPositionView
-
-```c
-struct ModelPreviewPositionView
-```
-
-No docblock yet.
-
 ### struct StateFrontendInitModelPreviewTransform
 
 ```c
@@ -32,13 +16,9 @@ struct StateFrontendInitModelPreviewTransform
 
 No docblock yet.
 
-### struct PreviewRotationView
+Behavior:
 
-```c
-struct PreviewRotationView
-```
-
-No docblock yet.
+- Initial transform of a model preview with a scale vector, a position vector, a rotation vector, a rotation speed vector and a model id.
 
 ## Functions
 

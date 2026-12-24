@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Texture--textload_loadtextureframe) | [Up](Home) | [Next](Include--WeaponStateTables--weapon_state_tables)
+[Prev](Include--Texture--textload_loadtextureframe) | [Up](Home) | [Next](Include--Ui--Smos--SM_Xlate_layouts)
 
 # track_drawtrackoverlay
 
@@ -14,7 +14,11 @@ Source: `Include/Track/track_drawtrackoverlay.h`
 struct TrackRequestIds
 ```
 
-No docblock yet.
+Track and variant ids of a request.
+
+Behavior:
+
+- The track overlay reads the track id and the variant id through this layout.
 
 ## Functions
 

@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Ai--playerai_updatedelayeddamage__player) | [Up](Home) | [Next](Include--Ai--source)
+[Prev](Include--Ai--playerai_updatedelayeddamage__player) | [Up](Home) | [Next](Include--Ai--weapon_fire_state_table_row)
 
 # shared_pickupgoalnode
 
@@ -14,7 +14,11 @@ Source: `Include/Ai/shared_pickupgoalnode.h`
 struct Shared_PickupGoalNode
 ```
 
-No docblock yet.
+A pickup goal node of the navigation graph.
+
+Behavior:
+
+- Computer players treat the node as a place to run to for a pickup, within its radius.
 
 ## Functions
 

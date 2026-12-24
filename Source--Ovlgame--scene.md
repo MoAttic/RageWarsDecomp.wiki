@@ -32,7 +32,16 @@ No docblock yet.
 void Scene_LoadSceneResources(struct Shared_World *sceneToLoad, s32 cartridgeBankKey);
 ```
 
-No docblock yet.
+Resets the scene state, then requests every pack section and directory of the cartridge bank into the scene and loads the level resources.
+
+Behavior:
+
+- The scene is reset and all the level's packs, directories and resources are requested so the level can be built.
+
+Parameters:
+
+- `sceneToLoad`: World whose resource handles and counters are filled.
+- `cartridgeBankKey`: Cartridge bank key that selects the level data.
 
 ### Scene_LoadSceneLight
 
@@ -40,7 +49,15 @@ No docblock yet.
 void Scene_LoadSceneLight(Shared_World *scene);
 ```
 
-No docblock yet.
+Copies the level's ambient and directional light into the player model lighting and normalizes the light direction.
+
+Behavior:
+
+- The level's ambient and directional light become the player model lighting, and the light direction is normalised.
+
+Parameters:
+
+- `scene`: World whose level info supplies the lighting.
 
 ### Scene_FreeSceneResources
 
@@ -48,7 +65,15 @@ No docblock yet.
 void Scene_FreeSceneResources(Shared_World *sceneToFree);
 ```
 
-No docblock yet.
+Stops the voices, releases every scene resource handle and frees the navigation search nodes.
+
+Behavior:
+
+- All sound stops and every resource of the scene is released.
+
+Parameters:
+
+- `sceneToFree`: World whose resources are released.
 
 ### groupHas
 
@@ -56,7 +81,14 @@ No docblock yet.
 static inline s32 groupHas(Shared_World *world, s32 n);
 ```
 
-No docblock yet.
+Tests a bit of the current level's visibility group bitmap.
+
+Parameters:
+
+- `world`: World whose current level selects the bitmap.
+- `n`: Bit index to test.
+
+Returns: Nonzero when the bit is set, otherwise 0.
 
 ### Scene_UnpackVisibilityGeometry
 
@@ -64,7 +96,16 @@ No docblock yet.
 void Scene_UnpackVisibilityGeometry(Shared_World *world, void ***handle);
 ```
 
-No docblock yet.
+Binds a loaded collision mesh to the world: records the vertex and face lists, files the 48 trigger timers and sets the flags of each record by its visibility group.
+
+Behavior:
+
+- The collision mesh is unpacked and the world gets its record lists and trigger timers.
+
+Parameters:
+
+- `world`: World that receives the record arrays and trigger timers.
+- `handle`: Resource handle of the unpacked mesh.
 
 ### testBit
 
@@ -72,7 +113,14 @@ No docblock yet.
 static inline s32 testBit(s32 n, u8 *bits);
 ```
 
-No docblock yet.
+Tests a bit in a byte array.
+
+Parameters:
+
+- `n`: Bit index to test.
+- `bits`: Byte array holding the bits.
+
+Returns: Nonzero when the bit is set, otherwise 0.
 
 ### Scene_BuildCollisionGeometry
 
@@ -80,7 +128,16 @@ No docblock yet.
 void Scene_BuildCollisionGeometry(Shared_World *world, CollisionBuildMeshHandle **handle);
 ```
 
-No docblock yet.
+Packs a collision mesh into one allocated block, building a triangle record per face and flagging triangles by group bit, callback and neighbours.
+
+Behavior:
+
+- The collision mesh becomes one block of triangle records that the game can test shots and movement against.
+
+Parameters:
+
+- `world`: World whose minimum collision height is lowered to the vertices.
+- `handle`: Resource handle of the unpacked mesh, replaced by the built block.
 
 ### Scene_BuildPlacedActors
 
@@ -88,7 +145,16 @@ No docblock yet.
 void Scene_BuildPlacedActors(Shared_World *world, struct CacheResourceNode **handle);
 ```
 
-No docblock yet.
+Builds the placed actor array from the resource, assigns spawn points to the players and links each actor to its nearest peer.
+
+Behavior:
+
+- The level's actors are created and the players are given their spawn points.
+
+Parameters:
+
+- `world`: World that receives the actor array and counts.
+- `handle`: Resource handle of the placed actor records.
 
 ### Scene_LoadGridCells
 
@@ -96,7 +162,15 @@ No docblock yet.
 void Scene_LoadGridCells(Shared_World *level);
 ```
 
-No docblock yet.
+Loads every empty cell of the level tile grid, registers the geometry and model variants of its objects and releases the temporary handles.
+
+Behavior:
+
+- Every cell of the level grid is loaded with the geometry and models its objects need.
+
+Parameters:
+
+- `level`: World whose grid bounds and sections are scanned.
 
 ### Scene_InitPreview
 
@@ -104,7 +178,16 @@ No docblock yet.
 void Scene_InitPreview(Shared_World *world, s32 level);
 ```
 
-No docblock yet.
+Loads both preview buffers and resets the preview state and timer.
+
+Behavior:
+
+- The preview starts from its two stored buffers with its timer set.
+
+Parameters:
+
+- `world`: World whose preview state is reset.
+- `level`: Level number, unused.
 
 ### Scene_LoadPreviewBufferA
 
@@ -112,7 +195,15 @@ No docblock yet.
 void Scene_LoadPreviewBufferA(Shared_World *previewToLoad);
 ```
 
-No docblock yet.
+Loads the persistent preview resource into the shared note buffer when no snapshot is active.
+
+Behavior:
+
+- The saved preview data is copied into the shared note buffer unless a snapshot is active.
+
+Parameters:
+
+- `previewToLoad`: World that supplies the preview resource keys.
 
 ### Scene_LoadPreviewBufferB
 
@@ -120,7 +211,15 @@ No docblock yet.
 void Scene_LoadPreviewBufferB(Shared_World *state);
 ```
 
-No docblock yet.
+Loads the second preview resource into the scene collision storage when no snapshot is active.
+
+Behavior:
+
+- The second preview data is copied into the collision storage unless a snapshot is active.
+
+Parameters:
+
+- `state`: World that supplies the preview resource keys.
 
 ### Scene_ChangePreviewSelection
 
@@ -128,7 +227,16 @@ No docblock yet.
 void Scene_ChangePreviewSelection(Shared_World *state,int selection);
 ```
 
-No docblock yet.
+Resets the selection and starts the selection change when the level differs from the current one.
+
+Behavior:
+
+- Choosing a different level clears the selection flags and starts the selection change.
+
+Parameters:
+
+- `state`: World whose selection is reset.
+- `selection`: Level selection to switch to.
 
 ### Scene_ResetSelectionState
 
@@ -136,7 +244,15 @@ No docblock yet.
 void Scene_ResetSelectionState(char *state);
 ```
 
-No docblock yet.
+Resets the selection state to 2 and clears the frozen flag, timer, flags and values.
+
+Behavior:
+
+- The selection starts over in its idle state with nothing frozen.
+
+Parameters:
+
+- `state`: World state block to reset.
 
 ### Scene_FindPlacedObjectsByKey
 
@@ -144,7 +260,21 @@ No docblock yet.
 s32 Scene_FindPlacedObjectsByKey(void *world, s32 kind, s32 key, Shared_Placed *out, s32 max);
 ```
 
-No docblock yet.
+Copies up to max placed objects of the given kind whose key matches into the output array.
+
+Behavior:
+
+- A caller gets the placed objects of a kind that share the key.
+
+Parameters:
+
+- `world`: World whose placed object table is searched.
+- `kind`: Object kind to match, or -1 for any kind.
+- `key`: Key to look up in the sorted key table.
+- `out`: Output array that receives the matching objects.
+- `max`: Maximum number of objects to copy.
+
+Returns: Number of objects copied.
 
 ### Scene_FindNearestPlacedObject
 
@@ -152,7 +282,20 @@ No docblock yet.
 s32 Scene_FindNearestPlacedObject(Shared_World *world, f32 *position, s32 kind, Shared_Placed *out);
 ```
 
-No docblock yet.
+Finds the placed object of the given kind nearest to a position and copies it to the output.
+
+Behavior:
+
+- A caller gets the closest placed object of a kind to a point.
+
+Parameters:
+
+- `world`: World whose placed object table is searched.
+- `position`: Position to measure from.
+- `kind`: Object kind to match.
+- `out`: Output that receives the nearest object.
+
+Returns: The key of the nearest object, or 0 when none is found or the nearest is object 0.
 
 ### Scene_SetSelection
 
@@ -160,7 +303,17 @@ No docblock yet.
 void Scene_SetSelection(Shared_World *state,int selection,int mode);
 ```
 
-No docblock yet.
+Freezes the scene, stores the selection state and value and plays the selection sound for mode 2.
+
+Behavior:
+
+- The scene freezes on a selection and plays its sound when it is a normal choice.
+
+Parameters:
+
+- `state`: World whose selection is set.
+- `selection`: Selection value to store.
+- `mode`: Selection state, 2 plays the sound unless the selection is 999.
 
 ### Scene_LoadSelectionLighting
 
@@ -168,7 +321,15 @@ No docblock yet.
 void Scene_LoadSelectionLighting(Shared_World *state);
 ```
 
-No docblock yet.
+Loads the scene light and sets the fog effect flag from the level lighting flags.
+
+Behavior:
+
+- The scene light is loaded and the fog effect follows the level's lighting flags.
+
+Parameters:
+
+- `state`: World whose level info supplies the lighting.
 
 ### Scene_UpdatePendingObjects
 
@@ -176,7 +337,15 @@ No docblock yet.
 void Scene_UpdatePendingObjects(Shared_World *pendingWorld);
 ```
 
-No docblock yet.
+Dispatches the enabled trigger of every record in both record lists between the playback flag changes.
+
+Behavior:
+
+- Every enabled trigger of the scene's two record lists is run once.
+
+Parameters:
+
+- `pendingWorld`: World whose record arrays are processed.
 
 ### Scene_DispatchSelectedEntityKinds
 
@@ -184,7 +353,15 @@ No docblock yet.
 void Scene_DispatchSelectedEntityKinds(Level *level);
 ```
 
-No docblock yet.
+Dispatches the enabled trigger of every item of kind 1, 2, 4 or 10 in both item tables.
+
+Behavior:
+
+- The enabled triggers of the items of kinds 1, 2, 4 and 10 are run once.
+
+Parameters:
+
+- `level`: Level whose item tables are walked.
 
 ### Scene_DispatchAndRecycleQueuedTriggers
 
@@ -192,7 +369,15 @@ No docblock yet.
 void Scene_DispatchAndRecycleQueuedTriggers(SceneTriggerQueueOwner *scene);
 ```
 
-No docblock yet.
+Dispatches each queued trigger link and moves its entry from the active list to the spare list.
+
+Behavior:
+
+- Every queued trigger is run, and its entry is returned to the spare list.
+
+Parameters:
+
+- `scene`: Trigger queue owner with the active and spare lists.
 
 ### Scene_RelocateParticleEffectData
 
@@ -200,7 +385,16 @@ No docblock yet.
 void Scene_RelocateParticleEffectData(s32 world, void ***handle);
 ```
 
-No docblock yet.
+Resolves the model tags and section offsets of every particle effect piece after unpacking.
+
+Behavior:
+
+- The particle effect data of a level becomes usable, with its model references and offsets resolved.
+
+Parameters:
+
+- `world`: World address used to look up the indexed model resources.
+- `handle`: Resource handle of the unpacked particle effect data.
 
 ### Scene_ScaleDefinitionFields
 
@@ -208,7 +402,16 @@ No docblock yet.
 void Scene_ScaleDefinitionFields(s32 requestOwner, void ***handle);
 ```
 
-No docblock yet.
+Scales the value fields of kind 1 and kind 11 definition entries by the definition scale.
+
+Behavior:
+
+- The values of the definition entries of kinds 1 and 11 are scaled by the definition scale once after unpacking.
+
+Parameters:
+
+- `requestOwner`: Request owner, unused.
+- `handle`: Resource handle of the unpacked definition data.
 
 ### Scene_ResolveFrameItemReferences
 
@@ -216,12 +419,21 @@ No docblock yet.
 void Scene_ResolveFrameItemReferences(SceneTriggerQueueOwner *scene, void ***handle);
 ```
 
-No docblock yet.
+Replaces each frame slot's item index with a pointer into the model bank item table, or null.
+
+Behavior:
+
+- Frame slots point at their items in the model bank after unpacking, or at nothing when they have none.
+
+Parameters:
+
+- `scene`: Trigger queue owner whose model bank is read and that stores the frame data.
+- `handle`: Resource handle of the unpacked frame data.
 
 ---
 
 ## Related
 
-- Uses: [playerai_findtransientplayer](Include--Ai--Player--playerai_findtransientplayer), [game_player_and_menu_state](Include--Common--game_player_and_menu_state), [level_spawn](Include--Common--level_spawn), [ovlgame_initializeplayerpool](Include--Ovlgame--ovlgame_initializeplayerpool), [scene_dispatchandrecyclequeuedtriggers](Include--Ovlgame--scene_dispatchandrecyclequeuedtriggers), [Source/Engine/Cache/cache](Source--Engine--Cache--cache), [defs](Source--Engine--defs), [Source/Engine/session](Source--Engine--session)
+- Uses: [farthest](Include--Ai--Nav--farthest), [game_player_and_menu_state](Include--Common--game_player_and_menu_state), [level_spawn](Include--Common--level_spawn), [osviscale](Include--Common--osviscale), [world](Include--Common--world), [game_and_player_options](Include--Menu--Items--game_and_player_options), [ovlgame_initializeplayerpool](Include--Ovlgame--ovlgame_initializeplayerpool), [scene_dispatchandrecyclequeuedtriggers](Include--Ovlgame--scene_dispatchandrecyclequeuedtriggers), [rangenode](Include--Render--rangenode), [aim_types](Include--Weapons--aim_types), [Source/Engine/Cache/cache](Source--Engine--Cache--cache), [Source/Engine/scene](Source--Engine--scene), [Source/Engine/session](Source--Engine--session)
 - Used By: none
 - Related Blobs: none

@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Ai--Nav--roam) | [Up](Home) | [Next](Include--Ai--Nav--Patrol--patrol)
+[Prev](Include--Ai--Nav--farthest) | [Up](Home) | [Next](Include--Ai--Nav--Patrol--patrol)
 
 # searchnode
 
@@ -14,7 +14,11 @@ Source: `Include/Ai/Nav/searchnode.h`
 struct ObjRecAt28V2
 ```
 
-No docblock yet.
+An object record with its state word.
+
+Behavior:
+
+- A search node reads the state of its object through this layout.
 
 ## Functions
 

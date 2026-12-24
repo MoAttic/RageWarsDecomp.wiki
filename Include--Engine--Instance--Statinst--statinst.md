@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Engine--Audio--audio) | [Up](Home) | [Next](Include--Engine--Unicol--Polycol--polycol_tracegeometry)
+[Prev](Include--Engine--Instance--insthdr_layouts) | [Up](Home) | [Next](Include--Engine--Unicol--instcol_layouts)
 
 # statinst
 
@@ -8,29 +8,17 @@ Source: `Include/Engine/Instance/Statinst/statinst.h`
 
 ## Data
 
-### struct GeometryVariantByteView
-
-```c
-struct GeometryVariantByteView
-```
-
-No docblock yet.
-
 ### struct OwnerStaticInstanceDrawGeometryVariant
 
 ```c
 struct OwnerStaticInstanceDrawGeometryVariant
 ```
 
-No docblock yet.
+View of a static instance used to draw a geometry variant.
 
-### struct ActorResourceStatusView
+Behavior:
 
-```c
-struct ActorResourceStatusView
-```
-
-No docblock yet.
+- Exposes the resource descriptor, the transform, the lit resource key flags and the color frame at their offsets.
 
 ### struct ResourceBinding
 
@@ -38,7 +26,11 @@ No docblock yet.
 struct ResourceBinding
 ```
 
-No docblock yet.
+Shared layout of the static instances that bind a resource.
+
+Behavior:
+
+- Exposes the variant, the resource descriptor, the transform, the loaded resource, the runtime lighting state, the registration flags, the status flags and the color frame.
 
 ### struct ResourceFadeDefinition
 
@@ -46,7 +38,11 @@ No docblock yet.
 struct ResourceFadeDefinition
 ```
 
-No docblock yet.
+Definition fields that select a near or far variant.
+
+Behavior:
+
+- Exposes the near value, the far value and the frame threshold that chooses between them.
 
 ## Functions
 
@@ -56,6 +52,6 @@ None.
 
 ## Related
 
-- Uses: [approachlocation](Include--Common--approachlocation), [gameplay_camera](Include--Common--gameplay_camera), [objb](Include--Common--objb), [propgeometry](Include--Common--propgeometry), [runtime_declarations](Include--Common--runtime_declarations), [sharedplayer](Include--Common--sharedplayer), [scene_resource_preview_and_collision_views](Include--Menu--scene_resource_preview_and_collision_views), [material_color_and_fog_views](Include--Render--material_color_and_fog_views), [types](Include--types), [link](Source--Engine--link), [Source/Engine/session](Source--Engine--session)
+- Uses: [approachlocation](Include--Common--approachlocation), [gameplay_camera](Include--Common--gameplay_camera), [objb](Include--Common--objb), [propgeometry](Include--Common--propgeometry), [runtime_declarations](Include--Common--runtime_declarations), [sharedplayer](Include--Common--sharedplayer), [scene_resource_preview_and_collision_views](Include--Menu--scene_resource_preview_and_collision_views), [material_color_and_fog_views](Include--Render--material_color_and_fog_views), [engine_data_source](Include--System--engine_data_source), [types](Include--types), [geometry](Source--Engine--geometry), [link](Source--Engine--link), [Source/Engine/session](Source--Engine--session)
 - Used By: [Source/Engine/Instance/statinst](Source--Engine--Instance--statinst), [Source/Engine/scene](Source--Engine--scene)
 - Related Blobs: none

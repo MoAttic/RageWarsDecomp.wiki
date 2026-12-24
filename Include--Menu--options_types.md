@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Menu--optioneditstate) | [Up](Home) | [Next](Include--Menu--pak_action_prompt)
+[Prev](Include--Menu--optioneditstate) | [Up](Home) | [Next](Include--Menu--pak_directory_views)
 
 # options_types
 
@@ -14,7 +14,11 @@ Source: `Include/Menu/options_types.h`
 struct Shared_OptionsScreen
 ```
 
-No docblock yet.
+The options screen with its cursor, tabs, page, title, header, footer, icons, sliders, lists, state and prompt.
+
+Behavior:
+
+- Holds the whole state of the options screen and its message mode, which the options code reads and updates as the player moves through pages.
 
 ## Functions
 

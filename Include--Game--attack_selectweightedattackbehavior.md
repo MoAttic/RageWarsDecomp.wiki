@@ -14,23 +14,11 @@ Source: `Include/Game/attack_selectweightedattackbehavior.h`
 struct WeightSource
 ```
 
-No docblock yet.
+Three weights of an attack choice.
 
-### struct WeightedAttackSelectionBrainView
+Behavior:
 
-```c
-struct WeightedAttackSelectionBrainView
-```
-
-No docblock yet.
-
-### struct AttackBehaviorDefinitionView
-
-```c
-struct AttackBehaviorDefinitionView
-```
-
-No docblock yet.
+- Attack selection reads the first, second and third weight from this layout.
 
 ## Functions
 

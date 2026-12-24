@@ -1,20 +1,12 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Common--mtx) | [Up](Home) | [Next](Include--Common--music_track_volume)
+[Prev](Include--Common--mtx) | [Up](Home) | [Next](Include--Common--name)
 
 # multiplayeroptions
 
 Source: `Include/Common/multiplayeroptions.h`
 
 ## Data
-
-### struct PlayerBodyMotionView
-
-```c
-struct PlayerBodyMotionView
-```
-
-No docblock yet.
 
 ### struct BodyPlayerUpdateStandingState
 
@@ -24,13 +16,9 @@ struct BodyPlayerUpdateStandingState
 
 No docblock yet.
 
-### struct PlayerSequenceActorView
+Behavior:
 
-```c
-struct PlayerSequenceActorView
-```
-
-No docblock yet.
+- Player body view read while standing, exposing the position, surface pointer, stroke, flags and heading.
 
 ### struct BodyPlayerUpdateWadingState
 
@@ -40,21 +28,9 @@ struct BodyPlayerUpdateWadingState
 
 No docblock yet.
 
-### struct PlayerRespawnBodyView
+Behavior:
 
-```c
-struct PlayerRespawnBodyView
-```
-
-No docblock yet.
-
-### struct TargetLockAttackerView
-
-```c
-struct TargetLockAttackerView
-```
-
-No docblock yet.
+- Player body view read while wading, exposing the position, surface pointer, stroke and flags.
 
 ### struct BodyPlayerUpdateFloatingState
 
@@ -64,13 +40,9 @@ struct BodyPlayerUpdateFloatingState
 
 No docblock yet.
 
-### struct PlayerGroundContactView
+Behavior:
 
-```c
-struct PlayerGroundContactView
-```
-
-No docblock yet.
+- Player body view read while floating, exposing the position, stroke and flags.
 
 ### struct Tuning
 
@@ -80,6 +52,10 @@ struct Tuning
 
 No docblock yet.
 
+Behavior:
+
+- Tuning record exposing the stroke sound id at offset 0x22.
+
 ### struct ActorHealthDefinition
 
 ```c
@@ -87,6 +63,10 @@ struct ActorHealthDefinition
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Actor definition with a header followed by a 32-bit health word, selected by the definition kind.
 
 ### struct PickupHealthActorDefinition
 
@@ -96,6 +76,10 @@ struct PickupHealthActorDefinition
 
 No docblock yet.
 
+Behavior:
+
+- Pickup actor definition with a header followed by a 16-bit health halfword, selected by the definition kind.
+
 ### struct MovementDescriptor
 
 ```c
@@ -103,6 +87,10 @@ struct MovementDescriptor
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Movement descriptor with a health definition body, a speed, a secondary level and a level.
 
 ### struct PlayerWeaponsUpdatePlayerCamera
 
@@ -112,6 +100,10 @@ struct PlayerWeaponsUpdatePlayerCamera
 
 No docblock yet.
 
+Behavior:
+
+- Player view read when the camera updates, with camera mode, input, pitch base, crouch, duck, angles, sway, eye position and zoom.
+
 ### struct BodyWeaponsUpdatePlayerCamera
 
 ```c
@@ -119,6 +111,10 @@ struct BodyWeaponsUpdatePlayerCamera
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Player body view read when the camera updates, with its position, room, rotation quaternion and heading.
 
 ### struct PlayerViewSavedBytes
 
@@ -128,13 +124,9 @@ struct PlayerViewSavedBytes
 
 No docblock yet.
 
-### struct PlayerSequenceResourceView
+Behavior:
 
-```c
-struct PlayerSequenceResourceView
-```
-
-No docblock yet.
+- Player view exposing a single saved byte at offset 1312.
 
 ### struct Shared_HudOwner
 
@@ -144,6 +136,10 @@ struct Shared_HudOwner
 
 No docblock yet.
 
+Behavior:
+
+- HUD owner record holding a score, count, name, active flag and team of the player that owns a HUD.
+
 ### struct Shared_HudPlayer
 
 ```c
@@ -151,6 +147,10 @@ struct Shared_HudPlayer
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Player view read by the HUD, with health, lives, ammo, weapon, score and count animation state, name fades and effect buffers.
 
 ### struct SharedMovement
 
@@ -160,29 +160,9 @@ struct SharedMovement
 
 No docblock yet.
 
-### struct PlayerFlyModeView
+Behavior:
 
-```c
-struct PlayerFlyModeView
-```
-
-No docblock yet.
-
-### struct TargetLockTargetView
-
-```c
-struct TargetLockTargetView
-```
-
-No docblock yet.
-
-### struct PlayerFlyBodyView
-
-```c
-struct PlayerFlyBodyView
-```
-
-No docblock yet.
+- Movement tuning with acceleration, speed limit, decay, strafe, boost and lift values, plus the boost sound id.
 
 ### struct DraftAimPlayer
 
@@ -192,6 +172,10 @@ struct DraftAimPlayer
 
 No docblock yet.
 
+Behavior:
+
+- Player view used for aim assist, exposing the position, height, special aim vector, weapon and next player pointer.
+
 ### struct DraftAimWeapon
 
 ```c
@@ -199,6 +183,10 @@ struct DraftAimWeapon
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Weapon view used for aim assist, exposing the weapon angle at offset 0x1C.
 
 ### struct ThrowDefinition
 
@@ -208,6 +196,10 @@ struct ThrowDefinition
 
 No docblock yet.
 
+Behavior:
+
+- Definition of a throwable actor holding its kind.
+
 ### struct ThrowState
 
 ```c
@@ -215,6 +207,10 @@ struct ThrowState
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Throw state of an actor holding its flags, active flag, throw kind and timer.
 
 ### struct ThrowActor
 
@@ -224,6 +220,10 @@ struct ThrowActor
 
 No docblock yet.
 
+Behavior:
+
+- Thrown actor with its category, definition pointer, velocity vector and embedded throw state.
+
 ### struct ThrowPlayer
 
 ```c
@@ -231,6 +231,10 @@ struct ThrowPlayer
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Player view used when throwing, exposing the effect pointer, flags, speed and the selected throw actor.
 
 ### struct ThrowPosition
 
@@ -240,6 +244,10 @@ struct ThrowPosition
 
 No docblock yet.
 
+Behavior:
+
+- Position view used when throwing, exposing the position vector and the throw angle.
+
 ### struct PowerHudAnimation
 
 ```c
@@ -247,6 +255,10 @@ struct PowerHudAnimation
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Animation state of one power HUD counter, holding its object pointer, state, screen position and last shown value.
 
 ### struct PowerHudPlayer
 
@@ -256,6 +268,10 @@ struct PowerHudPlayer
 
 No docblock yet.
 
+Behavior:
+
+- Player view read by the power HUD, with three ammo values, the weapon, three counter animations and their refresh flags.
+
 ## Functions
 
 None.
@@ -264,6 +280,6 @@ None.
 
 ## Related
 
-- Uses: [actor_definition](Include--Common--actor_definition), [aiprofile](Include--Common--aiprofile), [resident_event_handler](Include--Common--resident_event_handler), [sharedplayer](Include--Common--sharedplayer), [vector4f](Include--Common--vector4f), [aim_types](Include--Weapons--aim_types), [types](Include--types)
-- Used By: [source](Include--Ai--source), [frag_tag_scores](Include--Common--frag_tag_scores), [navigation_actor_search_views](Include--Common--navigation_actor_search_views), [runtime_declarations](Include--Common--runtime_declarations)
+- Uses: [actor_definition](Include--Common--actor_definition), [aiprofile](Include--Common--aiprofile), [resident_event_handler](Include--Common--resident_event_handler), [sharedplayer](Include--Common--sharedplayer), [vector4f](Include--Common--vector4f), [aim_types](Include--Weapons--aim_types), [types](Include--types), [player_updateplayercamera](Source--Ai--player_updateplayercamera)
+- Used By: [frag_tag_scores](Include--Common--frag_tag_scores), [navigation_actor_search_views](Include--Common--navigation_actor_search_views), [runtime_declarations](Include--Common--runtime_declarations)
 - Related Blobs: none

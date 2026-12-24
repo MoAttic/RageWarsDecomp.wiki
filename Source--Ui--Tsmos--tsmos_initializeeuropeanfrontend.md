@@ -18,12 +18,16 @@ None.
 void Tsmos_InitializeEuropeanFrontend(void);
 ```
 
-No docblock yet.
+Starts the European frontend: waits for resource loads, creates the frame heaps and screen manager, opens the resource archive, registers the widget classes and sets the timers and controller state.
+
+Behavior:
+
+- Brings the whole frontend menu system up in the European build so that screens can be opened afterwards.
 
 ---
 
 ## Related
 
-- Uses: [N64_Eng](Source--Ui--Quag--N64_Eng), [TSMOS](Source--Ui--Tsmos--TSMOS)
+- Uses: [resident_event_handler](Include--Common--resident_event_handler), [runtime_declarations](Include--Common--runtime_declarations), [teammenu](Include--Menu--teammenu), [types](Include--types), [N64_Eng](Source--Ui--Quag--N64_Eng), [TSMOS](Source--Ui--Tsmos--TSMOS)
 - Used By: none
 - Related Blobs: none

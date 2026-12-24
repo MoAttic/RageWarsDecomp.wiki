@@ -16,6 +16,10 @@ struct InitParams
 
 No docblock yet.
 
+Behavior:
+
+- Holds the sequence player setup values, including two counts, a kind, debug flags, a context pointer and the oscillator init, update and stop callbacks.
+
 ### struct CompressedSequenceEventNode
 
 ```c
@@ -23,6 +27,10 @@ struct CompressedSequenceEventNode
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Forms one node of a doubly linked compressed sequence event list, with previous and next links, a value and an event type.
 
 ### struct CompressedSequenceEventQueueHead
 
@@ -32,13 +40,9 @@ struct CompressedSequenceEventQueueHead
 
 No docblock yet.
 
-### struct CompressedSequenceAllocatedEventsView
+Behavior:
 
-```c
-struct CompressedSequenceAllocatedEventsView
-```
-
-No docblock yet.
+- Views the head of a compressed sequence event queue, exposing the pointer to its list of allocated events.
 
 ### struct DecodeResult
 
@@ -48,6 +52,10 @@ struct DecodeResult
 
 No docblock yet.
 
+Behavior:
+
+- Holds the result of decoding one compressed sequence event, with its type, status byte, two data bytes and extra values.
+
 ### struct CompressedSequenceEventLink
 
 ```c
@@ -55,6 +63,10 @@ struct CompressedSequenceEventLink
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Wraps a single pointer to a compressed sequence event node.
 
 ### struct CompressedSequenceMetaEvent
 
@@ -64,13 +76,9 @@ struct CompressedSequenceMetaEvent
 
 No docblock yet.
 
-### struct CompressedSequenceTempoAndQueueView
+Behavior:
 
-```c
-struct CompressedSequenceTempoAndQueueView
-```
-
-No docblock yet.
+- Holds a decoded sequence meta event with its type, status, meta type and a tempo split into high, middle and low bytes.
 
 ## Functions
 

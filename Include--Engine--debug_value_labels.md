@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Engine--cache) | [Up](Home) | [Next](Include--Engine--light_volume_lookup)
+[Prev](Include--Engine--cache) | [Up](Home) | [Next](Include--Engine--events_layouts)
 
 # debug_value_labels
 
@@ -14,7 +14,11 @@ Source: `Include/Engine/debug_value_labels.h`
 struct DebugFieldOfViewLabel
 ```
 
-No docblock yet.
+Label of the debug field of view value.
+
+Behavior:
+
+- Holds the title text address, the editable value text and the address of that text.
 
 ### struct DebugColorLabel
 
@@ -22,7 +26,11 @@ No docblock yet.
 struct DebugColorLabel
 ```
 
-No docblock yet.
+Label of a debug color value.
+
+Behavior:
+
+- Holds the title text address, the editable red text and the address of that text.
 
 ## Functions
 

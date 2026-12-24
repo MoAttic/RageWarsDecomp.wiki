@@ -16,6 +16,10 @@ struct Scores
 
 No docblock yet.
 
+Behavior:
+
+- Views a player score record, exposing the table of eight per player scores at offset 0x1C.
+
 ### struct FragTagPlayerListNode
 
 ```c
@@ -23,6 +27,10 @@ struct FragTagPlayerListNode
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Views one node of the player list used by frag tag scoring, exposing the player index, the score record and the next node link.
 
 ### struct Root
 
@@ -32,6 +40,10 @@ struct Root
 
 No docblock yet.
 
+Behavior:
+
+- Views the match root record, exposing the head of its player list at offset 0x20.
+
 ### struct ObjRecV6
 
 ```c
@@ -39,6 +51,10 @@ struct ObjRecV6
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Views a saved player object record, exposing the saved position, source handle, resource block, yaw and flags.
 
 ### struct HudGlobals
 
@@ -48,6 +64,10 @@ struct HudGlobals
 
 No docblock yet.
 
+Behavior:
+
+- Holds the global heads up display fade value, a reserved byte and the display state.
+
 ### struct SubActor
 
 ```c
@@ -56,29 +76,9 @@ struct SubActor
 
 No docblock yet.
 
-### struct PlayerProfileView
+Behavior:
 
-```c
-struct PlayerProfileView
-```
-
-No docblock yet.
-
-### struct TransientDamagePlayerView
-
-```c
-struct TransientDamagePlayerView
-```
-
-No docblock yet.
-
-### struct TransientPlayerResetView
-
-```c
-struct TransientPlayerResetView
-```
-
-No docblock yet.
+- Views the fields of a player actor that hold its score, tested against the score limit, and its waiting request and wait state bytes.
 
 ### struct PlayerDamageVisualState
 
@@ -88,6 +88,10 @@ struct PlayerDamageVisualState
 
 No docblock yet.
 
+Behavior:
+
+- Views the player damage state byte and the health value that drive the damage visuals.
+
 ### struct WorldWeaponsUpdateWorldPlayers
 
 ```c
@@ -95,6 +99,10 @@ struct WorldWeaponsUpdateWorldPlayers
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Views the world record fields that the weapons update reads, namely the player array pointer and the spin value.
 
 ### struct Receiver
 
@@ -104,6 +112,10 @@ struct Receiver
 
 No docblock yet.
 
+Behavior:
+
+- Views the receiving player fields of a transfer, exposing an index at offset 0x5A4 and an amount.
+
 ### struct CPlayerDamageOverTime_t
 
 ```c
@@ -111,6 +123,10 @@ struct CPlayerDamageOverTime_t
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Tracks a damage over time effect on a player, with frames remaining, the damage source, total damage, damage already issued and an inflator flag.
 
 ### struct PlayerWorldActorTables
 
@@ -120,6 +136,10 @@ struct PlayerWorldActorTables
 
 No docblock yet.
 
+Behavior:
+
+- Views the world record fields that actor tables read, exposing the pointer to the player array at offset 0x20.
+
 ### struct ViewState
 
 ```c
@@ -127,6 +147,10 @@ struct ViewState
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Views a screen view record, exposing its float width and height at offset 0x29C.
 
 ### struct IntegerStateB4C
 
@@ -136,6 +160,10 @@ struct IntegerStateB4C
 
 No docblock yet.
 
+Behavior:
+
+- Views the world record count word at offset 0xB48 that tracks the second item count.
+
 ### struct Game
 
 ```c
@@ -143,6 +171,10 @@ struct Game
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Holds the match state word followed by the rules record of the current game.
 
 ### struct ActorNode
 
@@ -152,13 +184,9 @@ struct ActorNode
 
 No docblock yet.
 
-### struct FragTagLinkedActorView
+Behavior:
 
-```c
-struct FragTagLinkedActorView
-```
-
-No docblock yet.
+- Views one node of the player actor list, exposing the actor kind, its score record and the link to the next node.
 
 ### struct TransientPlayerWorldCounts
 
@@ -168,21 +196,9 @@ struct TransientPlayerWorldCounts
 
 No docblock yet.
 
-### struct FragTagPlayerListView
+Behavior:
 
-```c
-struct FragTagPlayerListView
-```
-
-No docblock yet.
-
-### struct FadeEmitterView
-
-```c
-struct FadeEmitterView
-```
-
-No docblock yet.
+- Views the world record count word at offset 0x944 that tracks the first item count.
 
 ### struct MenuWeaponsUpdateWorldPlayers
 
@@ -192,6 +208,10 @@ struct MenuWeaponsUpdateWorldPlayers
 
 No docblock yet.
 
+Behavior:
+
+- Views the world record fields that the menu weapons update reads, namely the allowed byte, the open flag and the menu rules.
+
 ### struct TransientPlayerDamagePacket
 
 ```c
@@ -199,6 +219,10 @@ struct TransientPlayerDamagePacket
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Pairs the player that dealt a hit with the amount of damage it delivers.
 
 ### struct Stats
 
@@ -208,6 +232,10 @@ struct Stats
 
 No docblock yet.
 
+Behavior:
+
+- Views a player statistics record, exposing the table of eight kill counts at offset 0x3C.
+
 ### struct HudState
 
 ```c
@@ -215,6 +243,10 @@ struct HudState
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Views the heads up display state of a player, exposing its float timer at offset 0x5D4.
 
 ### struct Player16C0
 
@@ -224,13 +256,9 @@ struct Player16C0
 
 No docblock yet.
 
-### struct TransientWorldPlayerSlotView
+Behavior:
 
-```c
-struct TransientWorldPlayerSlotView
-```
-
-No docblock yet.
+- Views a player record, exposing its alive flag and the pair of marker matrices at offset 0x1640.
 
 ### struct Inventory
 
@@ -240,13 +268,9 @@ struct Inventory
 
 No docblock yet.
 
-### struct TransientWorldItemSlotView
+Behavior:
 
-```c
-struct TransientWorldItemSlotView
-```
-
-No docblock yet.
+- Views a player inventory, exposing the three item entries at offset 0x5F4.
 
 ### struct PlayerResourceHandle
 
@@ -256,6 +280,10 @@ struct PlayerResourceHandle
 
 No docblock yet.
 
+Behavior:
+
+- Stores a player resource reference that is read either as a pointer or as an integer handle.
+
 ### struct ObjRecV5
 
 ```c
@@ -264,37 +292,9 @@ struct ObjRecV5
 
 No docblock yet.
 
-### struct PlayerControllerView
+Behavior:
 
-```c
-struct PlayerControllerView
-```
-
-No docblock yet.
-
-### struct DamageSourceFlagsView
-
-```c
-struct DamageSourceFlagsView
-```
-
-No docblock yet.
-
-### struct RulesWeaponsDrawTintedPlayer
-
-```c
-struct RulesWeaponsDrawTintedPlayer
-```
-
-No docblock yet.
-
-### struct FragTagSelectionActorView
-
-```c
-struct FragTagSelectionActorView
-```
-
-No docblock yet.
+- Views a live player object record, exposing its position, source handle, resource block, yaw, actor block, controller state, resource handles and cooldown.
 
 ### struct Round
 
@@ -304,6 +304,10 @@ struct Round
 
 No docblock yet.
 
+Behavior:
+
+- Views the round record, exposing the head of its player actor list at offset 0x20.
+
 ### struct ForcePlayer
 
 ```c
@@ -311,6 +315,10 @@ struct ForcePlayer
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Views a player affected by a force field, exposing its active flag, strength, origin, attract flag and next player link.
 
 ### struct ForcePlayerList
 
@@ -320,6 +328,10 @@ struct ForcePlayerList
 
 No docblock yet.
 
+Behavior:
+
+- Views the record that holds the head of the force affected player list at offset 0x20.
+
 ### struct ForceBody
 
 ```c
@@ -327,6 +339,10 @@ struct ForceBody
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Views a body pushed by a force field, exposing its position, velocity and direction vectors.
 
 ## Functions
 
@@ -336,6 +352,6 @@ None.
 
 ## Related
 
-- Uses: [playerai_entermovingsequencestate_data](Include--Ai--Player--playerai_entermovingsequencestate_data), [player_updatefragtagselection](Include--Ai--player_updatefragtagselection), [gameplay_camera](Include--Common--gameplay_camera), [multiplayeroptions](Include--Common--multiplayeroptions), [particle_lighting](Include--Common--particle_lighting), [resident_event_handler](Include--Common--resident_event_handler), [sharedplayer](Include--Common--sharedplayer), [vector4f](Include--Common--vector4f), [player_rules](Include--Game--player_rules), [types](Include--types), [mutex](Source--Engine--Cache--mutex)
-- Used By: [player_record_and_fragtag_views](Include--Common--player_record_and_fragtag_views)
+- Uses: [player_updatefragtagselection](Include--Ai--player_updatefragtagselection), [gameplay_camera](Include--Common--gameplay_camera), [multiplayeroptions](Include--Common--multiplayeroptions), [particle_lighting](Include--Common--particle_lighting), [resident_event_handler](Include--Common--resident_event_handler), [sharedplayer](Include--Common--sharedplayer), [vector4f](Include--Common--vector4f), [player_rules](Include--Game--player_rules), [types](Include--types), [mutex](Source--Engine--Cache--mutex)
+- Used By: none
 - Related Blobs: none

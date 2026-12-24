@@ -14,15 +14,11 @@ Source: `Include/Engine/Cache/cache.h`, `Source/Engine/Cache/cache.c`
 struct Manager
 ```
 
-No docblock yet.
+Request manager of the resource cache.
 
-### struct CacheAllocationNodeView
+Behavior:
 
-```c
-struct CacheAllocationNodeView
-```
-
-No docblock yet.
+- Holds the request message queue with its 64 messages, the pending and active request lists, the lock and the interrupt mask.
 
 ### struct ResourceNodePair
 
@@ -30,7 +26,11 @@ No docblock yet.
 struct ResourceNodePair
 ```
 
-No docblock yet.
+Pair of cache resource nodes.
+
+Behavior:
+
+- Holds the first and the second node of a paired resource request.
 
 ### struct ResourceLockState
 
@@ -38,7 +38,11 @@ No docblock yet.
 struct ResourceLockState
 ```
 
-No docblock yet.
+Resource manager slot and its wait queue.
+
+Behavior:
+
+- Holds the slot number and the queue that tasks wait on while the slot is locked.
 
 ### struct ResLink
 
@@ -46,7 +50,11 @@ No docblock yet.
 struct ResLink
 ```
 
-No docblock yet.
+Link of a resource request in the resource manager.
+
+Behavior:
+
+- Holds the owner and the links to the next and previous request link.
 
 ### struct ResMgr
 
@@ -54,7 +62,11 @@ No docblock yet.
 struct ResMgr
 ```
 
-No docblock yet.
+Resource manager of the cache.
+
+Behavior:
+
+- Holds the memory entries and their slots, the request links, the entry and recent lists, the enable flags and selection, the completion worker thread with its stack, and the free link and active request lists.
 
 ### struct ResourceCompaction
 
@@ -72,7 +84,16 @@ No docblock yet.
 void Cache_InitializeResourceCache(s32 cacheContext, s32 count);
 ```
 
-No docblock yet.
+Builds the resource cache manager and starts its completion worker thread.
+
+Behavior:
+
+- Takes the heap lock, sizes the node pool at 1024 entries (doubled when the console has more than 4 MiB), and carves the node, slot and link arrays from the front of the runtime heap. It resets the lists, fills the free slot stack with every node, links every request record into the free list, and initializes the resource hash table and request queue. After releasing the lock it creates and starts the completion worker thread. The US build starts with the activity flag clear and the other builds start with it set.
+
+Parameters:
+
+- `cacheContext`: Unused context word.
+- `count`: Thread id given to the completion worker, also used as its stack fill value.
 
 ### find_stale
 
@@ -96,7 +117,15 @@ No docblock yet.
 void Cache_WaitForResourceSlotRelease(s32 slot);
 ```
 
-No docblock yet.
+Waits until every busy resource slot other than the locked one has been released.
+
+Behavior:
+
+- Scans both slots. The locked slot has its protection cleared. Each other active slot is flagged as owned and counted. With the heap lock held it drops the lock while it receives one completion message per counted slot, then takes the lock again.
+
+Parameters:
+
+- `slot`: Unused slot argument.
 
 ### Cache_EvictResource
 
@@ -104,7 +133,19 @@ No docblock yet.
 s32 Cache_EvictResource(s32 cacheContext, s32 evictionMode, s32 keep_recent);
 ```
 
-No docblock yet.
+Frees the oldest reclaimable resource node and returns it to the free node stack.
+
+Behavior:
+
+- Picks the first unlocked node last used five or more frames ago, or falls back to the first unlocked node when keep_recent is zero. The chosen node is detached, its heap block freed, and it is removed from the recency and address lists and cleared. It is pushed on the free node stack. Returns zero when no node qualified.
+
+Parameters:
+
+- `cacheContext`: Unused context word.
+- `evictionMode`: Unused eviction mode.
+- `keep_recent`: Nonzero to refuse nodes used in the last five frames.
+
+Returns: The result of freeing the heap block, or 0 when nothing was evicted.
 
 ### Cache_AcquireResourceNodeWithEviction
 
@@ -112,7 +153,18 @@ No docblock yet.
 void *Cache_AcquireResourceNodeWithEviction(s32 cacheContext, s32 flags);
 ```
 
-No docblock yet.
+Takes a free resource node, evicting one resource if the pool is empty.
+
+Behavior:
+
+- Tries the node pool first. If it is empty it evicts one resource, permitting recent victims only when flag 0x10 is set, and retries once when the eviction freed something.
+
+Parameters:
+
+- `cacheContext`: Unused context word.
+- `flags`: Allocation flags that become part of the node flags, with 0x10 allowing recent victims.
+
+Returns: The acquired node, or null when no node could be made available.
 
 ### Cache_CompactResourceHeap
 
@@ -120,7 +172,16 @@ No docblock yet.
 void Cache_CompactResourceHeap(s32 cacheContext, s32 compactAll);
 ```
 
-No docblock yet.
+Slides resource blocks down toward the start of the heap to close gaps.
+
+Behavior:
+
+- Walks the compaction cursor over the recent list, restarting it when compactAll is set or it is empty. Each unlocked node above the heap floor has its block freed, reallocated from the front of the heap and copied down if the new address is lower. Moved nodes are queued and, after the walk, reinserted in address order into the by-address list with flag 0x1000 set. Without compactAll it moves at most one node.
+
+Parameters:
+
+- `cacheContext`: Unused context word.
+- `compactAll`: Nonzero to process the whole list instead of a single node.
 
 ### Cache_RetainResourceByKey
 
@@ -128,7 +189,18 @@ No docblock yet.
 void *Cache_RetainResourceByKey(s32 unusedCache, s32 resourceKey);
 ```
 
-No docblock yet.
+Looks up a resource by key and takes a reference on it.
+
+Behavior:
+
+- Under the heap lock it hashes the key and walks the bucket chain. A found resource has its reference count raised, its retained flag set, the frame stamp recorded and is moved to the head of the recency list. The lock is released before returning.
+
+Parameters:
+
+- `unusedCache`: Unused cache context.
+- `resourceKey`: Key of the resource to find.
+
+Returns: The retained resource node, or null when the key is not cached.
 
 ### Cache_LockHeap
 
@@ -184,7 +256,25 @@ No docblock yet.
 void *Cache_RequestResource(s32 cacheContext, u32 key, u32 source, u32 size, u32 mode, s32 owner, void *tag, const char *spare, u32 direct);
 ```
 
-No docblock yet.
+Requests a resource by key, loading it from the cartridge when it is not cached.
+
+Behavior:
+
+- A cached resource with enough priority is returned at once with an added reference. Otherwise it allocates a request, a node and a heap block, and registers the request as active. A direct request reads the cartridge and finalizes before returning the node. A queued request hands the read to the cartridge worker and returns null.
+
+Parameters:
+
+- `cacheContext`: Unused context word.
+- `key`: Resource key to look up.
+- `source`: Cartridge address to read from.
+- `size`: Number of bytes to load.
+- `mode`: Allocation mode flags.
+- `owner`: Owner word stored on the request.
+- `tag`: Optional post-load work marker, nonzero adds the extra load step.
+- `spare`: Unused.
+- `direct`: Nonzero to load synchronously.
+
+Returns: The resource node when it is available now, or null when it is still loading or could not be allocated.
 
 ### addref
 
@@ -248,7 +338,25 @@ No docblock yet.
 CachedResource *Cache_RequestPairedResource(s32 cacheContext, s32 key, CachedResource *first, CachedResource *second, s32 mode, void *owner, void *tag, void *spare, s32 async);
 ```
 
-No docblock yet.
+Requests a resource that depends on two other resources and loads it asynchronously.
+
+Behavior:
+
+- Under the lock it looks the key up and returns an existing node with an added reference. Otherwise, unless a request for the key is already active, it takes a fresh request and fills it from the arguments with the two input nodes. It then runs the load either synchronously or by submitting it to the resource worker. A failed submit gives back the references on both input nodes and recycles the request.
+
+Parameters:
+
+- `cacheContext`: Unused context word.
+- `key`: Resource key to look up.
+- `first`: First input node, may be null.
+- `second`: Second input node, may be null.
+- `mode`: Allocation mode flags.
+- `owner`: Owner word stored on the request.
+- `tag`: Optional marker for post-load work.
+- `spare`: Unused.
+- `async`: Nonzero to load without waiting, combined with the manager's global mask.
+
+Returns: The resource node when it is available now, or null.
 
 ### Cache_RunResourceCompletionWorker
 
@@ -256,7 +364,15 @@ No docblock yet.
 void Cache_RunResourceCompletionWorker(void *arg);
 ```
 
-No docblock yet.
+Thread body that finishes resource loads as the cartridge reads complete.
+
+Behavior:
+
+- Loops forever receiving messages from the request manager queue. A message below 2 acknowledges a released resource slot. Otherwise the request clears flag 2. Flag 8 retries the submit and, if it fails, drops the node's references, frees an unreferenced node and recycles the request. Any other request is finalized through Cache_FinalizeResourceLoad.
+
+Parameters:
+
+- `arg`: Unused thread argument.
 
 ### find
 
@@ -280,7 +396,19 @@ No docblock yet.
 ResourceLoadRequest *Cache_FinalizeResourceLoad(s32 cacheContext, ResourceLoadRequest *request, s32 dropReference);
 ```
 
-No docblock yet.
+Registers a loaded request under its key and resolves duplicate requests.
+
+Behavior:
+
+- Moves the request to the pending list. When it has a node and another request is already registered for the same key, the one with the lower priority is dropped and its data freed. The winner is stored in the hash table and owns its node. With dropReference set it also gives back one node reference. A request without a node is recycled.
+
+Parameters:
+
+- `cacheContext`: Unused context word.
+- `request`: The request that finished loading.
+- `dropReference`: Nonzero to release one reference on the request's node.
+
+Returns: The request now registered for the key, or null when the request had no node.
 
 ### mainHeap
 
@@ -312,7 +440,19 @@ No docblock yet.
 void Cache_DrawMemoryUsage(s32 cacheContext, s32 left, s32 top, s32 right, s32 bottom);
 ```
 
-No docblock yet.
+Draws a vertical bar chart of heap usage into a rectangle.
+
+Behavior:
+
+- Fills a bordered background, then paints the used part of the main heap and every cached resource in address order. Flag 0x1 is yellow, a referenced resource red, a flag 0x600 resource blue and the rest green, each with a darker edge. Unlocked resources that are five or more frames stale get a white marker. The heap lock is held while it walks the lists.
+
+Parameters:
+
+- `cacheContext`: Unused context word.
+- `left`: Left edge of the chart.
+- `top`: Top edge of the chart.
+- `right`: Right edge of the chart.
+- `bottom`: Bottom edge of the chart.
 
 ### Cache_AllocateMemory
 
@@ -320,7 +460,17 @@ No docblock yet.
 struct Record *Cache_AllocateMemory(s32 size);
 ```
 
-No docblock yet.
+Allocates a block from the resource heap, compacting once if the first try fails.
+
+Behavior:
+
+- Adds 16 bytes for a header and tries to allocate a node under the heap lock. On failure it waits for resource slots, runs allocation candidate selection until it returns zero, compacts the whole heap and tries again. On success it stores the node pointer at the start of the block and returns the address 16 bytes in.
+
+Parameters:
+
+- `size`: Payload size in bytes.
+
+Returns: The payload address, or null when the allocation fails twice.
 
 ### Cache_IsResourceRetained
 
@@ -328,7 +478,17 @@ No docblock yet.
 int Cache_IsResourceRetained(void *resource);
 ```
 
-No docblock yet.
+Tests whether a cached resource is referenced.
+
+Behavior:
+
+- Returns the retained bit 0x100 of the node flags.
+
+Parameters:
+
+- `resource`: Resource node to test.
+
+Returns: Nonzero when the retained flag is set.
 
 ### Cache_RetainResource
 
@@ -336,7 +496,15 @@ No docblock yet.
 void Cache_RetainResource(CacheResourceNode *resource);
 ```
 
-No docblock yet.
+Adds one reference to a cached resource.
+
+Behavior:
+
+- Raises the reference count by one and sets the retained flag 0x100.
+
+Parameters:
+
+- `resource`: Resource node to retain.
 
 ### Cache_ReleaseResourceReference
 
@@ -344,7 +512,15 @@ No docblock yet.
 void Cache_ReleaseResourceReference(CacheResourceNode *resource);
 ```
 
-No docblock yet.
+Drops one reference from a cached resource.
+
+Behavior:
+
+- Lowers the reference count by one and clears the retained flag 0x100 when it reaches zero.
+
+Parameters:
+
+- `resource`: Resource node to release.
 
 ### Cache_RunCompactionPasses
 
@@ -352,12 +528,20 @@ No docblock yet.
 void Cache_RunCompactionPasses(s32 cacheContext);
 ```
 
-No docblock yet.
+Per-frame cache maintenance that advances the activity counters and compacts the heap.
+
+Behavior:
+
+- Decrements the activity counter on the US build, or sets it on the other builds, and advances the frame counter. Under the heap lock it runs ten single-node compaction passes and then releases the lock.
+
+Parameters:
+
+- `cacheContext`: Unused context word.
 
 ---
 
 ## Related
 
-- Uses: [manager](Include--Common--manager), [osthread_s](Include--Common--osthread_s), [small_records](Include--Common--small_records), [weapon_marker_and_profile_views](Include--Common--weapon_marker_and_profile_views), [Include/Engine/cache](Include--Engine--cache), [types](Include--types), [heap](Source--Engine--Cache--heap), [defs](Source--Engine--defs), [Source/Engine/session](Source--Engine--session)
-- Used By: [game_object_move_to_xz_keep_height_retained_words](Source--Data--Engine--Instance--game_object_move_to_xz_keep_height_retained_words), [gobjinst_packaffinematrixwords_encoded_bytes](Source--Data--Engine--Instance--gobjinst_packaffinematrixwords_encoded_bytes), [Source/Ovlgame/scene](Source--Ovlgame--scene)
+- Uses: [manager](Include--Common--manager), [osthread_s](Include--Common--osthread_s), [runtime_declarations](Include--Common--runtime_declarations), [small_records](Include--Common--small_records), [vector4f](Include--Common--vector4f), [weapon_marker_and_profile_views](Include--Common--weapon_marker_and_profile_views), [Include/Engine/cache](Include--Engine--cache), [types](Include--types), [heap](Source--Engine--Cache--heap), [Source/Engine/session](Source--Engine--session)
+- Used By: [game_object_move_to_xz_keep_height_retained_words](Source--Data--Engine--Instance--game_object_move_to_xz_keep_height_retained_words), [gobjinst_packaffinematrixwords_encoded_bytes](Source--Data--Engine--Instance--gobjinst_packaffinematrixwords_encoded_bytes), [gobjinst](Source--Engine--Instance--gobjinst), [simpinst](Source--Engine--Instance--simpinst), [Source/Engine/Instance/statinst](Source--Engine--Instance--statinst), [Source/Ovlgame/scene](Source--Ovlgame--scene)
 - Related Blobs: none

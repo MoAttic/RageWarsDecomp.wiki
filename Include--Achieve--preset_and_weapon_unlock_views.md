@@ -14,15 +14,11 @@ Source: `Include/Achieve/preset_and_weapon_unlock_views.h`
 struct PresetTable
 ```
 
-No docblock yet.
+Table of preset rows of a level.
 
-### struct WeaponUnlockPlayerView
+Behavior:
 
-```c
-struct WeaponUnlockPlayerView
-```
-
-No docblock yet.
+- The preset reader finds the rows of presets behind the table header through this layout.
 
 ## Functions
 

@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Audio--voice_and_spatial_source_views) | [Up](Home) | [Next](Include--Camera--collision_sweep_views)
+[Prev](Include--Audio--voice_and_spatial_source_views) | [Up](Home) | [Next](Include--Camera--camera_layouts)
 
 # cache_allocresourceblock
 
@@ -14,7 +14,11 @@ Source: `Include/Cache/cache_allocresourceblock.h`
 struct CacheResourceNode
 ```
 
-No docblock yet.
+A cache resource node: its heap allocation, byte size, lock count and state flags.
+
+Behavior:
+
+- The resource cache tracks each resource by its data, size, reference count and flags in this node.
 
 ## Functions
 

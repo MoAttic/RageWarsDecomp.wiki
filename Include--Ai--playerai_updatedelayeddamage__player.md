@@ -14,7 +14,11 @@ Source: `Include/Ai/playerai_updatedelayeddamage__player.h`
 struct Slot
 ```
 
-No docblock yet.
+One damage packet slot of twenty four bytes.
+
+Behavior:
+
+- A delayed hit waits in a slot until its timer ends and then lands on the player.
 
 ## Functions
 

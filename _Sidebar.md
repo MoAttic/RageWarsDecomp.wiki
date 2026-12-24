@@ -11,40 +11,38 @@
   - [data_overlay_layouts](Include--data_overlay_layouts)
   - [data_overlay_sn_records](Include--data_overlay_sn_records)
   - [frontend_symbols](Include--frontend_symbols)
+  - [pickup_layouts](Include--pickup_layouts)
   - [stdarg](Include--stdarg)
   - [types](Include--types)
   - Achieve
     - [achieve](Include--Achieve--achieve)
     - [achieve_advanceresultmodelpreview](Include--Achieve--achieve_advanceresultmodelpreview)
-    - [achieve_match_setup](Include--Achieve--achieve_match_setup)
     - [match_getresulttext](Include--Achieve--match_getresulttext)
     - [preset_and_weapon_unlock_views](Include--Achieve--preset_and_weapon_unlock_views)
     - [weapon_unlock_records](Include--Achieve--weapon_unlock_records)
   - Actors
     - [vertex_light_and_actor_views](Include--Actors--vertex_light_and_actor_views)
   - Ai
+    - [cbarrel_layouts](Include--Ai--cbarrel_layouts)
     - [early_movement](Include--Ai--early_movement)
     - [nav_behavior_callback_rows](Include--Ai--nav_behavior_callback_rows)
+    - [player_layouts](Include--Ai--player_layouts)
     - [player_updatefragtagselection](Include--Ai--player_updatefragtagselection)
     - [playerai_updatedelayeddamage__player](Include--Ai--playerai_updatedelayeddamage__player)
     - [shared_pickupgoalnode](Include--Ai--shared_pickupgoalnode)
-    - [source](Include--Ai--source)
     - [weapon_fire_state_table_row](Include--Ai--weapon_fire_state_table_row)
     - Devices
-      - Actionhit
-        - [actionhit](Include--Ai--Devices--Actionhit--actionhit)
+      - [actionai_layouts](Include--Ai--Devices--actionai_layouts)
+      - [movingai_layouts](Include--Ai--Devices--movingai_layouts)
       - Movingai
         - [movingai](Include--Ai--Devices--Movingai--movingai)
+    - Enemies
+      - [turretai_layouts](Include--Ai--Enemies--turretai_layouts)
     - Nav
       - [farthest](Include--Ai--Nav--farthest)
-      - [roam](Include--Ai--Nav--roam)
       - [searchnode](Include--Ai--Nav--searchnode)
       - Patrol
         - [patrol](Include--Ai--Nav--Patrol--patrol)
-    - Player
-      - [player_updatefragtagselection_data_player_updatefragtagselection_data](Include--Ai--Player--player_updatefragtagselection_data_player_updatefragtagselection_data)
-      - [playerai_entermovingsequencestate_data](Include--Ai--Player--playerai_entermovingsequencestate_data)
-      - [playerai_findtransientplayer](Include--Ai--Player--playerai_findtransientplayer)
     - Playerai
       - [playerai_playerai](Include--Ai--Playerai--playerai_playerai)
     - Weapon
@@ -53,16 +51,15 @@
     - [animation_frame](Include--Anim--animation_frame)
     - [collision_ray](Include--Anim--collision_ray)
   - Audio
-    - [audio_chooseweightedsoundvariant](Include--Audio--audio_chooseweightedsoundvariant)
     - [externs](Include--Audio--externs)
     - [list_and_channel_views](Include--Audio--list_and_channel_views)
-    - [sequence_timing_records](Include--Audio--sequence_timing_records)
     - [song_player_views](Include--Audio--song_player_views)
     - [synth_player_and_voice_records](Include--Audio--synth_player_and_voice_records)
     - [voice_and_spatial_source_views](Include--Audio--voice_and_spatial_source_views)
   - Cache
     - [cache_allocresourceblock](Include--Cache--cache_allocresourceblock)
   - Camera
+    - [camera_layouts](Include--Camera--camera_layouts)
     - [collision_sweep_views](Include--Camera--collision_sweep_views)
     - [fade_and_color_blend_views](Include--Camera--fade_and_color_blend_views)
   - Common
@@ -88,7 +85,6 @@
     - [audio_initialize](Include--Common--audio_initialize)
     - [audio_loaddecodedsamples](Include--Common--audio_loaddecodedsamples)
     - [audio_voice_allocation](Include--Common--audio_voice_allocation)
-    - [audio_voice_slots](Include--Common--audio_voice_slots)
     - [box_contact](Include--Common--box_contact)
     - [brain](Include--Common--brain)
     - [breakable_hits](Include--Common--breakable_hits)
@@ -97,12 +93,12 @@
     - [cartridgereadworker](Include--Common--cartridgereadworker)
     - [ccollisioninfo2_t](Include--Common--ccollisioninfo2_t)
     - [ccollisionsetup_t](Include--Common--ccollisionsetup_t)
+    - [channel_set](Include--Common--channel_set)
     - [characterselectionroot](Include--Common--characterselectionroot)
     - [cheatcode](Include--Common--cheatcode)
     - [colorentry](Include--Common--colorentry)
     - [compressed_sequence_and_event_views](Include--Common--compressed_sequence_and_event_views)
     - [contreadformat](Include--Common--contreadformat)
-    - [controller_motor_state](Include--Common--controller_motor_state)
     - [ctx](Include--Common--ctx)
     - [display](Include--Common--display)
     - [effect_slot_pool](Include--Common--effect_slot_pool)
@@ -116,7 +112,6 @@
     - [gameplay_movement](Include--Common--gameplay_movement)
     - [gameplay_reaction_rules](Include--Common--gameplay_reaction_rules)
     - [gameplay_reactions](Include--Common--gameplay_reactions)
-    - [gameplay_round_rules](Include--Common--gameplay_round_rules)
     - [gameplay_settings](Include--Common--gameplay_settings)
     - [gameplay_sound_table](Include--Common--gameplay_sound_table)
     - [gameplay_transition](Include--Common--gameplay_transition)
@@ -143,9 +138,7 @@
     - [manager](Include--Common--manager)
     - [match_settings](Include--Common--match_settings)
     - [material_tree](Include--Common--material_tree)
-    - [measured_storage](Include--Common--measured_storage)
     - [memory_stream_buffer](Include--Common--memory_stream_buffer)
-    - [menu_initializeoptionsscene](Include--Common--menu_initializeoptionsscene)
     - [menu_match_globals](Include--Common--menu_match_globals)
     - [menu_model_preview](Include--Common--menu_model_preview)
     - [menu_options_and_results](Include--Common--menu_options_and_results)
@@ -161,7 +154,6 @@
     - [motion_step](Include--Common--motion_step)
     - [mtx](Include--Common--mtx)
     - [multiplayeroptions](Include--Common--multiplayeroptions)
-    - [music_track_volume](Include--Common--music_track_volume)
     - [name](Include--Common--name)
     - [navigation_actor_search_views](Include--Common--navigation_actor_search_views)
     - [navigation_graph](Include--Common--navigation_graph)
@@ -180,7 +172,6 @@
     - [pak_enter_player_options](Include--Common--pak_enter_player_options)
     - [pak_menu](Include--Common--pak_menu)
     - [pak_player_panel](Include--Common--pak_player_panel)
-    - [pak_preview_selection](Include--Common--pak_preview_selection)
     - [pak_profile_load](Include--Common--pak_profile_load)
     - [pak_save_text](Include--Common--pak_save_text)
     - [pakqueuestate](Include--Common--pakqueuestate)
@@ -191,9 +182,7 @@
     - [player_join_requests](Include--Common--player_join_requests)
     - [player_message_menu](Include--Common--player_message_menu)
     - [player_pool_and_inode_cache_views](Include--Common--player_pool_and_inode_cache_views)
-    - [player_record_and_fragtag_views](Include--Common--player_record_and_fragtag_views)
     - [player_score_table](Include--Common--player_score_table)
-    - [player_sequence_state](Include--Common--player_sequence_state)
     - [probe](Include--Common--probe)
     - [propgeometry](Include--Common--propgeometry)
     - [rec](Include--Common--rec)
@@ -247,7 +236,6 @@
     - [vector4f](Include--Common--vector4f)
     - [virtual_pager](Include--Common--virtual_pager)
     - [weapon_marker_and_profile_views](Include--Common--weapon_marker_and_profile_views)
-    - [weapon_special_fire](Include--Common--weapon_special_fire)
     - [weapon_unlock_presets](Include--Common--weapon_unlock_presets)
     - [widget_texture_retention](Include--Common--widget_texture_retention)
     - [widget_tree](Include--Common--widget_tree)
@@ -274,14 +262,23 @@
   - Engine
     - [cache](Include--Engine--cache)
     - [debug_value_labels](Include--Engine--debug_value_labels)
+    - [events_layouts](Include--Engine--events_layouts)
+    - [geometry_layouts](Include--Engine--geometry_layouts)
     - [light_volume_lookup](Include--Engine--light_volume_lookup)
+    - [lighting_layouts](Include--Engine--lighting_layouts)
     - [scene_emac_text](Include--Engine--scene_emac_text)
     - Audio
       - [audio](Include--Engine--Audio--audio)
+      - [channel_layouts](Include--Engine--Audio--channel_layouts)
+    - Cache
+      - [mutex_layouts](Include--Engine--Cache--mutex_layouts)
     - Instance
+      - [gobjinst_layouts](Include--Engine--Instance--gobjinst_layouts)
+      - [insthdr_layouts](Include--Engine--Instance--insthdr_layouts)
       - Statinst
         - [statinst](Include--Engine--Instance--Statinst--statinst)
     - Unicol
+      - [instcol_layouts](Include--Engine--Unicol--instcol_layouts)
       - Polycol
         - [polycol_tracegeometry](Include--Engine--Unicol--Polycol--polycol_tracegeometry)
   - Frontend
@@ -293,12 +290,15 @@
     - [game_options_labels](Include--Frontend--game_options_labels)
     - [join_player_names](Include--Frontend--join_player_names)
     - [layout](Include--Frontend--layout)
+    - [node_layouts](Include--Frontend--node_layouts)
     - [player_menu_records](Include--Frontend--player_menu_records)
     - [playmodemenu_state](Include--Frontend--playmodemenu_state)
+    - [results_layouts](Include--Frontend--results_layouts)
     - [results_player_panels](Include--Frontend--results_player_panels)
     - [results_setup_text](Include--Frontend--results_setup_text)
     - [screen](Include--Frontend--screen)
     - [text_render](Include--Frontend--text_render)
+    - [widget_layouts](Include--Frontend--widget_layouts)
   - Fx
     - [eu_screen_message_setup](Include--Fx--eu_screen_message_setup)
     - [sky_postscaledscreenmessage_data](Include--Fx--sky_postscaledscreenmessage_data)
@@ -324,18 +324,14 @@
     - [frame_sequence](Include--Menu--frame_sequence)
     - [handle_unlocked_level_selection_body](Include--Menu--handle_unlocked_level_selection_body)
     - [image_and_display_command_views](Include--Menu--image_and_display_command_views)
-    - [initview](Include--Menu--initview)
     - [levelselect_types](Include--Menu--levelselect_types)
     - [menu_advancefademeter](Include--Menu--menu_advancefademeter)
     - [menu_box](Include--Menu--menu_box)
     - [menu_createmenufromparameters](Include--Menu--menu_createmenufromparameters)
-    - [menu_event_handlers](Include--Menu--menu_event_handlers)
     - [menu_item_views](Include--Menu--menu_item_views)
     - [option_and_text_layer_views](Include--Menu--option_and_text_layer_views)
-    - [option_text_type](Include--Menu--option_text_type)
     - [optioneditstate](Include--Menu--optioneditstate)
     - [options_types](Include--Menu--options_types)
-    - [pak_action_prompt](Include--Menu--pak_action_prompt)
     - [pak_directory_views](Include--Menu--pak_directory_views)
     - [pak_load](Include--Menu--pak_load)
     - [pak_preview_views](Include--Menu--pak_preview_views)
@@ -357,6 +353,7 @@
       - [earlier_menu](Include--Menu--Build--earlier_menu)
     - Items
       - [game_and_player_options](Include--Menu--Items--game_and_player_options)
+      - [player_layouts](Include--Menu--Items--player_layouts)
       - Batch
         - [batch_symbols](Include--Menu--Items--Batch--batch_symbols)
     - Misc
@@ -366,14 +363,14 @@
       - [save_snapshot](Include--Menu--Pak--save_snapshot)
       - [snapshot_payload](Include--Menu--Pak--snapshot_payload)
   - Multi
+    - [initial_layouts](Include--Multi--initial_layouts)
     - [player_slots](Include--Multi--player_slots)
     - [setup_setupnamespinner](Include--Multi--setup_setupnamespinner)
   - Ovlgame
-    - [confirming_controller](Include--Ovlgame--confirming_controller)
-    - [menu_controller_selection_view](Include--Ovlgame--menu_controller_selection_view)
     - [menu_handlesessionoptionpage](Include--Ovlgame--menu_handlesessionoptionpage)
     - [ovlgame_initializedynamiclightpool](Include--Ovlgame--ovlgame_initializedynamiclightpool)
     - [ovlgame_initializeplayerpool](Include--Ovlgame--ovlgame_initializeplayerpool)
+    - [player_layouts](Include--Ovlgame--player_layouts)
     - [render_buffer_resources](Include--Ovlgame--render_buffer_resources)
     - [scene_dispatchandrecyclequeuedtriggers](Include--Ovlgame--scene_dispatchandrecyclequeuedtriggers)
   - Pakinterfacescreen
@@ -387,7 +384,6 @@
   - Render
     - [animation_frame_and_ribbon_views](Include--Render--animation_frame_and_ribbon_views)
     - [material_color_and_fog_views](Include--Render--material_color_and_fog_views)
-    - [material_records](Include--Render--material_records)
     - [movingai](Include--Render--movingai)
     - [particle_spawninterpolatedtrail](Include--Render--particle_spawninterpolatedtrail)
     - [player_controller_reset_views](Include--Render--player_controller_reset_views)
@@ -404,8 +400,6 @@
     - [simple_instance_record](Include--Scene--simple_instance_record)
   - Sched
     - [sky_postscreenmessage](Include--Sched--sky_postscreenmessage)
-  - Sound
-    - [player_movement_scalar_view](Include--Sound--player_movement_scalar_view)
   - System
     - [contact_effect](Include--System--contact_effect)
     - [engine_data_source](Include--System--engine_data_source)
@@ -418,13 +412,17 @@
     - [textload_loadtextureframe](Include--Texture--textload_loadtextureframe)
   - Track
     - [track_drawtrackoverlay](Include--Track--track_drawtrackoverlay)
+  - Ui
+    - Smos
+      - [SM_Xlate_layouts](Include--Ui--Smos--SM_Xlate_layouts)
+    - Tsmos
+      - Screens
+        - [scenariosetupscreen_layouts](Include--Ui--Tsmos--Screens--scenariosetupscreen_layouts)
   - WeaponStateTables
     - [weapon_state_tables](Include--WeaponStateTables--weapon_state_tables)
   - Weapons
     - [aim_types](Include--Weapons--aim_types)
     - [player_inventory](Include--Weapons--player_inventory)
-    - [weapon_charge_latch](Include--Weapons--weapon_charge_latch)
-    - [weapon_mode_origin](Include--Weapons--weapon_mode_origin)
     - [weapon_switch_actions](Include--Weapons--weapon_switch_actions)
   - World
     - [actor_motion_event](Include--World--actor_motion_event)

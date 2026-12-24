@@ -8,30 +8,6 @@ Source: `Include/Common/game_player_and_menu_state.h`
 
 ## Data
 
-### struct SpecialPickupMatchModeView
-
-```c
-struct SpecialPickupMatchModeView
-```
-
-No docblock yet.
-
-### struct SpecialPickupLinkedPlayerOptions
-
-```c
-struct SpecialPickupLinkedPlayerOptions
-```
-
-No docblock yet.
-
-### struct SpecialPickupLinkedPlayerView
-
-```c
-struct SpecialPickupLinkedPlayerView
-```
-
-No docblock yet.
-
 ### struct GamePlayerAndMenuState
 
 ```c
@@ -39,6 +15,10 @@ struct GamePlayerAndMenuState
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Game root holding the player records, the linked list of active players and the match globals. The match globals contain the modes block that pickup commands write.
 
 ## Functions
 

@@ -14,7 +14,11 @@ Source: `Include/Render/shared_reactioninteraction.h`
 struct Shared_ReactionInteraction
 ```
 
-No docblock yet.
+One reaction to a hit.
+
+Behavior:
+
+- Reaction code reads the source object, damage, magnitude, damage flags and shield from this record.
 
 ## Functions
 
@@ -25,5 +29,5 @@ None.
 ## Related
 
 - Uses: [types](Include--types)
-- Used By: [Source/Ai/player](Source--Ai--player), [playerai](Source--Ai--playerai)
+- Used By: [gameplay_reactions](Include--Common--gameplay_reactions), [Source/Ai/player](Source--Ai--player), [playerai](Source--Ai--playerai)
 - Related Blobs: none

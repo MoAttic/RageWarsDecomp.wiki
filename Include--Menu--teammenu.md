@@ -14,7 +14,11 @@ Source: `Include/Menu/teammenu.h`
 struct CBarrelWeapon_t (typedef CBarrelWeapon)
 ```
 
-No docblock yet.
+The weapon barrel (wheel) menu: CBarrel_t and CBarrelWeapon_t of the debug catalog.
+
+Behavior:
+
+- Describes one weapon on the wheel, its enabled state and its rotation, spin and scale, which the wheel animates and draws.
 
 ### struct CBarrel_t
 
@@ -22,23 +26,11 @@ No docblock yet.
 struct CBarrel_t (typedef CBarrel)
 ```
 
-No docblock yet.
+The weapon wheel with its mode, timers, rotation, glow, 36 weapon slots and selection state.
 
-### struct TeamMenuPlayerControllerView
+Behavior:
 
-```c
-struct TeamMenuPlayerControllerView
-```
-
-No docblock yet.
-
-### struct TeamWeaponRuntimePlayerView
-
-```c
-struct TeamWeaponRuntimePlayerView
-```
-
-No docblock yet.
+- Runs the weapon selection wheel a player opens in play, which tracks the opening, the highlighted weapon and the quick select.
 
 ### struct Item
 
@@ -46,15 +38,23 @@ No docblock yet.
 struct Item
 ```
 
-No docblock yet.
+One drawn item of the team wheel with its slot, weapon, position, icon and size.
 
-### struct TeamMenuSlotView
+Behavior:
+
+- Places one weapon icon on the wheel.
+
+### struct TeamMenuSlot
 
 ```c
-struct TeamMenuSlotView
+struct TeamMenuSlot
 ```
 
-No docblock yet.
+One slot of the team wheel with its team, angle, angular velocity and scale.
+
+Behavior:
+
+- Tracks where a team sits on the wheel as it turns.
 
 ### struct TeamMenu
 
@@ -62,23 +62,11 @@ No docblock yet.
 struct TeamMenu
 ```
 
-No docblock yet.
+The team wheel menu with its states, opening amount, spin, four team slots, cursor and hover.
 
-### struct TeamMenuSelectionPairView
+Behavior:
 
-```c
-struct TeamMenuSelectionPairView
-```
-
-No docblock yet.
-
-### struct Entry34
-
-```c
-struct Entry34
-```
-
-No docblock yet.
+- Lets a player pick a team from a wheel, which opens, spins to the choice and reports the cursor and hover slot.
 
 ### struct Entry
 
@@ -86,31 +74,23 @@ No docblock yet.
 struct Entry
 ```
 
-No docblock yet.
+Partial view of a team entry with its team at offset 0x1E and enabled flag after it.
 
-### struct TeamMenuIconView
+Behavior:
 
-```c
-struct TeamMenuIconView
-```
+- Tells the team wheel which team an entry stands for and whether it can be chosen.
 
-No docblock yet.
-
-### struct TeamMenuPlayerLinksView
+### struct TeamMenuIcon
 
 ```c
-struct TeamMenuPlayerLinksView
+struct TeamMenuIcon
 ```
 
-No docblock yet.
+One icon of the team wheel with its slot, position, icon and size.
 
-### struct TeamWeaponSelectionPlayerView
+Behavior:
 
-```c
-struct TeamWeaponSelectionPlayerView
-```
-
-No docblock yet.
+- Places one team icon on the wheel.
 
 ### struct MenuCteamselectDrawTeamWheel
 
@@ -118,7 +98,11 @@ No docblock yet.
 struct MenuCteamselectDrawTeamWheel
 ```
 
-No docblock yet.
+The state the team select screen draws its wheel from, with the open amount, four slots and the cursor.
+
+Behavior:
+
+- Tells the wheel drawing whether the wheel is active, how open it is and where each team slot and the cursor sit.
 
 ### struct StickInput
 
@@ -126,7 +110,11 @@ No docblock yet.
 struct StickInput
 ```
 
-No docblock yet.
+Partial view of a controller input whose stick x and y sit at offset 0xC6.
+
+Behavior:
+
+- Reports the analog stick position that the wheel reads.
 
 ### struct StickPlayer
 
@@ -134,7 +122,11 @@ No docblock yet.
 struct StickPlayer
 ```
 
-No docblock yet.
+Partial view of a player whose input pointer sits at offset 0x698.
+
+Behavior:
+
+- Lets the wheel reach the stick input of a player.
 
 ## Functions
 
@@ -144,6 +136,6 @@ None.
 
 ## Related
 
-- Uses: [runtime_declarations](Include--Common--runtime_declarations), [sharedplayer](Include--Common--sharedplayer), [vector4f](Include--Common--vector4f), [types](Include--types)
-- Used By: [cbarrel](Source--Ai--cbarrel), [cteamselect](Source--Ai--cteamselect)
+- Uses: [animation](Include--Common--animation), [numberpadscreen](Include--Common--numberpadscreen), [runtime_declarations](Include--Common--runtime_declarations), [sharedplayer](Include--Common--sharedplayer), [track_spline](Include--Common--track_spline), [vector4f](Include--Common--vector4f), [scroll](Include--Menu--scroll), [types](Include--types)
+- Used By: [cbarrel](Source--Ai--cbarrel), [cteamselect](Source--Ai--cteamselect), [sequence](Source--Engine--Cinema--sequence), [Source/Menu/Items/character](Source--Menu--Items--character), [playerstate](Source--Menu--Misc--playerstate), [status](Source--Menu--Pak--status), [extraoptions](Source--Menu--extraoptions), [track](Source--Menu--track), [track_angles](Source--Menu--track_angles), [smp_list](Source--Ui--Tsmos--Smp--smp_list), [initfrontendmenus](Source--Ui--Tsmos--initfrontendmenus), [tsmos_initializeeuropeanfrontend](Source--Ui--Tsmos--tsmos_initializeeuropeanfrontend), [smp](Source--Ui--smp), [extra_options_menu](Source--extra_options_menu)
 - Related Blobs: none

@@ -16,6 +16,10 @@ struct FrontendVideoModeParameters
 
 No docblock yet.
 
+Behavior:
+
+- Holds the parameters of one frontend video mode, namely its width, viewport height, horizontal and vertical offsets and border sizes.
+
 ### struct FrontendVideoDimensions
 
 ```c
@@ -23,6 +27,10 @@ struct FrontendVideoDimensions
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Holds the width and height of a frontend video mode, followed by five further mode words.
 
 ### struct FrontendScreenViewport
 
@@ -32,13 +40,9 @@ struct FrontendScreenViewport
 
 No docblock yet.
 
-### struct PakCancelActionView
+Behavior:
 
-```c
-struct PakCancelActionView
-```
-
-No docblock yet.
+- Views a frontend screen viewport as a linked list node, exposing its width, height and x and y position.
 
 ## Functions
 
@@ -49,5 +53,5 @@ None.
 ## Related
 
 - Uses: [pak_menu](Include--Common--pak_menu), [sharedplayer](Include--Common--sharedplayer), [textlayermetrics](Include--Common--textlayermetrics), [types](Include--types)
-- Used By: [source](Include--Ai--source), [navigation_actor_search_views](Include--Common--navigation_actor_search_views), [runtime_declarations](Include--Common--runtime_declarations), [frontend_address_symbols](Include--Frontend--frontend_address_symbols)
+- Used By: [navigation_actor_search_views](Include--Common--navigation_actor_search_views), [runtime_declarations](Include--Common--runtime_declarations), [frontend_address_symbols](Include--Frontend--frontend_address_symbols), [common](Source--Data--common)
 - Related Blobs: none

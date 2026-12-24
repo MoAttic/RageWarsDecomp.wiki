@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Cache--cache_allocresourceblock) | [Up](Home) | [Next](Include--Camera--fade_and_color_blend_views)
+[Prev](Include--Camera--camera_layouts) | [Up](Home) | [Next](Include--Camera--fade_and_color_blend_views)
 
 # collision_sweep_views
 
@@ -8,21 +8,17 @@ Source: `Include/Camera/collision_sweep_views.h`
 
 ## Data
 
-### struct CollisionState
-
-```c
-struct CollisionState
-```
-
-No docblock yet.
-
 ### struct UnicolMotionSettings
 
 ```c
 struct UnicolMotionSettings
 ```
 
-No docblock yet.
+How an actor's motion reacts to the ground and to other actors.
+
+Behavior:
+
+- A moving actor collides with the ground and with instances as these flags and behaviors say.
 
 ### struct Access_s32_C4
 
@@ -30,7 +26,11 @@ No docblock yet.
 struct Access_s32_C4
 ```
 
-No docblock yet.
+A word at offset 0xC4 of a collision actor.
+
+Behavior:
+
+- A collision sweep reads that word through this layout.
 
 ### struct Access_s32_D0
 
@@ -38,7 +38,11 @@ No docblock yet.
 struct Access_s32_D0
 ```
 
-No docblock yet.
+A word at offset 0xD0 of a collision actor.
+
+Behavior:
+
+- A collision sweep reads that word through this layout.
 
 ### struct Group
 
@@ -46,7 +50,11 @@ No docblock yet.
 struct Group
 ```
 
-No docblock yet.
+A group of actors with a lead and its members.
+
+Behavior:
+
+- A collision sweep walks the members of a group starting from its lead.
 
 ### struct VectorPair
 
@@ -54,7 +62,11 @@ No docblock yet.
 struct VectorPair
 ```
 
-No docblock yet.
+Two vectors, the start and the end of a sweep.
+
+Behavior:
+
+- A collision sweep moves a point from the first vector to the second.
 
 ### struct CollisionSweepWork
 
@@ -62,7 +74,11 @@ No docblock yet.
 struct CollisionSweepWork
 ```
 
-No docblock yet.
+Scratch space of one collision sweep.
+
+Behavior:
+
+- A collision sweep keeps its working data here while it runs.
 
 ### struct UnicolCurrentActorRoom
 
@@ -70,7 +86,11 @@ No docblock yet.
 struct UnicolCurrentActorRoom
 ```
 
-No docblock yet.
+The room position of the actor being moved.
+
+Behavior:
+
+- A collision sweep reads the room position of the current actor through this layout.
 
 ### struct Access_s8_E6
 
@@ -78,7 +98,11 @@ No docblock yet.
 struct Access_s8_E6
 ```
 
-No docblock yet.
+A byte at offset 0xE6 of a collision actor.
+
+Behavior:
+
+- A collision sweep reads that byte through this layout.
 
 ## Functions
 

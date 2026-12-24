@@ -14,7 +14,11 @@ Source: `Include/Engine/Cache/heap.h`, `Source/Engine/Cache/heap.c`
 struct HeapArena_Heap
 ```
 
-No docblock yet.
+View of a heap arena header used by the coalesce and free calls.
+
+Behavior:
+
+- Carries the head, tail and anchor block pointers of the arena's block list after two reserved words.
 
 ### struct Heap
 
@@ -22,7 +26,11 @@ No docblock yet.
 struct Heap
 ```
 
-No docblock yet.
+A first-fit heap over a byte range.
+
+Behavior:
+
+- Holds the start and end of the range, the free-block list tail and head, and the address-ordered list of every block. g_runtimeHeap is the game's main heap.
 
 ### struct HeapFreeBlockList
 
@@ -30,7 +38,11 @@ No docblock yet.
 struct HeapFreeBlockList
 ```
 
-No docblock yet.
+View of a heap that exposes only its free-block list ends.
+
+Behavior:
+
+- Skips eight bytes of header and then holds the head and tail free-block pointers that the front and back allocators walk.
 
 ## Functions
 
@@ -40,7 +52,19 @@ No docblock yet.
 s32 Heap_AllocateAtAddress(s8 *arena, void *requestedAddress, s32 requestedBytes);
 ```
 
-No docblock yet.
+Claims an allocation at a requested address.
+
+Behavior:
+
+- Finds the free block whose free space holds the requested address and splits it: the bytes before the allocation stay with that block, the allocation gets its own header with the rest of the free space after it, and the physical chain is relinked. A block left with no free space leaves the free list. Fails when the free space is too small or none contains the address.
+
+Parameters:
+
+- `arena`: Arena that holds the free list.
+- `requestedAddress`: Data address wanted.
+- `requestedBytes`: Number of data bytes wanted.
+
+Returns: The requested address, or 0 when it cannot be claimed.
 
 ### Heap_CoalesceEmptyPhysicalBlocks
 
@@ -48,7 +72,15 @@ No docblock yet.
 void Heap_CoalesceEmptyPhysicalBlocks(HeapArena_Heap *arena);
 ```
 
-No docblock yet.
+Merges every block that physically follows an arena's anchor block into its predecessor.
+
+Behavior:
+
+- Works like Heap_FreeAllocation, which absorbs one block. For each following block it first puts an empty predecessor on the free list, then grows the predecessor by the block's header and size, unlinks the block from the physical chain and, when it was free, from the free list.
+
+Parameters:
+
+- `arena`: Arena whose anchor block is followed by the blocks to merge.
 
 ### Heap_InitializeArena
 
@@ -56,7 +88,17 @@ No docblock yet.
 void Heap_InitializeArena(struct Heap *heap, char *start, s32 size);
 ```
 
-No docblock yet.
+Initialises a heap over a memory range.
+
+Behavior:
+
+- Records the start and the unrounded end of the range, places one free block at the first 16-byte boundary covering the rest rounded down to 16 bytes less a 0x20-byte header, and points the free list at that block when it has room.
+
+Parameters:
+
+- `heap`: Heap record to fill.
+- `start`: First byte of the range.
+- `size`: Size of the range in bytes.
 
 ### Heap_BlockAfter
 
@@ -72,7 +114,18 @@ No docblock yet.
 void *Heap_AllocateFromFront(HeapFreeBlockList *heap, s32 request);
 ```
 
-No docblock yet.
+Allocates from the bottom of a heap's free space.
+
+Behavior:
+
+- Searches the free list from its head for the first block with enough free space. The request plus the header is rounded up to 16 bytes, and a new block placed after the found block's used part takes that size and inherits the remaining free space in the free list, replacing the found block. The found block leaves the free list and the new block is linked after it in address order.
+
+Parameters:
+
+- `heap`: Heap with a free list.
+- `request`: Number of data bytes wanted.
+
+Returns: The data pointer, or 0 when nothing fits.
 
 ### Heap_AllocateFromBack
 
@@ -80,7 +133,18 @@ No docblock yet.
 void *Heap_AllocateFromBack(HeapFreeBlockList *heap, s32 request);
 ```
 
-No docblock yet.
+Allocates from the top of a heap's free space.
+
+Behavior:
+
+- Searches the free list from its tail for the first block with enough free space. The request plus the header is rounded up to 16 bytes and carved from the end of that block's free space. The found block leaves the free list once its free space is used up, and the new block is linked after it in address order.
+
+Parameters:
+
+- `heap`: Heap with a free list.
+- `request`: Number of data bytes wanted.
+
+Returns: The data pointer, or 0 when nothing fits.
 
 ### Heap_FreeAllocation
 
@@ -88,7 +152,18 @@ No docblock yet.
 s32 Heap_FreeAllocation(HeapArenaBlockList *arena, char *dataToFree);
 ```
 
-No docblock yet.
+Frees an allocation of an arena.
+
+Behavior:
+
+- Joins the allocation's block to its physical predecessor. A predecessor with no free space is first put on the free list, after the nearest earlier block that has free space or at the head. The predecessor grows by the block's header and size, the block leaves the physical chain, and a block that had free space leaves the free list too.
+
+Parameters:
+
+- `arena`: Arena that holds the allocation.
+- `dataToFree`: Data pointer returned by an allocation.
+
+Returns: The data size of the merged block.
 
 ### Heap_GetFreeByteCounts
 
@@ -96,12 +171,22 @@ No docblock yet.
 void Heap_GetFreeByteCounts(HeapArenaBlockList *arena, s32 *totalBytesOut, u32 *largestBlockBytesOut);
 ```
 
-No docblock yet.
+Totals the free list of an arena.
+
+Behavior:
+
+- Walks the free list from its head, adds up the size of every block and keeps the largest one.
+
+Parameters:
+
+- `arena`: Arena that holds the free list.
+- `totalBytesOut`: Receives the sum of the block sizes.
+- `largestBlockBytesOut`: Receives the largest block size.
 
 ---
 
 ## Related
 
-- Uses: [heap_arena](Include--Common--heap_arena), [measured_storage](Include--Common--measured_storage), [music_track_volume](Include--Common--music_track_volume), [runtime_declarations](Include--Common--runtime_declarations), [sharedplayer](Include--Common--sharedplayer), [vector4f](Include--Common--vector4f), [types](Include--types)
+- Uses: [heap_arena](Include--Common--heap_arena), [runtime_declarations](Include--Common--runtime_declarations), [sharedplayer](Include--Common--sharedplayer), [vector4f](Include--Common--vector4f), [types](Include--types)
 - Used By: [AUDIOMGR](Source--Engine--Audio--AUDIOMGR), [Source/Engine/Cache/cache](Source--Engine--Cache--cache), [hashtable](Source--Engine--Cache--hashtable)
 - Related Blobs: none

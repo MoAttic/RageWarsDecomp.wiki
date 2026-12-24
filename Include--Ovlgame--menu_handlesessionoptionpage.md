@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Ovlgame--menu_controller_selection_view) | [Up](Home) | [Next](Include--Ovlgame--ovlgame_initializedynamiclightpool)
+[Prev](Include--Multi--setup_setupnamespinner) | [Up](Home) | [Next](Include--Ovlgame--ovlgame_initializedynamiclightpool)
 
 # menu_handlesessionoptionpage
 
@@ -14,7 +14,11 @@ Source: `Include/Ovlgame/menu_handlesessionoptionpage.h`
 struct Holder
 ```
 
-No docblock yet.
+Holder of the music preview owner.
+
+Behavior:
+
+- The session option page reaches the music preview owner through this layout.
 
 ## Functions
 
@@ -24,6 +28,6 @@ None.
 
 ## Related
 
-- Uses: [confirming_controller](Include--Ovlgame--confirming_controller)
+- Uses: none
 - Used By: [volume](Source--Engine--volume), [Source/Menu/Items/player](Source--Menu--Items--player), [sessionoptions](Source--Menu--sessionoptions)
 - Related Blobs: none

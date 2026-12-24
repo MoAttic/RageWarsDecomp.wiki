@@ -14,7 +14,11 @@ Source: `Include/Gfx/player_updatefragtagselection_data.h`
 struct Player1680
 ```
 
-No docblock yet.
+Player fields used by the frag tag selection.
+
+Behavior:
+
+- The frag tag selection reads the camera mount and the view matrices through this layout.
 
 ## Functions
 
@@ -25,5 +29,5 @@ None.
 ## Related
 
 - Uses: [mtx](Include--Common--mtx), [runtime_declarations](Include--Common--runtime_declarations), [types](Include--types)
-- Used By: [Source/Ai/player](Source--Ai--player)
+- Used By: [Source/Ai/player](Source--Ai--player), [Source/Frontend/widget](Source--Frontend--widget)
 - Related Blobs: none

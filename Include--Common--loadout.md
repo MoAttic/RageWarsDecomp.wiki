@@ -16,6 +16,10 @@ struct Loadout
 
 No docblock yet.
 
+Behavior:
+
+- Describes a weapon loadout and exposes the per-weapon ammo capacity table at offset 0x108.
+
 ### struct PlayerWeaponsGetAmmoCapacity
 
 ```c
@@ -23,6 +27,10 @@ struct PlayerWeaponsGetAmmoCapacity
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Player view used when looking up ammo capacity, exposing the loadout pointer, character index and bot flag.
 
 ### struct Entry190
 
@@ -32,6 +40,10 @@ struct Entry190
 
 No docblock yet.
 
+Behavior:
+
+- Table entry of 0x190 bytes whose first word holds an integer value and whose remainder is opaque.
+
 ### struct PlayerViewRenderListNode
 
 ```c
@@ -40,21 +52,9 @@ struct PlayerViewRenderListNode
 
 No docblock yet.
 
-### struct PlayerHealthDefinitionView
+Behavior:
 
-```c
-struct PlayerHealthDefinitionView
-```
-
-No docblock yet.
-
-### struct PlayerSequenceFadeView
-
-```c
-struct PlayerSequenceFadeView
-```
-
-No docblock yet.
+- Linked list node for a player view, carrying the model kind, the view pointer and the next node.
 
 ### struct PlayerViewListNode
 
@@ -64,6 +64,10 @@ struct PlayerViewListNode
 
 No docblock yet.
 
+Behavior:
+
+- Linked list node for a player, carrying the view pointer and the next node pointer.
+
 ### struct Node_Weapons_EndRound
 
 ```c
@@ -71,6 +75,10 @@ struct Node_Weapons_EndRound
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Linked list node of a player used at round end, holding the weapon state pointer and the round end timer.
 
 ### struct IntegerStateD4
 
@@ -80,6 +88,10 @@ struct IntegerStateD4
 
 No docblock yet.
 
+Behavior:
+
+- State block whose word at offset 0xD0 is cleared to reset an integer value.
+
 ### struct PlayerTimeScaleListNode
 
 ```c
@@ -88,13 +100,9 @@ struct PlayerTimeScaleListNode
 
 No docblock yet.
 
-### struct TrackedRecordValueView
+Behavior:
 
-```c
-struct TrackedRecordValueView
-```
-
-No docblock yet.
+- Linked list node of a player holding its time scale factor at offset 0x670 and the next node pointer.
 
 ### struct GlobalState
 
@@ -104,6 +112,10 @@ struct GlobalState
 
 No docblock yet.
 
+Behavior:
+
+- Global weapon state holding the primary and alternate fire modes and the restriction flags.
+
 ### struct PlayerPositionListNode
 
 ```c
@@ -111,6 +123,10 @@ struct PlayerPositionListNode
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Linked list node of a player holding its X, Y and Z position and the next node pointer.
 
 ## Functions
 
@@ -121,5 +137,5 @@ None.
 ## Related
 
 - Uses: [active](Include--Common--active), [runtime_declarations](Include--Common--runtime_declarations), [sharedplayer](Include--Common--sharedplayer), [types](Include--types)
-- Used By: [source](Include--Ai--source), [navigation_actor_search_views](Include--Common--navigation_actor_search_views), [runtime_declarations](Include--Common--runtime_declarations)
+- Used By: [navigation_actor_search_views](Include--Common--navigation_actor_search_views), [runtime_declarations](Include--Common--runtime_declarations)
 - Related Blobs: none

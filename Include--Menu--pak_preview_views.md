@@ -8,45 +8,17 @@ Source: `Include/Menu/pak_preview_views.h`
 
 ## Data
 
-### struct PakControllerRequestView
-
-```c
-struct PakControllerRequestView
-```
-
-No docblock yet.
-
-### struct PakPreviewSelectionView
-
-```c
-struct PakPreviewSelectionView
-```
-
-No docblock yet.
-
-### struct PakChannelResultView
-
-```c
-struct PakChannelResultView
-```
-
-No docblock yet.
-
 ### struct PakPreview
 
 ```c
 struct PakPreview
 ```
 
-No docblock yet.
+The pak preview block g_controllerPakSnapshotPayload: a position, a packed value and the colour depth.
 
-### struct PakSelectedPromptView
+Behavior:
 
-```c
-struct PakSelectedPromptView
-```
-
-No docblock yet.
+- Holds the preview image data a pak snapshot saves, its position, packed value, handle and colour depth.
 
 ## Functions
 

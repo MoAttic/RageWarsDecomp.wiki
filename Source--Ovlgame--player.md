@@ -16,23 +16,26 @@ struct RespawnPair
 
 Reset a player for a new life: restore health, clear status timers and effects, and drop any carried object.
 
-### struct RespawnPlayer
-
-```c
-struct RespawnPlayer
-```
-
-No docblock yet.
-
 ## Functions
 
 ### Player_InitActorParts
 
 ```c
-void Player_InitActorParts(SharedPlayer *player, LevelPlacedActorRecord *rec, s32 mode, s32 index);
+void Player_InitActorParts(Player *player, LevelPlacedActorRecord *rec, s32 mode, s32 index);
 ```
 
-No docblock yet.
+Initializes a player actor and its weapon part: sets the callbacks and flag bits, starts the weapon state and copies the placed scale into the actor.
+
+Behavior:
+
+- A player and its weapon part start with their callbacks and flags and the placed scale.
+
+Parameters:
+
+- `player`: Player actor whose two parts are initialized.
+- `rec`: Placed actor record both parts are built from.
+- `mode`: Mode value passed to the part initializer.
+- `index`: Slot index, unused.
 
 ### Player_ResetPlayerForRound
 
@@ -40,15 +43,33 @@ No docblock yet.
 void Player_ResetPlayerForRound(void *actor, s32 character, s32 force_active);
 ```
 
-No docblock yet.
+Resets a player record for a new round: marks it active, picks up its camera, clears event counters, weapons and round statistics.
+
+Behavior:
+
+- A player starts a round active with a fresh camera, cleared weapons, counters and round statistics.
+
+Parameters:
+
+- `actor`: Player record to reset.
+- `character`: Character stored in the player state.
+- `force_active`: Retained argument, actorState is set to 1 regardless.
 
 ### Player_InitActorHudState
 
 ```c
-void Player_InitActorHudState(SharedPlayer *actor);
+void Player_InitActorHudState(Player *actor);
 ```
 
-No docblock yet.
+Prepares a player's per run HUD state: resets the HUD effect, sets up the on screen movers, zeroes the counters and copies the camera orientation.
+
+Behavior:
+
+- A player's hud, movers and counters start fresh, and a local player gets its model and profile weapon unlocks.
+
+Parameters:
+
+- `actor`: Shared player whose HUD, movers and links are initialized.
 
 ### isOnline
 
@@ -56,7 +77,9 @@ No docblock yet.
 static inline int isOnline(void);
 ```
 
-No docblock yet.
+Reports whether the session runs in local mode.
+
+Returns: The local flag of the frontend screen status.
 
 ### releaseState
 
@@ -64,7 +87,12 @@ No docblock yet.
 static inline void releaseState(LevelActor *carried, s32 *state);
 ```
 
-No docblock yet.
+Stops the looping sound of a carried actor and sets bit 0x20 of its state.
+
+Parameters:
+
+- `carried`: Actor whose looping sound is stopped.
+- `state`: Behavior flags of the actor, ignored when null.
 
 ### Player_ResetRespawnedPlayer
 
@@ -72,15 +100,31 @@ No docblock yet.
 void Player_ResetRespawnedPlayer(struct RespawnPlayer *player);
 ```
 
-No docblock yet.
+Resets a player for a new life: restores health, clears timers, effects and the carried object.
+
+Behavior:
+
+- A respawned player gets full health, cleared timers and effects and drops what it carried.
+
+Parameters:
+
+- `player`: Respawn player view to reset.
 
 ### Player_PlacePlayerForRound
 
 ```c
-void Player_PlacePlayerForRound(SharedPlayer *player);
+void Player_PlacePlayerForRound(Player *player);
 ```
 
-No docblock yet.
+Starts a player's round by choosing its laps and run type, resetting it and placing it at its spawn point.
+
+Behavior:
+
+- A player begins its round with its laps and run type, reset and placed at its spawn point.
+
+Parameters:
+
+- `player`: Shared player to place.
 
 ### Player_UpdateRunEndPlayer
 
@@ -88,7 +132,15 @@ No docblock yet.
 void Player_UpdateRunEndPlayer(struct Player *player);
 ```
 
-No docblock yet.
+Ends a human player's run, counting down the remaining tries, then respawns the player or settles the run through its state.
+
+Behavior:
+
+- A human player's run ends by counting down its tries, and then it respawns or the run is settled.
+
+Parameters:
+
+- `player`: Player whose countdown and respawn state are updated.
 
 ### Player_InitializePlayerPool
 
@@ -96,7 +148,17 @@ No docblock yet.
 void Player_InitializePlayerPool(CPlayerPool *pool, s32 count, s32 force_active);
 ```
 
-No docblock yet.
+Initializes the player pool lists, allocates the players and sets up every player slot from the game settings.
+
+Behavior:
+
+- The player pool is rebuilt with the requested number of players, each set up from the game settings and ready for the round.
+
+Parameters:
+
+- `pool`: Player pool whose lists and players are initialized.
+- `count`: Number of players to allocate, zero only frees the pool.
+- `force_active`: Force the active state for the single player case.
 
 ### Player_ResetMenuPool
 
@@ -104,7 +166,15 @@ No docblock yet.
 void Player_ResetMenuPool(struct MenuPlayerPoolRecord *record);
 ```
 
-No docblock yet.
+Clears a menu player pool record and re-initializes its free and active lists.
+
+Behavior:
+
+- The menu player pool is emptied and its lists and counters start fresh.
+
+Parameters:
+
+- `record`: Menu player pool record to reset.
 
 ### Player_RefreshActivePlayerSceneState
 
@@ -112,15 +182,33 @@ No docblock yet.
 void Player_RefreshActivePlayerSceneState(CPlayerPool *pool);
 ```
 
-No docblock yet.
+Refreshes the HUD, floor polygon and camera of every active player and clears the definition flag bit 4.
+
+Behavior:
+
+- Every active player gets a fresh hud, floor polygon and camera for the scene.
+
+Parameters:
+
+- `pool`: Player pool whose active list is walked.
 
 ### Player_InitializePlayerFromRecord
 
 ```c
-void Player_InitializePlayerFromRecord(char *player, s32 slot, PlayerSettingsRecordView *record);
+void Player_InitializePlayerFromRecord(char *player, s32 slot, struct Shared_PlayerSettingsRecord *record);
 ```
 
-No docblock yet.
+Initializes a player from its settings record: controller input, slot, profile, projectile base and cleared state.
+
+Behavior:
+
+- A player is bound to its controller or bot profile and its settings record, with its state cleared.
+
+Parameters:
+
+- `player`: Player record to initialize.
+- `slot`: Controller slot used for a human player.
+- `record`: Settings record that supplies the bot flag, slot and team.
 
 ### Player_ActivatePlayerAtSpawn
 
@@ -128,7 +216,16 @@ No docblock yet.
 void Player_ActivatePlayerAtSpawn(struct PlayerSpawnActivationActor *actor, s32 character);
 ```
 
-No docblock yet.
+Marks the player part active, resets the player for a round and places it at the session spawn selector.
+
+Behavior:
+
+- A player becomes active, is reset for the round and appears at the session's spawn point.
+
+Parameters:
+
+- `actor`: Player spawn activation view.
+- `character`: Character used for the round reset.
 
 ### Player_ReleaseObjectHandles
 
@@ -136,7 +233,15 @@ No docblock yet.
 void Player_ReleaseObjectHandles(struct ItemsHandleOwner *object);
 ```
 
-No docblock yet.
+Stops the two sound voice handles of an object and clears them.
+
+Behavior:
+
+- The two sounds an object was playing are stopped and forgotten.
+
+Parameters:
+
+- `object`: Handle owner whose first and second handles are released.
 
 ### Player_StartPlayerAnimation
 
@@ -144,12 +249,21 @@ No docblock yet.
 void Player_StartPlayerAnimation(Player *animatedPlayer, s32 animationState);
 ```
 
-No docblock yet.
+Starts a player animation state: resets health and weapons and switches the instance model by mode.
+
+Behavior:
+
+- A player enters the animation state with full health and fresh weapons, wearing the model that fits the game mode.
+
+Parameters:
+
+- `animatedPlayer`: Player whose state and model are changed.
+- `animationState`: State stored in the player.
 
 ---
 
 ## Related
 
-- Uses: [Include/Achieve/achieve](Include--Achieve--achieve), [Include/Ai/Devices/Movingai/movingai](Include--Ai--Devices--Movingai--movingai), [game_session](Include--Common--game_session), [gameplay_transition](Include--Common--gameplay_transition), [pakqueuestate](Include--Common--pakqueuestate), [stagepreset](Include--Common--stagepreset), [game_and_player_options](Include--Menu--Items--game_and_player_options), [initview](Include--Menu--initview), [pak_load](Include--Menu--pak_load), [cteamselect](Source--Ai--cteamselect), [initial](Source--Multi--initial)
+- Uses: [Include/Achieve/achieve](Include--Achieve--achieve), [Include/Ai/Devices/Movingai/movingai](Include--Ai--Devices--Movingai--movingai), [farthest](Include--Ai--Nav--farthest), [game_session](Include--Common--game_session), [gameplay_transition](Include--Common--gameplay_transition), [pakqueuestate](Include--Common--pakqueuestate), [player_score_table](Include--Common--player_score_table), [stagepreset](Include--Common--stagepreset), [game_and_player_options](Include--Menu--Items--game_and_player_options), [pak_load](Include--Menu--pak_load), [Include/Ovlgame/player_layouts](Include--Ovlgame--player_layouts), [types](Include--types), [cteamselect](Source--Ai--cteamselect), [contpad](Source--Engine--contpad), [initial](Source--Multi--initial)
 - Used By: none
 - Related Blobs: none

@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Engine--debug_value_labels) | [Up](Home) | [Next](Include--Engine--scene_emac_text)
+[Prev](Include--Engine--geometry_layouts) | [Up](Home) | [Next](Include--Engine--lighting_layouts)
 
 # light_volume_lookup
 
@@ -14,7 +14,11 @@ Source: `Include/Engine/light_volume_lookup.h`
 struct LightVolumeConeDistanceLookup
 ```
 
-No docblock yet.
+Lookup record for the distance of a point inside a light cone volume.
+
+Behavior:
+
+- Holds the cone parameters used to turn a point offset into a falloff distance.
 
 ## Functions
 

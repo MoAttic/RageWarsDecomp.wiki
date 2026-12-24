@@ -18,7 +18,9 @@ None.
 static inline Shared_Game *Results_CurrentGame(void);
 ```
 
-No docblock yet.
+Returns the shared game settings record.
+
+Returns: Pointer to g_gameSettings.
 
 ### Achieve_CreateResultsScreen
 
@@ -26,7 +28,17 @@ No docblock yet.
 s32 Achieve_CreateResultsScreen(MenuWidget *menu);
 ```
 
-No docblock yet.
+Opens the level results screen: allocates the preview state, records the finished level, unlocks level end achievements and fills the level name and status lines.
+
+Behavior:
+
+- The results screen shows the finished level with its name, status lines and the achievements the level unlocked.
+
+Parameters:
+
+- `menu`: Menu widget that hosts the results screen.
+
+Returns: Always 0.
 
 ### Achieve_UpdatePlayerPreviewStats
 
@@ -34,7 +46,11 @@ No docblock yet.
 void Achieve_UpdatePlayerPreviewStats(void);
 ```
 
-No docblock yet.
+Fills the selected player's preview portrait, name, rank, kills, score, accuracy, mode value and optional badge.
+
+Behavior:
+
+- The results preview shows the selected player's portrait, name, rank, kills, score, accuracy and mode value.
 
 ### Achieve_ConfigureResultModelPreview
 
@@ -42,7 +58,11 @@ No docblock yet.
 void Achieve_ConfigureResultModelPreview(void);
 ```
 
-No docblock yet.
+Shows the selected preview row's model by setting its image widget, scale, offset and rotation, and resets the row's fade.
+
+Behavior:
+
+- The preview shows the selected reward's model at a scale and camera offset that fit it, and its fade starts over.
 
 ### Achieve_AdvanceResultModelPreview
 
@@ -50,7 +70,11 @@ No docblock yet.
 void Achieve_AdvanceResultModelPreview(void);
 ```
 
-No docblock yet.
+Draws the selected row's model preview and steps its fade in, hold and fade out states, then moves the selection on.
+
+Behavior:
+
+- The selected reward model is drawn each frame, fading in, holding, fading out and then handing the preview to the next reward.
 
 ### Achieve_OpenResultsFrontend
 
@@ -58,7 +82,11 @@ No docblock yet.
 void Achieve_OpenResultsFrontend(void);
 ```
 
-No docblock yet.
+Initializes the frontend menus, deactivates the controller state and switches to screen 18.
+
+Behavior:
+
+- The results screen opens with the controller state off.
 
 ### Achieve_SelectPostResultScreen
 
@@ -66,7 +94,11 @@ No docblock yet.
 void Achieve_SelectPostResultScreen(void);
 ```
 
-No docblock yet.
+Clears the capture flags and switches to the screen that follows the results by mode and level.
+
+Behavior:
+
+- After the results the game goes to the screen that matches the game mode and whether a human won a late level.
 
 ### CPlayerPreview_ResetSelectionMessageState
 
@@ -74,7 +106,11 @@ No docblock yet.
 void CPlayerPreview_ResetSelectionMessageState(void);
 ```
 
-No docblock yet.
+Resets the selection message state of the results preview screen to -1, -1 and 0.
+
+Behavior:
+
+- The selection message of the results preview starts over.
 
 ### CPlayerPreview_CloseSelectionMessageScreen
 
@@ -82,7 +118,13 @@ No docblock yet.
 s32 CPlayerPreview_CloseSelectionMessageScreen(void);
 ```
 
-No docblock yet.
+Frees the results preview screen object and clears its pointer.
+
+Behavior:
+
+- The results preview is released and no longer available.
+
+Returns: Always 0.
 
 ### Achieve_ResultScreenReturnZero
 
@@ -90,7 +132,13 @@ No docblock yet.
 s32 Achieve_ResultScreenReturnZero(void);
 ```
 
-No docblock yet.
+Event handler placeholder that ignores the event.
+
+Behavior:
+
+- The results screen ignores the event.
+
+Returns: Always 0.
 
 ### Achieve_UpdateResultsScreen
 
@@ -98,7 +146,19 @@ No docblock yet.
 s32 Achieve_UpdateResultsScreen(void *window, void *callbackContext, s32 event);
 ```
 
-No docblock yet.
+Handles event 1 for the results preview: advances the preview, then runs the menu image transition and acts on the final choice.
+
+Behavior:
+
+- The results screen runs its preview and menu image each frame, and a finished transition sends the game on by the player's choice.
+
+Parameters:
+
+- `window`: Menu window the screen runs in.
+- `callbackContext`: Callback context, unused.
+- `event`: Event code, only event 1 is handled.
+
+Returns: Always 0.
 
 ### Achieve_UpdateResultSelectionMessage
 
@@ -106,7 +166,17 @@ No docblock yet.
 s32 Achieve_UpdateResultSelectionMessage(void *window);
 ```
 
-No docblock yet.
+Runs the results selection message each frame, focusing the first control and handling the selection reply.
+
+Behavior:
+
+- The results screen focuses a choice once, depending on version and whether the human won, and then reacts to the reply.
+
+Parameters:
+
+- `window`: Menu window holding the result screen controls.
+
+Returns: Always 0.
 
 ### Achieve_HandleResultsMenuChoice
 
@@ -114,7 +184,13 @@ No docblock yet.
 s32 Achieve_HandleResultsMenuChoice(void);
 ```
 
-No docblock yet.
+Handles a results menu choice by restarting the transition, going back or leaving by the focused element.
+
+Behavior:
+
+- Hiding restarts the transition, going back returns to the previous screen and leaving ends the results.
+
+Returns: Always 0.
 
 ### Achieve_AcknowledgeResultsEvent
 
@@ -122,7 +198,13 @@ No docblock yet.
 s32 Achieve_AcknowledgeResultsEvent(void);
 ```
 
-No docblock yet.
+Marks the current menu event as handled.
+
+Behavior:
+
+- The menu event counts as handled and nothing else changes.
+
+Returns: Always 0.
 
 ### Achieve_DispatchResultsActorEvent
 
@@ -130,12 +212,26 @@ No docblock yet.
 s32 Achieve_DispatchResultsActorEvent(ActorDefinitionHeader *actor, s32 event, s32 itemId, s32 value, s32 context);
 ```
 
-No docblock yet.
+Calls the handler whose event id and kind match the event, where kind 30000 matches any actor kind.
+
+Behavior:
+
+- An event reaches the first results handler whose event id and actor kind match, or whose kind is the wildcard.
+
+Parameters:
+
+- `actor`: Actor definition header whose character is the kind to match.
+- `event`: Event id to look up.
+- `itemId`: Item id passed to the handler.
+- `value`: Value passed to the handler.
+- `context`: Context passed to the handler.
+
+Returns: The handler's result, or 0 when no row matches.
 
 ---
 
 ## Related
 
-- Uses: [Include/Achieve/achieve](Include--Achieve--achieve), [achieve_advanceresultmodelpreview](Include--Achieve--achieve_advanceresultmodelpreview), [match_getresulttext](Include--Achieve--match_getresulttext), [level_goal](Include--Common--level_goal), [player_join_requests](Include--Common--player_join_requests), [stagepreset](Include--Common--stagepreset), [results_setup_text](Include--Frontend--results_setup_text), [material_color_and_fog_views](Include--Render--material_color_and_fog_views), [defs](Source--Engine--defs), [menuimage](Source--Frontend--menuimage)
+- Uses: [Include/Achieve/achieve](Include--Achieve--achieve), [achieve_advanceresultmodelpreview](Include--Achieve--achieve_advanceresultmodelpreview), [match_getresulttext](Include--Achieve--match_getresulttext), [level_goal](Include--Common--level_goal), [player_join_requests](Include--Common--player_join_requests), [stagepreset](Include--Common--stagepreset), [archivedata](Include--Frontend--archivedata), [results_setup_text](Include--Frontend--results_setup_text), [material_color_and_fog_views](Include--Render--material_color_and_fog_views), [menuimage](Source--Frontend--menuimage)
 - Used By: none
 - Related Blobs: none

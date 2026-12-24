@@ -40,6 +40,6 @@ None.
 
 ## Related
 
-- Uses: [Include/Ai/Weapon/weapon](Include--Ai--Weapon--weapon), [weaponai](Source--Ai--weaponai)
+- Uses: [Include/Ai/Weapon/weapon](Include--Ai--Weapon--weapon)
 - Used By: none
 - Related Blobs: none

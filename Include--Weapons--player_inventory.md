@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Weapons--aim_types) | [Up](Home) | [Next](Include--Weapons--weapon_charge_latch)
+[Prev](Include--Weapons--aim_types) | [Up](Home) | [Next](Include--Weapons--weapon_switch_actions)
 
 # player_inventory
 
@@ -14,7 +14,11 @@ Source: `Include/Weapons/player_inventory.h`
 struct WeaponStatus
 ```
 
-No docblock yet.
+Weapon status of a player.
+
+Behavior:
+
+- Weapon code reads the active and out flags through this layout.
 
 ### struct WeaponPlayer
 
@@ -22,7 +26,11 @@ No docblock yet.
 struct WeaponPlayer
 ```
 
-No docblock yet.
+Player fields of the weapon inventory.
+
+Behavior:
+
+- Weapon code reads and writes the player's status, ammo, weapon slots, mode and recoil through this layout.
 
 ## Functions
 
@@ -33,5 +41,5 @@ None.
 ## Related
 
 - Uses: [types](Include--types)
-- Used By: [achieve_match_setup](Include--Achieve--achieve_match_setup), [weapon_unlock_presets](Include--Common--weapon_unlock_presets)
+- Used By: [weapon_unlock_presets](Include--Common--weapon_unlock_presets)
 - Related Blobs: none

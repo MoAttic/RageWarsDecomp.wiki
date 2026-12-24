@@ -14,15 +14,11 @@ Source: `Include/Achieve/weapon_unlock_records.h`
 struct InventorySlot
 ```
 
-No docblock yet.
+Availability of one inventory slot.
 
-### struct WeaponUnlockModelView
+Behavior:
 
-```c
-struct WeaponUnlockModelView
-```
-
-No docblock yet.
+- Each slot records whether its weapon is available and which model slot supplies it.
 
 ## Functions
 

@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Menu--menu_event_handlers) | [Up](Home) | [Next](Include--Menu--option_and_text_layer_views)
+[Prev](Include--Menu--menu_createmenufromparameters) | [Up](Home) | [Next](Include--Menu--option_and_text_layer_views)
 
 # menu_item_views
 
@@ -8,37 +8,17 @@ Source: `Include/Menu/menu_item_views.h`
 
 ## Data
 
-### struct MenuItemTrailingPairView
-
-```c
-struct MenuItemTrailingPairView
-```
-
-No docblock yet.
-
 ### struct WidgetDescriptor
 
 ```c
 struct WidgetDescriptor
 ```
 
-No docblock yet.
+Descriptor of a widget's type, flags, position, colour and value.
 
-### struct MenuItemVisibilityFlagView
+Behavior:
 
-```c
-struct MenuItemVisibilityFlagView
-```
-
-No docblock yet.
-
-### struct MenuItemFlagsView
-
-```c
-struct MenuItemFlagsView
-```
-
-No docblock yet.
+- Describes how a menu item widget should look when the menu creates it, which each created item keeps a pointer to.
 
 ### struct CMenuItem_t
 
@@ -46,79 +26,11 @@ No docblock yet.
 struct CMenuItem_t
 ```
 
-No docblock yet.
+One menu item with its id, type, flags, position, colour, value, widget descriptor, index, extra data and owning menu.
 
-### struct MenuItemInputStateView
+Behavior:
 
-```c
-struct MenuItemInputStateView
-```
-
-No docblock yet.
-
-### struct HandlersItemsInvokeHandlerAndClearItemState
-
-```c
-struct HandlersItemsInvokeHandlerAndClearItemState
-```
-
-No docblock yet.
-
-### struct MenuItemCallbackAndStateView
-
-```c
-struct MenuItemCallbackAndStateView
-```
-
-No docblock yet.
-
-### struct MenuItemCountView
-
-```c
-struct MenuItemCountView
-```
-
-No docblock yet.
-
-### struct MenuSpriteElement
-
-```c
-struct MenuSpriteElement
-```
-
-No docblock yet.
-
-### struct Handlers
-
-```c
-struct Handlers
-```
-
-No docblock yet.
-
-### struct MenuResourceItemView
-
-```c
-struct MenuResourceItemView
-```
-
-No docblock yet.
-
-### struct MenuItemControllerView
-
-```c
-struct MenuItemControllerView
-```
-
-No docblock yet.
-
-### struct MenuItemOwnerLinkView
-
-```c
-struct MenuItemOwnerLinkView
-```
-
-No docblock yet.
+- Represents a single entry of a menu that the menu code creates, updates on input and draws.
 
 ### struct ListPakClearMenuItemList
 
@@ -126,31 +38,11 @@ No docblock yet.
 struct ListPakClearMenuItemList
 ```
 
-No docblock yet.
+Head of the list of menu items the pak clear screen shows.
 
-### struct MenuItemTargetView
+Behavior:
 
-```c
-struct MenuItemTargetView
-```
-
-No docblock yet.
-
-### struct MenuLocalizedTextItemView
-
-```c
-struct MenuLocalizedTextItemView
-```
-
-No docblock yet.
-
-### struct TextEntryBufferView
-
-```c
-struct TextEntryBufferView
-```
-
-No docblock yet.
+- Gives the pak clear screen the first item of its list.
 
 ## Functions
 
@@ -161,5 +53,5 @@ None.
 ## Related
 
 - Uses: [runtime_declarations](Include--Common--runtime_declarations), [types](Include--types)
-- Used By: [encoded](Source--Menu--encoded), [pakinterfacescreen](Source--Ui--Tsmos--Screens--pakinterfacescreen)
+- Used By: [game_and_player_options](Include--Menu--Items--game_and_player_options), [encoded](Source--Menu--encoded), [track](Source--Menu--track), [track_angles](Source--Menu--track_angles), [setup](Source--Multi--setup), [pakinterfacescreen](Source--Ui--Tsmos--Screens--pakinterfacescreen)
 - Related Blobs: none

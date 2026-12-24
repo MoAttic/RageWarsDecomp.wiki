@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Frontend--layout) | [Up](Home) | [Next](Include--Frontend--playmodemenu_state)
+[Prev](Include--Frontend--node_layouts) | [Up](Home) | [Next](Include--Frontend--playmodemenu_state)
 
 # player_menu_records
 
@@ -14,15 +14,11 @@ Source: `Include/Frontend/player_menu_records.h`
 struct MenuFrontendUpdatePlayModeMenu
 ```
 
-No docblock yet.
+Partial view of the play mode menu whose list widget pointer sits at offset 0x44.
 
-### struct ControllerPortView
+Behavior:
 
-```c
-struct ControllerPortView
-```
-
-No docblock yet.
+- Gives the play mode update access to the list widget it highlights.
 
 ### struct ControllerInitStatusBytes
 
@@ -30,7 +26,11 @@ No docblock yet.
 struct ControllerInitStatusBytes
 ```
 
-No docblock yet.
+Four bytes of controller initialization status holding an id, a team and a slot.
+
+Behavior:
+
+- Reports which id, team and slot a controller took when the player menus initialized it.
 
 ### struct FrontendKeySlotEntry
 
@@ -38,15 +38,11 @@ No docblock yet.
 struct FrontendKeySlotEntry
 ```
 
-No docblock yet.
+One 0x70 byte key unlock entry that leads with its key value.
 
-### struct PlayerFrontendCountOpenPlayerSlots
+Behavior:
 
-```c
-struct PlayerFrontendCountOpenPlayerSlots
-```
-
-No docblock yet.
+- Lets the unlock screen read the key id of each entry in the key table.
 
 ### struct PlayerRecord
 
@@ -54,7 +50,11 @@ No docblock yet.
 struct PlayerRecord
 ```
 
-No docblock yet.
+One saved player profile of 400 bytes.
+
+Behavior:
+
+- Holds a player profile as one block that the profile menus copy to and from the controller pak.
 
 ### struct RecordCMenuProfileUpdateProfileModeLabel
 
@@ -62,7 +62,11 @@ No docblock yet.
 struct RecordCMenuProfileUpdateProfileModeLabel
 ```
 
-No docblock yet.
+Partial view of a profile record whose mode byte sits at offset 0x7B.
+
+Behavior:
+
+- Lets the profile menu read the mode that decides which label it shows.
 
 ### struct OwnerCMenuProfileUpdateProfileModeLabel
 
@@ -70,7 +74,11 @@ No docblock yet.
 struct OwnerCMenuProfileUpdateProfileModeLabel
 ```
 
-No docblock yet.
+Partial view of the profile menu whose profile record pointer sits at offset 0x5D8.
+
+Behavior:
+
+- Gives the label update access to the profile record the menu currently shows.
 
 ## Functions
 
@@ -81,5 +89,5 @@ None.
 ## Related
 
 - Uses: [types](Include--types)
-- Used By: [frontend_address_symbols](Include--Frontend--frontend_address_symbols)
+- Used By: [player_item_inventory](Include--Common--player_item_inventory), [runtime_declarations](Include--Common--runtime_declarations), [frontend_address_symbols](Include--Frontend--frontend_address_symbols)
 - Related Blobs: none

@@ -16,6 +16,10 @@ struct RecordSmpButtonEnsureButtonWrapper
 
 No docblock yet.
 
+Behavior:
+
+- Record of a button widget being ensured, holding its resource, kind, width and surrounding word fields.
+
 ### struct NodeMenuCreateOverlayNode
 
 ```c
@@ -24,37 +28,9 @@ struct NodeMenuCreateOverlayNode
 
 No docblock yet.
 
-### struct MenuOverlayOwnerView
+Behavior:
 
-```c
-struct MenuOverlayOwnerView
-```
-
-No docblock yet.
-
-### struct MenuCountedSlotValueArrayView
-
-```c
-struct MenuCountedSlotValueArrayView
-```
-
-No docblock yet.
-
-### struct MenuOverlayTargetView
-
-```c
-struct MenuOverlayTargetView
-```
-
-No docblock yet.
-
-### struct MenuSlotValueArrayView
-
-```c
-struct MenuSlotValueArrayView
-```
-
-No docblock yet.
+- Overlay node created for a menu, holding its tag, kind, alpha, flags, owner view and a value.
 
 ### struct Child
 
@@ -64,21 +40,9 @@ struct Child
 
 No docblock yet.
 
-### struct MenuObjectSlotArrayView
+Behavior:
 
-```c
-struct MenuObjectSlotArrayView
-```
-
-No docblock yet.
-
-### struct MenuListTargetView
-
-```c
-struct MenuListTargetView
-```
-
-No docblock yet.
+- Child menu object exposing its flags at offset 0x12 and its target pointer at offset 0x34.
 
 ### struct NodeMenuShowSlotById
 
@@ -88,6 +52,10 @@ struct NodeMenuShowSlotById
 
 No docblock yet.
 
+Behavior:
+
+- Overlay slot node identified by a 16-bit id, looked up when a slot is shown by id.
+
 ### struct sm_dlmultiuser_t
 
 ```c
@@ -96,13 +64,9 @@ struct sm_dlmultiuser_t
 
 No docblock yet.
 
-### struct MenuMultiUserOwnerView
+Behavior:
 
-```c
-struct MenuMultiUserOwnerView
-```
-
-No docblock yet.
+- Multi user overlay context with a root pointer, user count, up to four shown slot nodes and their lock flags.
 
 ### struct RecordSmpButtonWrapButtonWidget
 
@@ -112,6 +76,10 @@ struct RecordSmpButtonWrapButtonWidget
 
 No docblock yet.
 
+Behavior:
+
+- Record of a button widget being wrapped, holding its resource, kind, width and surrounding word fields.
+
 ### struct Mixer
 
 ```c
@@ -120,21 +88,9 @@ struct Mixer
 
 No docblock yet.
 
-### struct MenuKeyListView
+Behavior:
 
-```c
-struct MenuKeyListView
-```
-
-No docblock yet.
-
-### struct MenuTextTargetView
-
-```c
-struct MenuTextTargetView
-```
-
-No docblock yet.
+- Audio mixer menu object with four handler widgets and a muted flag for each of them.
 
 ## Functions
 

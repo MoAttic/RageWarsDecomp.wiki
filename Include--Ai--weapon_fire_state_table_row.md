@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Ai--source) | [Up](Home) | [Next](Include--Ai--Devices--Actionhit--actionhit)
+[Prev](Include--Ai--shared_pickupgoalnode) | [Up](Home) | [Next](Include--Ai--Devices--actionai_layouts)
 
 # weapon_fire_state_table_row
 
@@ -14,7 +14,11 @@ Source: `Include/Ai/weapon_fire_state_table_row.h`
 struct WeaponFireStateTableRow
 ```
 
-No docblock yet.
+One fire state row of a weapon.
+
+Behavior:
+
+- A weapon moves through its fire states by these rows, each with its handlers, sound and mode.
 
 ## Functions
 

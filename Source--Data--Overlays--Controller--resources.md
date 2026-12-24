@@ -24,6 +24,6 @@ None.
 
 ## Related
 
-- Uses: [farthest](Include--Ai--Nav--farthest), [roam](Include--Ai--Nav--roam)
+- Uses: [farthest](Include--Ai--Nav--farthest)
 - Used By: none
 - Related Blobs: none

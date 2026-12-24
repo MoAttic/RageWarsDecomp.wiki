@@ -16,6 +16,10 @@ struct TurretSetupState
 
 No docblock yet.
 
+Behavior:
+
+- Views a turret during setup and exposes its state byte, threshold, speed, rate, range and the table and event pointers.
+
 ### struct Obj
 
 ```c
@@ -23,6 +27,10 @@ struct Obj
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Views a game object and exposes its hook pointer, count and timer.
 
 ### struct TurretPlayerRelation
 
@@ -32,6 +40,10 @@ struct TurretPlayerRelation
 
 No docblock yet.
 
+Behavior:
+
+- Views a turret's link to a player and exposes the linked relation, the info record and an active flag.
+
 ### struct Segment
 
 ```c
@@ -39,6 +51,10 @@ struct Segment
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Views a turret segment and exposes its rise, radius, angle and length.
 
 ### struct Result
 
@@ -48,6 +64,10 @@ struct Result
 
 No docblock yet.
 
+Behavior:
+
+- Holds a turret target search result with the target player and its distance.
+
 ### struct CTurretIntelligence_t
 
 ```c
@@ -55,6 +75,10 @@ struct CTurretIntelligence_t
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Holds turret intelligence settings: gun and rotation nodes, turn rate, sight radius, fire angle and target motion types.
 
 ### struct NavigationTrack
 
@@ -64,13 +88,9 @@ struct NavigationTrack
 
 No docblock yet.
 
-### struct TurretAimOwnerView
+Behavior:
 
-```c
-struct TurretAimOwnerView
-```
-
-No docblock yet.
+- Holds a navigation track record with a prefix, flags and an embedded turret intelligence segment.
 
 ### struct NavActor
 
@@ -80,6 +100,10 @@ struct NavActor
 
 No docblock yet.
 
+Behavior:
+
+- Overlays a navigation actor as a shared player, a level actor or an owner record.
+
 ### struct NavVec
 
 ```c
@@ -87,6 +111,10 @@ struct NavVec
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Holds a navigation vector as a three component vector plus a fourth float.
 
 ### struct RotationObject
 
@@ -96,6 +124,10 @@ struct RotationObject
 
 No docblock yet.
 
+Behavior:
+
+- Views the shared object layout that rotation code uses and exposes its X, Y and Z angles at offset 0x130.
+
 ### struct WeaponEventSource
 
 ```c
@@ -103,6 +135,10 @@ struct WeaponEventSource
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Views the shared object layout that weapon event code uses and exposes its event enabled flag at offset 0xCB.
 
 ## Functions
 
@@ -112,6 +148,6 @@ None.
 
 ## Related
 
-- Uses: [level_actor](Include--Common--level_actor), [resident_event_handler](Include--Common--resident_event_handler), [runtime_declarations](Include--Common--runtime_declarations), [sharedplayer](Include--Common--sharedplayer), [vector4f](Include--Common--vector4f), [types](Include--types)
+- Uses: [aiprofile](Include--Common--aiprofile), [level_actor](Include--Common--level_actor), [resident_event_handler](Include--Common--resident_event_handler), [runtime_declarations](Include--Common--runtime_declarations), [sharedplayer](Include--Common--sharedplayer), [vector4f](Include--Common--vector4f), [types](Include--types)
 - Used By: [actionai](Source--Ai--Devices--actionai), [camera](Source--Camera--camera), [insthdr](Source--Engine--Instance--insthdr), [PLTFMCOL](Source--Engine--Unicol--PLTFMCOL), [gregion](Source--Engine--gregion)
 - Related Blobs: none

@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Render--material_records) | [Up](Home) | [Next](Include--Render--particle_spawninterpolatedtrail)
+[Prev](Include--Render--material_color_and_fog_views) | [Up](Home) | [Next](Include--Render--particle_spawninterpolatedtrail)
 
 # movingai
 
@@ -8,21 +8,17 @@ Source: `Include/Render/movingai.h`
 
 ## Data
 
-### struct MovingPlatformMotionStateView
-
-```c
-struct MovingPlatformMotionStateView
-```
-
-No docblock yet.
-
 ### struct PathMotionInterpolationState
 
 ```c
 struct PathMotionInterpolationState
 ```
 
-No docblock yet.
+Interpolation state of a path follower.
+
+Behavior:
+
+- Path motion reads and writes the next position, the path cursor, the angles, the direction blend, the speed and the pause time through this layout.
 
 ### struct Rec
 
@@ -30,15 +26,11 @@ No docblock yet.
 struct Rec
 ```
 
-No docblock yet.
+Record with two pointers.
 
-### struct PathMotionActorView
+Behavior:
 
-```c
-struct PathMotionActorView
-```
-
-No docblock yet.
+- Moving actors read two linked pointers through this layout.
 
 ### struct PathMotionWaypoint
 
@@ -46,23 +38,11 @@ No docblock yet.
 struct PathMotionWaypoint
 ```
 
-No docblock yet.
+One waypoint of a path.
 
-### struct MovingPlatformTrackView
+Behavior:
 
-```c
-struct MovingPlatformTrackView
-```
-
-No docblock yet.
-
-### struct MovingPlatformActorView
-
-```c
-struct MovingPlatformActorView
-```
-
-No docblock yet.
+- Path motion reads the waypoint's position, heading, flags, arrival radius, blend rate, target speed, angles and pause from this record.
 
 ## Functions
 

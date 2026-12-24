@@ -8,14 +8,6 @@ Source: `Include/Common/player_item_inventory.h`
 
 ## Data
 
-### struct PlayerItemInventoryView
-
-```c
-struct PlayerItemInventoryView
-```
-
-No docblock yet.
-
 ### struct Flagged
 
 ```c
@@ -24,13 +16,9 @@ struct Flagged
 
 No docblock yet.
 
-### struct ItemDef
+Behavior:
 
-```c
-struct ItemDef
-```
-
-No docblock yet.
+- Overlays an object record to expose the 32 bit flag word at offset 0x58.
 
 ## Functions
 
@@ -40,6 +28,6 @@ None.
 
 ## Related
 
-- Uses: [aiprofile](Include--Common--aiprofile), [types](Include--types)
-- Used By: [source](Include--Ai--source), [navigation_actor_search_views](Include--Common--navigation_actor_search_views), [runtime_declarations](Include--Common--runtime_declarations), [initial](Source--Multi--initial)
+- Uses: [aiprofile](Include--Common--aiprofile), [player_menu_records](Include--Frontend--player_menu_records), [types](Include--types)
+- Used By: [navigation_actor_search_views](Include--Common--navigation_actor_search_views), [runtime_declarations](Include--Common--runtime_declarations), [initial](Source--Multi--initial)
 - Related Blobs: none

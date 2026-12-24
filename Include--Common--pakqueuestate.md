@@ -16,13 +16,9 @@ struct PakQueueState
 
 No docblock yet.
 
-### struct ControllerRumbleView
+Behavior:
 
-```c
-struct ControllerRumbleView
-```
-
-No docblock yet.
+- Holds the status byte and the message queue for controller pak operations.
 
 ## Functions
 

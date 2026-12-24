@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Menu--handle_unlocked_level_selection_body) | [Up](Home) | [Next](Include--Menu--initview)
+[Prev](Include--Menu--handle_unlocked_level_selection_body) | [Up](Home) | [Next](Include--Menu--levelselect_types)
 
 # image_and_display_command_views
 
@@ -8,21 +8,17 @@ Source: `Include/Menu/image_and_display_command_views.h`
 
 ## Data
 
-### struct SwizzledImageView
-
-```c
-struct SwizzledImageView
-```
-
-No docblock yet.
-
 ### struct Command
 
 ```c
 struct Command
 ```
 
-No docblock yet.
+One display list command of two words.
+
+Behavior:
+
+- Holds a single graphics command that menu code writes into a display list.
 
 ### struct Vtx10
 
@@ -30,7 +26,11 @@ No docblock yet.
 struct Vtx10
 ```
 
-No docblock yet.
+A 16 byte display list vertex, read either with a colour or with a normal.
+
+Behavior:
+
+- Holds one vertex of a menu model in the form the display list loads.
 
 ## Functions
 

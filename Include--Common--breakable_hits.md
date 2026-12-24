@@ -16,21 +16,9 @@ struct BreakableHitContext
 
 No docblock yet.
 
-### struct BreakableHitStateView
+Behavior:
 
-```c
-struct BreakableHitStateView
-```
-
-No docblock yet.
-
-### struct TurretTargetVisibilityView
-
-```c
-struct TurretTargetVisibilityView
-```
-
-No docblock yet.
+- Views the fields of a breakable actor that hit handling reads, including its position, descriptor, flags, team ids and hit counters and limits.
 
 ### struct BreakableDefinition
 
@@ -39,6 +27,10 @@ struct BreakableDefinition
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Holds the definition fields that breakable actor flag setup reads, namely flags, a state callback trigger value and health.
 
 ## Functions
 

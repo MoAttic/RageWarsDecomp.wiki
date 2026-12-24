@@ -8,37 +8,17 @@ Source: `Include/Render/player_controller_reset_views.h`
 
 ## Data
 
-### struct PlayerMarkerPrismView
-
-```c
-struct PlayerMarkerPrismView
-```
-
-No docblock yet.
-
-### struct PlayerControllerReleaseView
-
-```c
-struct PlayerControllerReleaseView
-```
-
-No docblock yet.
-
 ### struct Cursor
 
 ```c
 struct Cursor
 ```
 
-No docblock yet.
+Animation cursor.
 
-### struct PlayerControllerResetStateView
+Behavior:
 
-```c
-struct PlayerControllerResetStateView
-```
-
-No docblock yet.
+- Animation code reads the state, clip, frame and previous frame of the cursor from this record.
 
 ### struct CompactAnimationState
 
@@ -46,7 +26,11 @@ No docblock yet.
 struct CompactAnimationState
 ```
 
-No docblock yet.
+Compact animation state of a player.
+
+Behavior:
+
+- Animation code reads the state, active flag, cursor, flags and clip from this record.
 
 ### struct AnimationSprite
 
@@ -54,7 +38,11 @@ No docblock yet.
 struct AnimationSprite
 ```
 
-No docblock yet.
+Sprite driven by an animation.
+
+Behavior:
+
+- Animation code reads the model, matrices, scale, pitch, yaw, position and active flag of the sprite from this record.
 
 ## Functions
 
@@ -64,6 +52,6 @@ None.
 
 ## Related
 
-- Uses: [route_cursor](Include--Common--route_cursor), [sharedplayer](Include--Common--sharedplayer), [small_records](Include--Common--small_records), [vector4f](Include--Common--vector4f), [types](Include--types), [Source/Engine/scene](Source--Engine--scene)
+- Uses: [route_cursor](Include--Common--route_cursor), [sharedplayer](Include--Common--sharedplayer), [small_records](Include--Common--small_records), [vector4f](Include--Common--vector4f), [types](Include--types), [particle](Source--Engine--particle), [Source/Engine/scene](Source--Engine--scene)
 - Used By: [playerai_playerai](Include--Ai--Playerai--playerai_playerai), [gobjinst](Source--Engine--Instance--gobjinst)
 - Related Blobs: none

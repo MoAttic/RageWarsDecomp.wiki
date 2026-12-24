@@ -14,7 +14,11 @@ Source: `Include/Engine/cache.h`
 struct HashNode
 ```
 
-No docblock yet.
+One entry of the resource hash table: a chained bucket node.
+
+Behavior:
+
+- Holds a lookup key and its value pointer, with a next link that chains colliding keys in the same bucket.
 
 ## Functions
 
@@ -25,5 +29,5 @@ None.
 ## Related
 
 - Uses: [cache_allocresourceblock](Include--Cache--cache_allocresourceblock), [types](Include--types)
-- Used By: [compressed_motion](Source--Engine--Anim--compressed_motion), [Source/Engine/Cache/cache](Source--Engine--Cache--cache), [geometry](Source--Engine--geometry)
+- Used By: [compressed_motion](Source--Engine--Anim--compressed_motion), [Source/Engine/Cache/cache](Source--Engine--Cache--cache), [Source/Engine/Instance/statinst](Source--Engine--Instance--statinst), [geometry](Source--Engine--geometry)
 - Related Blobs: none

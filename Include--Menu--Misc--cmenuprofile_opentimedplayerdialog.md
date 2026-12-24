@@ -8,21 +8,17 @@ Source: `Include/Menu/Misc/cmenuprofile_opentimedplayerdialog.h`
 
 ## Data
 
-### struct ControllerPortOwnerView
-
-```c
-struct ControllerPortOwnerView
-```
-
-No docblock yet.
-
 ### struct Arg1Struct
 
 ```c
 struct Arg1Struct
 ```
 
-No docblock yet.
+Partial view of the menu context of the timed player dialog, with its player at offset 0x1C and controller at 0x20.
+
+Behavior:
+
+- Tells the timed dialog which player and controller opened it.
 
 ## Functions
 

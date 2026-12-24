@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Ai--nav_behavior_callback_rows) | [Up](Home) | [Next](Include--Ai--playerai_updatedelayeddamage__player)
+[Prev](Include--Ai--player_layouts) | [Up](Home) | [Next](Include--Ai--playerai_updatedelayeddamage__player)
 
 # player_updatefragtagselection
 
@@ -14,23 +14,11 @@ Source: `Include/Ai/player_updatefragtagselection.h`
 struct Block
 ```
 
-No docblock yet.
+A world block with its flags and value.
 
-### struct PlayerSettingsOwnerView
+Behavior:
 
-```c
-struct PlayerSettingsOwnerView
-```
-
-No docblock yet.
-
-### struct CachedPlayerModelView
-
-```c
-struct CachedPlayerModelView
-```
-
-No docblock yet.
+- The frag tag selection reads a block's flags and value through this layout.
 
 ## Functions
 

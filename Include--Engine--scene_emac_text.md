@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Engine--light_volume_lookup) | [Up](Home) | [Next](Include--Engine--Audio--audio)
+[Prev](Include--Engine--lighting_layouts) | [Up](Home) | [Next](Include--Engine--Audio--audio)
 
 # scene_emac_text
 
@@ -14,7 +14,11 @@ Source: `Include/Engine/scene_emac_text.h`
 struct SceneEmacRev1
 ```
 
-No docblock yet.
+Text block of the US rev 1 build.
+
+Behavior:
+
+- Holds four words with four bytes between them.
 
 ## Functions
 

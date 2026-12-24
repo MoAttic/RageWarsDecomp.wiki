@@ -8,14 +8,6 @@ Source: `Include/Common/player_action_and_pose_views.h`
 
 ## Data
 
-### struct WeaponChargeAmmunitionView
-
-```c
-struct WeaponChargeAmmunitionView
-```
-
-No docblock yet.
-
 ### struct EntryPlayerHasLinkedWorldFlagSix
 
 ```c
@@ -24,13 +16,9 @@ struct EntryPlayerHasLinkedWorldFlagSix
 
 No docblock yet.
 
-### struct PlayerRangedPitchStateView
+Behavior:
 
-```c
-struct PlayerRangedPitchStateView
-```
-
-No docblock yet.
+- Overlays a linked world object to expose the flag halfword at offset 0x52 that Playerai_HasLinkedWorldFlagSix tests.
 
 ### struct PlayerRangedPitchLimits
 
@@ -40,13 +28,9 @@ struct PlayerRangedPitchLimits
 
 No docblock yet.
 
-### struct PlayerRangedPitchEventView
+Behavior:
 
-```c
-struct PlayerRangedPitchEventView
-```
-
-No docblock yet.
+- Overlays a pitch limit record to expose its first and last event indices and the pitch divisor.
 
 ### struct Actor126
 
@@ -56,13 +40,9 @@ struct Actor126
 
 No docblock yet.
 
-### struct PlayerWeaponChargeEffectView
+Behavior:
 
-```c
-struct PlayerWeaponChargeEffectView
-```
-
-No docblock yet.
+- Overlays an actor record to expose its flags, a value at offset 0x1D4, its state halfword at 652 and an offset value at 0x728.
 
 ### struct Object126
 
@@ -71,6 +51,10 @@ struct Object126
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Overlays a positioned object to expose its x and y coordinates and its angle.
 
 ## Functions
 

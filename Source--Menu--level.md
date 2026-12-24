@@ -18,12 +18,18 @@ None.
 s32 Level_ToggleGameFlagOne(void);
 ```
 
-No docblock yet.
+Flips the first game option flag.
+
+Behavior:
+
+- Turns the flag on when it is off and off when it is on.
+
+Returns: zero.
 
 ---
 
 ## Related
 
-- Uses: none
+- Uses: [Include/Common/level](Include--Common--level)
 - Used By: none
 - Related Blobs: none

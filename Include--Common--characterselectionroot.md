@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Common--ccollisionsetup_t) | [Up](Home) | [Next](Include--Common--cheatcode)
+[Prev](Include--Common--channel_set) | [Up](Home) | [Next](Include--Common--cheatcode)
 
 # characterselectionroot
 
@@ -16,6 +16,10 @@ struct CharacterScreenCell
 
 No docblock yet.
 
+Behavior:
+
+- Holds the id of one cell on the character selection screen, padded to a word.
+
 ### struct CharacterSelectionRoot
 
 ```c
@@ -23,6 +27,10 @@ struct CharacterSelectionRoot
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Holds the root state of the character selection menu, with its screen pointer, the active panel, the current choice and the phase.
 
 ### struct PanelRecord
 
@@ -32,6 +40,10 @@ struct PanelRecord
 
 No docblock yet.
 
+Behavior:
+
+- Views one 0x4C8-byte menu panel record, exposing its mode and its target flag.
+
 ### struct CharacterVariantSelectionEntry
 
 ```c
@@ -39,6 +51,10 @@ struct CharacterVariantSelectionEntry
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Views one 0x4C8-byte character variant selection entry, exposing its target and active fields.
 
 ### struct CharacterData_t
 
@@ -48,13 +64,9 @@ struct CharacterData_t
 
 No docblock yet.
 
-### struct RosterSlot
+Behavior:
 
-```c
-struct RosterSlot
-```
-
-No docblock yet.
+- Holds the preview data of one character slot, with its id, a second value word and per player scale, Y rotation, position and flags.
 
 ### struct StateMenuCancelCharacterConfirmation
 
@@ -63,6 +75,10 @@ struct StateMenuCancelCharacterConfirmation
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Views the menu state used while the cancel character confirmation prompt is open, exposing its confirmation state word.
 
 ## Functions
 
@@ -73,5 +89,5 @@ None.
 ## Related
 
 - Uses: [vector](Include--Common--vector), [types](Include--types)
-- Used By: [achieve_match_setup](Include--Achieve--achieve_match_setup), [source](Include--Ai--source), [navigation_actor_search_views](Include--Common--navigation_actor_search_views), [runtime_declarations](Include--Common--runtime_declarations), [shared_particleinstance](Include--Common--shared_particleinstance), [frontend_address_symbols](Include--Frontend--frontend_address_symbols)
+- Used By: [navigation_actor_search_views](Include--Common--navigation_actor_search_views), [runtime_declarations](Include--Common--runtime_declarations), [shared_particleinstance](Include--Common--shared_particleinstance), [frontend_address_symbols](Include--Frontend--frontend_address_symbols)
 - Related Blobs: none

@@ -16,6 +16,10 @@ struct Packed
 
 No docblock yet.
 
+Behavior:
+
+- Holds a packed collision region record with its kind, flags, two sets of three halfword offsets and a mask.
+
 ### struct CGameRegion_t
 
 ```c
@@ -24,13 +28,9 @@ struct CGameRegion_t
 
 No docblock yet.
 
-### struct GeometryEdgeDirectionView
+Behavior:
 
-```c
-struct GeometryEdgeDirectionView
-```
-
-No docblock yet.
+- Holds a decoded game region with its kind, flags, two sets of three pointers and a mask.
 
 ### struct Triangle
 
@@ -40,6 +40,10 @@ struct Triangle
 
 No docblock yet.
 
+Behavior:
+
+- Holds a collision triangle with its flags and pointers to three vertices.
+
 ### struct GeometryEdge
 
 ```c
@@ -47,6 +51,10 @@ struct GeometryEdge
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Holds the start and end points of an edge plus the direction, unit direction and normal that the edge helpers derive.
 
 ## Functions
 

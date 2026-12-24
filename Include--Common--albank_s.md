@@ -16,13 +16,9 @@ struct SeqplayerVoiceEvent
 
 No docblock yet.
 
-### struct SequencePlayerEventView
+Behavior:
 
-```c
-struct SequencePlayerEventView
-```
-
-No docblock yet.
+- Voice event queued by the sequence player. Holds the event type and the object it applies to.
 
 ## Functions
 
@@ -33,5 +29,5 @@ None.
 ## Related
 
 - Uses: [runtime_declarations](Include--Common--runtime_declarations), [types](Include--types)
-- Used By: [source](Include--Ai--source), [alsequenceplayer](Include--Common--alsequenceplayer), [audio_context](Include--Common--audio_context), [cartridgereadworker](Include--Common--cartridgereadworker), [compressed_sequence_and_event_views](Include--Common--compressed_sequence_and_event_views), [navigation_actor_search_views](Include--Common--navigation_actor_search_views), [runtime_declarations](Include--Common--runtime_declarations)
+- Used By: [alsequenceplayer](Include--Common--alsequenceplayer), [audio_context](Include--Common--audio_context), [cartridgereadworker](Include--Common--cartridgereadworker), [compressed_sequence_and_event_views](Include--Common--compressed_sequence_and_event_views), [navigation_actor_search_views](Include--Common--navigation_actor_search_views), [runtime_declarations](Include--Common--runtime_declarations)
 - Related Blobs: none

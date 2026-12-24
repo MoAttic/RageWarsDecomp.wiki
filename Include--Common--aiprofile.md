@@ -16,6 +16,10 @@ struct PlayerHudEffect
 
 No docblock yet.
 
+Behavior:
+
+- Reset record of the HUD effect block inside the player record. Holds slot, owner, state, scale, frame, angle, phase, mode, position, flags and count.
+
 ### struct AiProfile
 
 ```c
@@ -23,6 +27,10 @@ struct AiProfile
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Saved profile of one player. Holds round totals and counts, control settings, character, name, round flags, team and difficulty.
 
 ### struct ResourceLoadState
 
@@ -32,6 +40,10 @@ struct ResourceLoadState
 
 No docblock yet.
 
+Behavior:
+
+- Load state of a resource. Holds the handle and two bookkeeping words that are cleared together on release.
+
 ### struct Player
 
 ```c
@@ -40,21 +52,9 @@ struct Player
 
 No docblock yet.
 
-### struct ScreenMessageTextView
+Behavior:
 
-```c
-struct ScreenMessageTextView
-```
-
-No docblock yet.
-
-### struct Course
-
-```c
-struct Course
-```
-
-No docblock yet.
+- Runtime record of one player. Holds actor parts, position, orientation, movement and weapon flags, controller state, profile links and HUD data.
 
 ### struct CCameraText_t
 
@@ -64,6 +64,10 @@ struct CCameraText_t
 
 No docblock yet.
 
+Behavior:
+
+- Camera text message node in a doubly linked pool. Holds timing, alpha, kind, text pointer, position and scale.
+
 ### struct ModelBlend
 
 ```c
@@ -72,13 +76,21 @@ struct ModelBlend
 
 No docblock yet.
 
-### struct ResourceKeyView
+Behavior:
+
+- Model blend record of an actor. Holds the kind, model index, blend target, effect offset, collision flags and options, material flags and height.
+
+### struct AnimationEventHeader
 
 ```c
-struct ResourceKeyView
+struct AnimationEventHeader
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Header of the event section of an animation resource. Holds the event count at offset 0x4, and the event entries start eight bytes in.
 
 ### struct CollisionQuery
 
@@ -88,6 +100,10 @@ struct CollisionQuery
 
 No docblock yet.
 
+Behavior:
+
+- Collision query record made of seven 32 bit words.
+
 ## Functions
 
 None.
@@ -96,6 +112,6 @@ None.
 
 ## Related
 
-- Uses: [hud_effects](Include--Common--hud_effects), [level_actor](Include--Common--level_actor), [model_instance](Include--Common--model_instance), [sharedplayer](Include--Common--sharedplayer), [vector4f](Include--Common--vector4f), [types](Include--types), [onscrn](Source--onscrn)
-- Used By: [source](Include--Ai--source), [actorrec](Include--Common--actorrec), [ai_behaviour_types](Include--Common--ai_behaviour_types), [effectcontribution](Include--Common--effectcontribution), [gameplay_transition](Include--Common--gameplay_transition), [integerstate2c](Include--Common--integerstate2c), [label](Include--Common--label), [menu_overlay](Include--Common--menu_overlay), [menu_screen_elements](Include--Common--menu_screen_elements), [multiplayeroptions](Include--Common--multiplayeroptions), [navigation_actor_search_views](Include--Common--navigation_actor_search_views), [navigation_node_and_route_views](Include--Common--navigation_node_and_route_views), [pak_enter_player_options](Include--Common--pak_enter_player_options), [pickup_entry_tables](Include--Common--pickup_entry_tables), [player_item_inventory](Include--Common--player_item_inventory), [Include/Common/results](Include--Common--results), [runtime_declarations](Include--Common--runtime_declarations), [sky_layers](Include--Common--sky_layers), [textlayermetrics](Include--Common--textlayermetrics), [virtual_pager](Include--Common--virtual_pager), [polycol_tracegeometry](Include--Engine--Unicol--Polycol--polycol_tracegeometry), [setup_setupnamespinner](Include--Multi--setup_setupnamespinner), [rangenode](Include--Render--rangenode), [channel](Source--Engine--Audio--channel), [graphics_math](Source--Engine--graphics_math), [sched](Source--Engine--sched), [optiontransition](Source--Menu--optiontransition)
+- Uses: [hud_effects](Include--Common--hud_effects), [level_actor](Include--Common--level_actor), [model_instance](Include--Common--model_instance), [sharedplayer](Include--Common--sharedplayer), [small_records](Include--Common--small_records), [vector4f](Include--Common--vector4f), [option_and_text_layer_views](Include--Menu--option_and_text_layer_views), [types](Include--types), [onscrn](Source--onscrn)
+- Used By: [actorrec](Include--Common--actorrec), [ai_behaviour_types](Include--Common--ai_behaviour_types), [effectcontribution](Include--Common--effectcontribution), [gameplay_transition](Include--Common--gameplay_transition), [integerstate2c](Include--Common--integerstate2c), [label](Include--Common--label), [menu_overlay](Include--Common--menu_overlay), [menu_screen_elements](Include--Common--menu_screen_elements), [multiplayeroptions](Include--Common--multiplayeroptions), [navigation_actor_search_views](Include--Common--navigation_actor_search_views), [navigation_node_and_route_views](Include--Common--navigation_node_and_route_views), [obj](Include--Common--obj), [pak_enter_player_options](Include--Common--pak_enter_player_options), [pickup_entry_tables](Include--Common--pickup_entry_tables), [player_item_inventory](Include--Common--player_item_inventory), [Include/Common/results](Include--Common--results), [runtime_declarations](Include--Common--runtime_declarations), [sky_layers](Include--Common--sky_layers), [textlayermetrics](Include--Common--textlayermetrics), [virtual_pager](Include--Common--virtual_pager), [polycol_tracegeometry](Include--Engine--Unicol--Polycol--polycol_tracegeometry), [setup_setupnamespinner](Include--Multi--setup_setupnamespinner), [rangenode](Include--Render--rangenode), [match_qualifies](Source--Achieve--match_qualifies), [channel](Source--Engine--Audio--channel), [graphics_math](Source--Engine--graphics_math), [sched](Source--Engine--sched), [optiontransition](Source--Menu--optiontransition)
 - Related Blobs: none

@@ -8,21 +8,17 @@ Source: `Include/Texture/archive_image_records.h`
 
 ## Data
 
-### struct ArchiveTextureDataEntryView
-
-```c
-struct ArchiveTextureDataEntryView
-```
-
-No docblock yet.
-
 ### struct ImageHeader
 
 ```c
 struct ImageHeader
 ```
 
-No docblock yet.
+Header of an image.
+
+Behavior:
+
+- Texture code reads the shifts, scale, size, format and data of the image through this layout.
 
 ## Functions
 
@@ -33,5 +29,5 @@ None.
 ## Related
 
 - Uses: [types](Include--types)
-- Used By: [fx](Source--fx)
+- Used By: [runtime_declarations](Include--Common--runtime_declarations), [fx](Source--fx)
 - Related Blobs: none

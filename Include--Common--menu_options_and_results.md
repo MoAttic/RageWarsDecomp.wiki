@@ -8,14 +8,6 @@ Source: `Include/Common/menu_options_and_results.h`
 
 ## Data
 
-### struct PlayerStatisticsCountView
-
-```c
-struct PlayerStatisticsCountView
-```
-
-No docblock yet.
-
 ### struct OptionsCommitContext
 
 ```c
@@ -24,29 +16,9 @@ struct OptionsCommitContext
 
 No docblock yet.
 
-### struct StateFrontendUpdatePlayModeMenu
+Behavior:
 
-```c
-struct StateFrontendUpdatePlayModeMenu
-```
-
-No docblock yet.
-
-### struct TabOptionsCommitContext
-
-```c
-struct TabOptionsCommitContext
-```
-
-No docblock yet.
-
-### struct MessageScreen
-
-```c
-struct MessageScreen
-```
-
-No docblock yet.
+- Widgets and state read when the options menu commits, including the gamma slider and the blood mode, two player screen and resolution lists.
 
 ### struct CompactOptionsCommitContext
 
@@ -55,6 +27,10 @@ struct CompactOptionsCommitContext
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Compact set of widgets read when options commit, with the gamma slider, blood mode list, resolution list and a flag word.
 
 ### enum MatchEnd
 
@@ -73,5 +49,5 @@ None.
 ## Related
 
 - Uses: [resident_event_handler](Include--Common--resident_event_handler), [runtime_declarations](Include--Common--runtime_declarations), [Include/Frontend/frontend](Include--Frontend--frontend), [options_types](Include--Menu--options_types), [types](Include--types)
-- Used By: [frontend_address_symbols](Include--Frontend--frontend_address_symbols)
+- Used By: [archivedata](Include--Frontend--archivedata), [frontend_address_symbols](Include--Frontend--frontend_address_symbols)
 - Related Blobs: none

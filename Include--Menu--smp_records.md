@@ -8,45 +8,17 @@ Source: `Include/Menu/smp_records.h`
 
 ## Data
 
-### struct SmpControlItemView
-
-```c
-struct SmpControlItemView
-```
-
-No docblock yet.
-
-### struct SmpControlItemListView
-
-```c
-struct SmpControlItemListView
-```
-
-No docblock yet.
-
 ### struct Key
 
 ```c
 struct Key
 ```
 
-No docblock yet.
+A 20 byte key label text.
 
-### struct SmpButtonOwnerView
+Behavior:
 
-```c
-struct SmpButtonOwnerView
-```
-
-No docblock yet.
-
-### struct SmpOverlaySlotsView
-
-```c
-struct SmpOverlaySlotsView
-```
-
-No docblock yet.
+- Holds the text of a button key that the button owner shows as selected.
 
 ### struct Access_s32_5C
 
@@ -54,7 +26,11 @@ No docblock yet.
 struct Access_s32_5C
 ```
 
-No docblock yet.
+Partial view of a record whose word at offset 0x5C is read.
+
+Behavior:
+
+- Lets Smp code read that one word of the record.
 
 ### struct StateBlock
 
@@ -62,7 +38,11 @@ No docblock yet.
 struct StateBlock
 ```
 
-No docblock yet.
+Partial view of a state block whose flicker pending flag sits at offset 0x84.
+
+Behavior:
+
+- Tells the flicker widget whether a flicker still has to start.
 
 ### struct ResourceSmpFlickerCreateFlickerWidget
 
@@ -70,7 +50,11 @@ No docblock yet.
 struct ResourceSmpFlickerCreateFlickerWidget
 ```
 
-No docblock yet.
+Partial view of a flicker resource with its value byte at offset 0x10 and frame at 0x2C.
+
+Behavior:
+
+- Gives flicker creation the value and frame that it copies into the new widget.
 
 ## Functions
 

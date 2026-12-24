@@ -16,6 +16,10 @@ struct FlickerUpdateState
 
 No docblock yet.
 
+Behavior:
+
+- Update state of a flicker widget. Holds up to five value and hold count entries, the current entry index, timer, restore value and armed flag.
+
 ### struct MenuFadeWidget
 
 ```c
@@ -24,13 +28,9 @@ struct MenuFadeWidget
 
 No docblock yet.
 
-### struct FlickerStartView
+Behavior:
 
-```c
-struct FlickerStartView
-```
-
-No docblock yet.
+- Menu widget that fades its colours. Holds kinds, flags, progress values, four colours with copies, frame and item links, scale, phase and step values.
 
 ### struct Animation
 
@@ -40,21 +40,9 @@ struct Animation
 
 No docblock yet.
 
-### struct FlickerActivityView
+Behavior:
 
-```c
-struct FlickerActivityView
-```
-
-No docblock yet.
-
-### struct FlickerRestoreView
-
-```c
-struct FlickerRestoreView
-```
-
-No docblock yet.
+- Menu animation record. Holds kinds, flags, the widget, the frame array pointer and the frame count.
 
 ### struct MenuResourceWidget
 
@@ -63,6 +51,10 @@ struct MenuResourceWidget
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Menu widget that references a resource. Holds its size shorts, the resource pointer and an owner value readable as an int or as four bytes.
 
 ## Functions
 
@@ -73,5 +65,5 @@ None.
 ## Related
 
 - Uses: [runtime_declarations](Include--Common--runtime_declarations), [sharedplayer](Include--Common--sharedplayer), [types](Include--types)
-- Used By: none
+- Used By: [teammenu](Include--Menu--teammenu)
 - Related Blobs: none

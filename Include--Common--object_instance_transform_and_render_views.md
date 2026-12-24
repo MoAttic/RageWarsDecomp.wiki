@@ -16,6 +16,10 @@ struct ActorAnimationResetState
 
 No docblock yet.
 
+Behavior:
+
+- Views an actor and exposes its flags, animation time and the pending and changed animation bytes that a reset clears.
+
 ### struct SineTable
 
 ```c
@@ -23,6 +27,10 @@ struct SineTable
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Holds a sine lookup table with an entry count and 120 sampled values.
 
 ### struct Box70
 
@@ -32,13 +40,9 @@ struct Box70
 
 No docblock yet.
 
-### struct ActorModelResourceView
+Behavior:
 
-```c
-struct ActorModelResourceView
-```
-
-No docblock yet.
+- Holds the eight corner points of a bounding box followed by a mask word, 0x70 bytes in total.
 
 ### struct ActorPoseBufferState
 
@@ -48,6 +52,10 @@ struct ActorPoseBufferState
 
 No docblock yet.
 
+Behavior:
+
+- Views an actor and exposes its current and previous pose matrix buffers, two cleared words and its flags.
+
 ### struct ActorModelLoadState
 
 ```c
@@ -55,6 +63,10 @@ struct ActorModelLoadState
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Views an actor while its model loads and exposes the model header pointer, a four float rotation and the flags.
 
 ### struct Lookup
 
@@ -64,21 +76,9 @@ struct Lookup
 
 No docblock yet.
 
-### struct BoneBoundsActorView
+Behavior:
 
-```c
-struct BoneBoundsActorView
-```
-
-No docblock yet.
-
-### struct BlendPartBlockView
-
-```c
-struct BlendPartBlockView
-```
-
-No docblock yet.
+- Holds the draw model and draw shadow switches of an actor lookup entry together with its resource pointer.
 
 ### struct TypeEntry
 
@@ -88,45 +88,9 @@ struct TypeEntry
 
 No docblock yet.
 
-### struct ActorModelCallbackView
+Behavior:
 
-```c
-struct ActorModelCallbackView
-```
-
-No docblock yet.
-
-### struct ActorLightingBlockView
-
-```c
-struct ActorLightingBlockView
-```
-
-No docblock yet.
-
-### struct RootMotionActorView
-
-```c
-struct RootMotionActorView
-```
-
-No docblock yet.
-
-### struct ActorCollisionResourceView
-
-```c
-struct ActorCollisionResourceView
-```
-
-No docblock yet.
-
-### struct ActorCollisionDataView
-
-```c
-struct ActorCollisionDataView
-```
-
-No docblock yet.
+- Pairs a data pointer with the callback that is invoked for that actor type entry.
 
 ### struct TintedPlayerRenderActor
 
@@ -136,6 +100,10 @@ struct TintedPlayerRenderActor
 
 No docblock yet.
 
+Behavior:
+
+- Views a player actor drawn with a tint and exposes its render variant, positions, rotation, pose matrices and four blend part blocks.
+
 ### struct Actor36
 
 ```c
@@ -143,6 +111,10 @@ struct Actor36
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Views an actor and exposes its position, scale, heading, matrix, bounding box, current and previous animation tracks, blend values and update callback.
 
 ### struct ActorRenderSettings
 
@@ -152,6 +124,10 @@ struct ActorRenderSettings
 
 No docblock yet.
 
+Behavior:
+
+- Holds the options passed with an actor render submission: draw model and shadow switches, the view and the blob shadow offset.
+
 ## Functions
 
 None.
@@ -160,6 +136,6 @@ None.
 
 ## Related
 
-- Uses: [level_input](Include--Common--level_input), [localdecoderange](Include--Common--localdecoderange), [material_tree](Include--Common--material_tree), [resident_event_handler](Include--Common--resident_event_handler), [runtime_declarations](Include--Common--runtime_declarations), [sharedplayer](Include--Common--sharedplayer), [small_records](Include--Common--small_records), [vector4f](Include--Common--vector4f), [material_records](Include--Render--material_records), [types](Include--types)
-- Used By: [source](Include--Ai--source), [navigation_actor_search_views](Include--Common--navigation_actor_search_views), [runtime_declarations](Include--Common--runtime_declarations), [gobjinst](Source--Engine--Instance--gobjinst)
+- Uses: [level_input](Include--Common--level_input), [localdecoderange](Include--Common--localdecoderange), [material_tree](Include--Common--material_tree), [particle_lighting](Include--Common--particle_lighting), [resident_event_handler](Include--Common--resident_event_handler), [runtime_declarations](Include--Common--runtime_declarations), [sharedplayer](Include--Common--sharedplayer), [small_records](Include--Common--small_records), [vector4f](Include--Common--vector4f), [types](Include--types)
+- Used By: [navigation_actor_search_views](Include--Common--navigation_actor_search_views), [runtime_declarations](Include--Common--runtime_declarations), [gobjinst](Source--Engine--Instance--gobjinst)
 - Related Blobs: none

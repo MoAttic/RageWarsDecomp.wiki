@@ -8,61 +8,17 @@ Source: `Include/Audio/voice_and_spatial_source_views.h`
 
 ## Data
 
-### struct SoundSlotHandleView
-
-```c
-struct SoundSlotHandleView
-```
-
-No docblock yet.
-
-### struct VoiceMatchingKeyView
-
-```c
-struct VoiceMatchingKeyView
-```
-
-No docblock yet.
-
-### struct VoiceRecordHolder
-
-```c
-struct VoiceRecordHolder
-```
-
-No docblock yet.
-
-### struct VoiceKeyTable
-
-```c
-struct VoiceKeyTable
-```
-
-No docblock yet.
-
-### struct IntegerStateB4
-
-```c
-struct IntegerStateB4
-```
-
-No docblock yet.
-
-### struct VoiceKeyPairTable
-
-```c
-struct VoiceKeyPairTable
-```
-
-No docblock yet.
-
 ### struct SoundEnvelope
 
 ```c
 struct SoundEnvelope (typedef __attribute__)
 ```
 
-No docblock yet.
+Envelope of a sound.
+
+Behavior:
+
+- A sound's volume moves from its initial to its target value over the given frames.
 
 ### struct ViewChannelUpdateVoicePlayback
 
@@ -70,23 +26,11 @@ No docblock yet.
 struct ViewChannelUpdateVoicePlayback
 ```
 
-No docblock yet.
+Channel fields the voice playback update reads.
 
-### struct VoiceStopKeyTable
+Behavior:
 
-```c
-struct VoiceStopKeyTable
-```
-
-No docblock yet.
-
-### struct VoiceSecondaryKeyTable
-
-```c
-struct VoiceSecondaryKeyTable
-```
-
-No docblock yet.
+- The update reads the slot, handle, frame, finished flag, priority, time, position and distance mode of the voice through this layout.
 
 ### struct Emitter
 
@@ -94,7 +38,11 @@ No docblock yet.
 struct Emitter
 ```
 
-No docblock yet.
+Sound emitter fields.
+
+Behavior:
+
+- Spatial sound reads the emitter's level, position, distance, last distance, id, scene and reset flag through this layout.
 
 ### struct SoundSpatialSource
 
@@ -102,7 +50,11 @@ No docblock yet.
 struct SoundSpatialSource
 ```
 
-No docblock yet.
+Position and attenuation curve of a spatial sound source.
+
+Behavior:
+
+- Spatial sound reads the source position and attenuation curve from this layout.
 
 ### struct ViewChannelUpdateVoicePitch
 
@@ -110,7 +62,11 @@ No docblock yet.
 struct ViewChannelUpdateVoicePitch
 ```
 
-No docblock yet.
+Channel fields the voice pitch update reads.
+
+Behavior:
+
+- The pitch update reads the slot, motion, angles, pitch, pitch step, flags, context and scale of the voice through this layout.
 
 ### struct VoiceChannelUpdateVoicePan
 
@@ -118,7 +74,11 @@ No docblock yet.
 struct VoiceChannelUpdateVoicePan
 ```
 
-No docblock yet.
+Channel fields the voice pan update reads.
+
+Behavior:
+
+- The pan update reads the index, volume parameters, position, target, delay, value, step, flags and owner of the voice through this layout.
 
 ## Functions
 
@@ -128,6 +88,6 @@ None.
 
 ## Related
 
-- Uses: [audio_voice_slots](Include--Common--audio_voice_slots), [runtime_declarations](Include--Common--runtime_declarations), [sharedplayer](Include--Common--sharedplayer), [types](Include--types)
+- Uses: [audio_context](Include--Common--audio_context), [runtime_declarations](Include--Common--runtime_declarations), [sharedplayer](Include--Common--sharedplayer), [types](Include--types)
 - Used By: none
 - Related Blobs: none

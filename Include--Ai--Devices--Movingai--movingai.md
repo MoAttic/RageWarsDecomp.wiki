@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Ai--Devices--Actionhit--actionhit) | [Up](Home) | [Next](Include--Ai--Nav--farthest)
+[Prev](Include--Ai--Devices--movingai_layouts) | [Up](Home) | [Next](Include--Ai--Enemies--turretai_layouts)
 
 # movingai
 
@@ -8,21 +8,17 @@ Source: `Include/Ai/Devices/Movingai/movingai.h`
 
 ## Data
 
-### struct GameModeEnableView
-
-```c
-struct GameModeEnableView
-```
-
-No docblock yet.
-
 ### struct Params
 
 ```c
 struct Params
 ```
 
-No docblock yet.
+Effect parameters made of a vector and a word.
+
+Behavior:
+
+- A spawned effect takes its offset and its extra value from these parameters.
 
 ## Functions
 

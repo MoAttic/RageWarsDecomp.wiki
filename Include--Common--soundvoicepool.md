@@ -16,6 +16,10 @@ struct SoundVoicePool
 
 No docblock yet.
 
+Behavior:
+
+- Pool of sound voices that move between an available list and a playing list, with a state word.
+
 ### struct CLoopingSoundData_t
 
 ```c
@@ -23,6 +27,10 @@ struct CLoopingSoundData_t
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Looping sound node linked to a next entry, with a state and a world position or position pointer for the source.
 
 ### struct BankAudioStartDialogGroup
 
@@ -32,13 +40,9 @@ struct BankAudioStartDialogGroup
 
 No docblock yet.
 
-### struct Bank
+Behavior:
 
-```c
-struct Bank
-```
-
-No docblock yet.
+- Partial view of an audio bank exposing the dialog group table and its entry count at offset 0x2B60.
 
 ### struct Resource
 
@@ -48,13 +52,9 @@ struct Resource
 
 No docblock yet.
 
-### struct AudioPlaybackContextView
+Behavior:
 
-```c
-struct AudioPlaybackContextView
-```
-
-No docblock yet.
+- Audio resource entry holding a base volume and the high word of its duration.
 
 ### struct QueueRec
 
@@ -64,6 +64,10 @@ struct QueueRec
 
 No docblock yet.
 
+Behavior:
+
+- Sequence queue record with a sequence pointer, a kind byte and head and tail positions.
+
 ### struct Track
 
 ```c
@@ -71,6 +75,10 @@ struct Track
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Music track state with its sequence and player, playback flags, base and current volume, and fade parameters.
 
 ### struct AudioHeapD844
 
@@ -80,6 +88,10 @@ struct AudioHeapD844
 
 No docblock yet.
 
+Behavior:
+
+- Audio heap bounds holding a start pointer, an allocation cursor and a total size.
+
 ### struct AudioRootD844
 
 ```c
@@ -87,6 +99,10 @@ struct AudioRootD844
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Partial view of the audio root exposing its heap descriptor at offset 0x1DA8.
 
 ## Functions
 
@@ -97,5 +113,5 @@ None.
 ## Related
 
 - Uses: [resident_event_handler](Include--Common--resident_event_handler), [runtime_declarations](Include--Common--runtime_declarations), [sharedplayer](Include--Common--sharedplayer), [types](Include--types)
-- Used By: [source](Include--Ai--source), [navigation_actor_search_views](Include--Common--navigation_actor_search_views), [runtime_declarations](Include--Common--runtime_declarations), [RAXPlayer](Source--Engine--Audio--RAXPlayer), [sequencer](Source--Engine--Audio--sequencer)
+- Used By: [navigation_actor_search_views](Include--Common--navigation_actor_search_views), [runtime_declarations](Include--Common--runtime_declarations), [RAXPlayer](Source--Engine--Audio--RAXPlayer), [sequencer](Source--Engine--Audio--sequencer)
 - Related Blobs: none

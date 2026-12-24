@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Frontend--text_render) | [Up](Home) | [Next](Include--Fx--sky_postscaledscreenmessage_data)
+[Prev](Include--Frontend--widget_layouts) | [Up](Home) | [Next](Include--Fx--sky_postscaledscreenmessage_data)
 
 # eu_screen_message_setup
 
@@ -14,7 +14,11 @@ Source: `Include/Fx/eu_screen_message_setup.h`
 struct ScreenMessageSetupDataEU
 ```
 
-No docblock yet.
+Screen message data of the European build.
+
+Behavior:
+
+- The European build reads its screen message setup words, text slots and text links from this unit in ROM order.
 
 ## Functions
 

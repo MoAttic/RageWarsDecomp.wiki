@@ -8,21 +8,29 @@ Source: `Include/Render/particle_spawninterpolatedtrail.h`
 
 ## Data
 
-### struct ResourcePayloadSizeView
+### struct ResourcePayloadSize
 
 ```c
-struct ResourcePayloadSizeView
+struct ResourcePayloadSize
 ```
 
-No docblock yet.
+Resource payload and its size.
 
-### struct RncCompressedResourceHeaderView
+Behavior:
+
+- Particle code reads the payload pointer and its byte count through this layout.
+
+### struct RncHeader
 
 ```c
-struct RncCompressedResourceHeaderView
+struct RncHeader
 ```
 
-No docblock yet.
+Header of a Rob Northen compressed resource.
+
+Behavior:
+
+- The loader reads the method, the decoded size and the packed size of a compressed resource through this layout, and the packed stream starts at the payload byte.
 
 ## Functions
 

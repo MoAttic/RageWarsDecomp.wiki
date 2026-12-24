@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Common--controller_motor_state) | [Up](Home) | [Next](Include--Common--display)
+[Prev](Include--Common--contreadformat) | [Up](Home) | [Next](Include--Common--display)
 
 # ctx
 
@@ -16,6 +16,10 @@ struct OsThreadQueueNode
 
 No docblock yet.
 
+Behavior:
+
+- Views an operating system thread record as a queue node, with its run queue word, priority, queue pointer, next link and state.
+
 ### struct Ctx
 
 ```c
@@ -23,6 +27,10 @@ struct Ctx
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Pairs the message queue currently in use with the message word being passed through it.
 
 ## Functions
 
@@ -33,5 +41,5 @@ None.
 ## Related
 
 - Uses: [runtime_declarations](Include--Common--runtime_declarations), [types](Include--types)
-- Used By: [source](Include--Ai--source), [navigation_actor_search_views](Include--Common--navigation_actor_search_views), [runtime_declarations](Include--Common--runtime_declarations)
+- Used By: [navigation_actor_search_views](Include--Common--navigation_actor_search_views), [runtime_declarations](Include--Common--runtime_declarations)
 - Related Blobs: none

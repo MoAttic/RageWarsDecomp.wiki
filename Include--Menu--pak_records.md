@@ -14,15 +14,11 @@ Source: `Include/Menu/pak_records.h`
 struct EntryPakCreateMenuFromParameters
 ```
 
-No docblock yet.
+One 0x24 byte menu entry that leads with its type.
 
-### struct TargetPakSelectPromptKindEight
+Behavior:
 
-```c
-struct TargetPakSelectPromptKindEight
-```
-
-No docblock yet.
+- Gives pak menu creation the type of each entry in a dialog.
 
 ## Functions
 
@@ -33,5 +29,5 @@ None.
 ## Related
 
 - Uses: [types](Include--types)
-- Used By: [pak_action_prompt](Include--Menu--pak_action_prompt), [items](Source--Menu--items), [Source/Menu/pak](Source--Menu--pak)
+- Used By: [Source/Menu/Items/player](Source--Menu--Items--player), [status](Source--Menu--Pak--status), [items](Source--Menu--items), [Source/Menu/pak](Source--Menu--pak)
 - Related Blobs: none

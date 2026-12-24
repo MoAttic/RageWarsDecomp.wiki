@@ -18,7 +18,18 @@ None.
 s32 Pak_AdjustPackedButtonOption(void *first, void *second);
 ```
 
-No docblock yet.
+Steps the packed button option value.
+
+Behavior:
+
+- Moves the value in steps of 16 between 0 and 128 without wrapping.
+
+Parameters:
+
+- `first`: menu entry, not used.
+- `second`: row that carries the step request.
+
+Returns: zero.
 
 ### Button_StepNumberField_button
 
@@ -34,12 +45,22 @@ No docblock yet.
 s32 Pak_FormatPackedButtonOption(LayeredText *item);
 ```
 
-No docblock yet.
+Shows the packed button option value as text.
+
+Behavior:
+
+- Shows the zero label for step 0 and otherwise the step label with the number written into its last four characters.
+
+Parameters:
+
+- `item`: text row to fill.
+
+Returns: zero.
 
 ---
 
 ## Related
 
-- Uses: [runtime_declarations](Include--Common--runtime_declarations), [menu_createmenufromparameters](Include--Menu--menu_createmenufromparameters), [defs](Source--Engine--defs)
+- Uses: [runtime_declarations](Include--Common--runtime_declarations), [menu_createmenufromparameters](Include--Menu--menu_createmenufromparameters)
 - Used By: none
 - Related Blobs: none

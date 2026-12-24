@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Sound--player_movement_scalar_view) | [Up](Home) | [Next](Include--System--engine_data_source)
+[Prev](Include--Sched--sky_postscreenmessage) | [Up](Home) | [Next](Include--System--engine_data_source)
 
 # contact_effect
 
@@ -14,7 +14,11 @@ Source: `Include/System/contact_effect.h`
 struct ContactEffectEntry
 ```
 
-No docblock yet.
+One contact effect.
+
+Behavior:
+
+- A contact runs the entry's handler and uses its flags.
 
 ## Functions
 

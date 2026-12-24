@@ -8,21 +8,17 @@ Source: `Include/Menu/bound.h`
 
 ## Data
 
-### struct MenuBindingItemView
-
-```c
-struct MenuBindingItemView
-```
-
-No docblock yet.
-
 ### struct ObjectItemsDrawActorWithRedMenuEffect
 
 ```c
 struct ObjectItemsDrawActorWithRedMenuEffect
 ```
 
-No docblock yet.
+Partial view of an actor object whose lighting record starts at offset 0x140.
+
+Behavior:
+
+- Gives the red menu effect draw the lighting it replaces while the actor draws.
 
 ## Functions
 
@@ -32,6 +28,6 @@ None.
 
 ## Related
 
-- Uses: [particle_lighting](Include--Common--particle_lighting), [types](Include--types)
-- Used By: [Source/Menu/Items/player](Source--Menu--Items--player), [items](Source--Menu--items), [Source/Menu/pak](Source--Menu--pak), [pakinterfacescreen](Source--Ui--Tsmos--Screens--pakinterfacescreen)
+- Uses: [particle_lighting](Include--Common--particle_lighting), [built_menu](Include--Menu--built_menu), [types](Include--types)
+- Used By: [runtime_declarations](Include--Common--runtime_declarations), [Source/Menu/Items/player](Source--Menu--Items--player), [items](Source--Menu--items), [Source/Menu/pak](Source--Menu--pak), [pakinterfacescreen](Source--Ui--Tsmos--Screens--pakinterfacescreen)
 - Related Blobs: none

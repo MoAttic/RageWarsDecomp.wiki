@@ -16,13 +16,9 @@ struct RenderSortRecord
 
 No docblock yet.
 
-### struct PlaneContactStorageView
+Behavior:
 
-```c
-struct PlaneContactStorageView
-```
-
-No docblock yet.
+- Represents a sortable render item as an eight byte record of an item index and its depth.
 
 ### struct Quad
 
@@ -32,6 +28,10 @@ struct Quad
 
 No docblock yet.
 
+Behavior:
+
+- Describes a four cornered collision surface with its kind, corner positions and surface normal.
+
 ### struct Plane
 
 ```c
@@ -39,6 +39,10 @@ struct Plane
 ```
 
 No docblock yet.
+
+Behavior:
+
+- Describes a collision plane with a position on the plane and its surface normal.
 
 ## Functions
 
@@ -49,5 +53,5 @@ None.
 ## Related
 
 - Uses: [box_contact](Include--Common--box_contact), [resident_event_handler](Include--Common--resident_event_handler), [sharedplayer](Include--Common--sharedplayer), [types](Include--types)
-- Used By: [approachlocation](Include--Common--approachlocation), [instcol](Source--Engine--Unicol--instcol)
+- Used By: [collision_ray](Include--Anim--collision_ray), [approachlocation](Include--Common--approachlocation), [instcol](Source--Engine--Unicol--instcol)
 - Related Blobs: none

@@ -14,7 +14,11 @@ Source: `Include/Weapons/aim_types.h`
 struct AimOutput
 ```
 
-No docblock yet.
+Result of an aim computation.
+
+Behavior:
+
+- An aim result is read as a position, a full quaternion or four words.
 
 ### struct AimActor
 
@@ -22,7 +26,11 @@ No docblock yet.
 struct AimActor
 ```
 
-No docblock yet.
+Actor fields used for aiming.
+
+Behavior:
+
+- Aiming reads the actor's kind, position, height, flags and focus point through this layout.
 
 ### struct AimController
 
@@ -30,15 +38,11 @@ No docblock yet.
 struct AimController
 ```
 
-No docblock yet.
+Controller field used for aiming.
 
-### struct AimView
+Behavior:
 
-```c
-struct AimView
-```
-
-No docblock yet.
+- Aiming reads whether the controller is active through this layout.
 
 ### struct AimWeapon
 
@@ -46,15 +50,11 @@ No docblock yet.
 struct AimWeapon
 ```
 
-No docblock yet.
+Weapon fields used for aiming.
 
-### struct AimHit
+Behavior:
 
-```c
-struct AimHit
-```
-
-No docblock yet.
+- Aiming reads the weapon's idle and locked values through this layout.
 
 ### struct AimPlayer
 
@@ -62,7 +62,11 @@ No docblock yet.
 struct AimPlayer
 ```
 
-No docblock yet.
+Player fields used for aiming.
+
+Behavior:
+
+- Aiming reads and writes the player's weapons, ammo, lock state, target and aim vectors through this layout.
 
 ## Functions
 
@@ -72,6 +76,6 @@ None.
 
 ## Related
 
-- Uses: [sharedplayer](Include--Common--sharedplayer), [vector4f](Include--Common--vector4f), [types](Include--types)
-- Used By: [multiplayeroptions](Include--Common--multiplayeroptions)
+- Uses: [objb](Include--Common--objb), [sharedplayer](Include--Common--sharedplayer), [vector4f](Include--Common--vector4f), [types](Include--types)
+- Used By: [multiplayeroptions](Include--Common--multiplayeroptions), [Source/Ovlgame/scene](Source--Ovlgame--scene)
 - Related Blobs: none

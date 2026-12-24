@@ -8,29 +8,17 @@ Source: `Include/Render/sequence_prompt_state_views.h`
 
 ## Data
 
-### struct SequencePromptRequestView
-
-```c
-struct SequencePromptRequestView
-```
-
-No docblock yet.
-
 ### struct Prompt
 
 ```c
 struct Prompt
 ```
 
-No docblock yet.
+Prompt with its opened flag.
 
-### struct SequencePromptStateView
+Behavior:
 
-```c
-struct SequencePromptStateView
-```
-
-No docblock yet.
+- The sequence code reads whether the prompt opened through this layout.
 
 ## Functions
 

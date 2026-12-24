@@ -14,7 +14,11 @@ Source: `Include/Menu/pak_profile_prompt_views.h`
 struct PakPromptContext
 ```
 
-No docblock yet.
+Partial view of a pak prompt with its player at offset 0x1C, its pak slot and its prompt text.
+
+Behavior:
+
+- Gives pak prompt handlers the player, slot and text that they act on.
 
 ### struct PakNoteBrowserContext
 
@@ -22,15 +26,11 @@ No docblock yet.
 struct PakNoteBrowserContext
 ```
 
-No docblock yet.
+Partial view of the pak note browser with its player at offset 0x1C and its pak slot.
 
-### struct PlayerPakTimerView
+Behavior:
 
-```c
-struct PlayerPakTimerView
-```
-
-No docblock yet.
+- Gives note browser handlers the player and slot whose notes they list.
 
 ### struct PakNoteTextEntry
 
@@ -38,7 +38,11 @@ No docblock yet.
 struct PakNoteTextEntry
 ```
 
-No docblock yet.
+A pak note text entry with an id and a text list at offset 0x14.
+
+Behavior:
+
+- Maps a note id to the strings the pak note screens show for it.
 
 ### struct MenuPakBeginProfileLoad
 
@@ -46,7 +50,11 @@ No docblock yet.
 struct MenuPakBeginProfileLoad
 ```
 
-No docblock yet.
+Partial view of the begin profile load menu with its state, owner, dialog data, player, slot and prompt dialog.
+
+Behavior:
+
+- Tracks a profile load from its first prompt and gives the handlers the player and slot being loaded.
 
 ### struct MenuPakConfirmProfileOrDeleteNote
 
@@ -54,7 +62,11 @@ No docblock yet.
 struct MenuPakConfirmProfileOrDeleteNote
 ```
 
-No docblock yet.
+Partial view of the confirm profile or delete note menu with its player at offset 0x1C, pak slot and prompt text.
+
+Behavior:
+
+- Gives the confirmation handlers the player, slot and prompt they act on.
 
 ### struct Digits
 
@@ -62,7 +74,11 @@ No docblock yet.
 struct Digits
 ```
 
-No docblock yet.
+Four decimal digit characters.
+
+Behavior:
+
+- Holds the digits that the pak screens print for a count.
 
 ## Functions
 
@@ -73,5 +89,5 @@ None.
 ## Related
 
 - Uses: [sharedplayer](Include--Common--sharedplayer), [vector4f](Include--Common--vector4f), [types](Include--types)
-- Used By: [timer](Source--Menu--Pak--timer)
+- Used By: [player_message_menu](Include--Common--player_message_menu), [runtime_declarations](Include--Common--runtime_declarations), [prompt](Source--Menu--Pak--prompt), [timer](Source--Menu--Pak--timer)
 - Related Blobs: none

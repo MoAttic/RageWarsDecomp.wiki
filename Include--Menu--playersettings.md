@@ -14,15 +14,11 @@ Source: `Include/Menu/playersettings.h`
 struct PlayerSettings
 ```
 
-No docblock yet.
+Partial view of a 150 byte player slot with its active flag at offset 0x78 and selected flag at 0x80.
 
-### struct StatusView
+Behavior:
 
-```c
-struct StatusView
-```
-
-No docblock yet.
+- Tells the settings screens whether a slot is in use and selected.
 
 ### struct MenuCMenuProfileUpdatePlayerAnimationChoice
 
@@ -30,7 +26,11 @@ No docblock yet.
 struct MenuCMenuProfileUpdatePlayerAnimationChoice
 ```
 
-No docblock yet.
+Partial view of the profile menu with its player pointer at offset 0x1C and an input value after it.
+
+Behavior:
+
+- Gives the animation choice update the player it changes and the input that picked the choice.
 
 ### struct PlayerProfileMenuContext
 
@@ -38,7 +38,11 @@ No docblock yet.
 struct PlayerProfileMenuContext
 ```
 
-No docblock yet.
+Partial view of a profile menu with its owning player at offset 0x1C and its widget slot after it.
+
+Behavior:
+
+- Gives profile menu handlers the player and the widget they act on.
 
 ### struct GameSpeedMenuValue
 
@@ -46,7 +50,11 @@ No docblock yet.
 struct GameSpeedMenuValue
 ```
 
-No docblock yet.
+Partial view of the game speed menu whose controller index sits at offset 0x20.
+
+Behavior:
+
+- Tells the game speed menu which controller is changing the value.
 
 ### struct Obj1C
 
@@ -54,7 +62,11 @@ No docblock yet.
 struct Obj1C
 ```
 
-No docblock yet.
+Partial view of a player with its dialog parameter, character kind view, dialog parent, dialog controller and alternate dialog flag.
+
+Behavior:
+
+- Gives the player dialog menus the fields they read to open a dialog for a player.
 
 ### struct PlayerDialogMenuContext
 
@@ -62,7 +74,11 @@ No docblock yet.
 struct PlayerDialogMenuContext
 ```
 
-No docblock yet.
+Partial view of a dialog menu whose selection player pointer sits at offset 0x1C.
+
+Behavior:
+
+- Gives dialog handlers the player whose selection they act on.
 
 ### struct ProfileOptions
 
@@ -70,7 +86,11 @@ No docblock yet.
 struct ProfileOptions
 ```
 
-No docblock yet.
+Partial view of a profile options block whose mode byte sits at offset 0x7B.
+
+Behavior:
+
+- Tells the profile menu which mode a profile is set to.
 
 ### struct ProfileModeSelectionPlayer
 
@@ -78,7 +98,11 @@ No docblock yet.
 struct ProfileModeSelectionPlayer
 ```
 
-No docblock yet.
+Partial view of a player whose profile options pointer sits at offset 0x5D8.
+
+Behavior:
+
+- Lets the profile mode menu reach the options of the selecting player.
 
 ### struct ProfileModeMenuContext
 
@@ -86,23 +110,11 @@ No docblock yet.
 struct ProfileModeMenuContext
 ```
 
-No docblock yet.
+Partial view of the profile mode menu whose selection player pointer sits at offset 0x1C.
 
-### struct StatusStep
+Behavior:
 
-```c
-struct StatusStep
-```
-
-No docblock yet.
-
-### struct FlaggedRosterView
-
-```c
-struct FlaggedRosterView
-```
-
-No docblock yet.
+- Gives the profile mode handlers the player whose mode is being chosen.
 
 ## Functions
 
@@ -113,5 +125,5 @@ None.
 ## Related
 
 - Uses: [sharedplayer](Include--Common--sharedplayer), [types](Include--types)
-- Used By: [Include/Menu/Misc/cmenuprofile_opentimedplayerdialog](Include--Menu--Misc--cmenuprofile_opentimedplayerdialog)
+- Used By: [runtime_declarations](Include--Common--runtime_declarations), [Include/Menu/Misc/cmenuprofile_opentimedplayerdialog](Include--Menu--Misc--cmenuprofile_opentimedplayerdialog)
 - Related Blobs: none

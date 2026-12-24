@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Achieve--weapon_unlock_records) | [Up](Home) | [Next](Include--Ai--early_movement)
+[Prev](Include--Achieve--weapon_unlock_records) | [Up](Home) | [Next](Include--Ai--cbarrel_layouts)
 
 # vertex_light_and_actor_views
 
@@ -8,45 +8,17 @@ Source: `Include/Actors/vertex_light_and_actor_views.h`
 
 ## Data
 
-### struct TriggerSoundIdView
-
-```c
-struct TriggerSoundIdView
-```
-
-No docblock yet.
-
-### struct TriggerActorTransformView
-
-```c
-struct TriggerActorTransformView
-```
-
-No docblock yet.
-
-### struct TriggerTargetTransformView
-
-```c
-struct TriggerTargetTransformView
-```
-
-No docblock yet.
-
-### struct TriggerActivationView
-
-```c
-struct TriggerActivationView
-```
-
-No docblock yet.
-
 ### struct Vertex38
 
 ```c
 struct Vertex38
 ```
 
-No docblock yet.
+One vertex of a 38 byte vertex table.
+
+Behavior:
+
+- Level geometry reads each vertex's position, flags, texture coordinates, normal and alpha from this record.
 
 ### struct Vertices38
 
@@ -54,7 +26,11 @@ No docblock yet.
 struct Vertices38
 ```
 
-No docblock yet.
+A vertex table with its stride and count.
+
+Behavior:
+
+- Level geometry reads the vertex stride and count and then the vertices that follow.
 
 ### struct Light38
 
@@ -62,7 +38,11 @@ No docblock yet.
 struct Light38
 ```
 
-No docblock yet.
+Light record with a direction.
+
+Behavior:
+
+- Level lighting reads the direction bytes of a light from this layout.
 
 ## Functions
 
@@ -73,5 +53,5 @@ None.
 ## Related
 
 - Uses: [types](Include--types)
-- Used By: [lighting](Source--Engine--lighting)
+- Used By: [lighting](Source--Engine--lighting), [link](Source--Engine--link)
 - Related Blobs: none

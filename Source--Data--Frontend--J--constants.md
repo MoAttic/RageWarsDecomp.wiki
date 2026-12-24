@@ -32,6 +32,6 @@ None.
 
 ## Related
 
-- Uses: [initialized_runtime_buffers](Include--Data--initialized_runtime_buffers), [menu_box](Include--Menu--menu_box), [weaponai](Source--Ai--weaponai)
+- Uses: [Include/Ai/Weapon/weapon](Include--Ai--Weapon--weapon), [initialized_runtime_buffers](Include--Data--initialized_runtime_buffers), [menu_box](Include--Menu--menu_box), [types](Include--types)
 - Used By: none
 - Related Blobs: none

@@ -16,6 +16,10 @@ struct SessionInitializeHandler
 
 No docblock yet.
 
+Behavior:
+
+- Handler slot that holds the callback run with the session context when a round session initializes.
+
 ## Functions
 
 None.
@@ -25,5 +29,5 @@ None.
 ## Related
 
 - Uses: [runtime_declarations](Include--Common--runtime_declarations), [types](Include--types)
-- Used By: [source](Include--Ai--source), [navigation_actor_search_views](Include--Common--navigation_actor_search_views), [runtime_declarations](Include--Common--runtime_declarations), [resident_texture_menu_views](Include--Render--resident_texture_menu_views), [Source/Engine/session](Source--Engine--session)
+- Used By: [navigation_actor_search_views](Include--Common--navigation_actor_search_views), [runtime_declarations](Include--Common--runtime_declarations), [resident_texture_menu_views](Include--Render--resident_texture_menu_views), [Source/Engine/session](Source--Engine--session)
 - Related Blobs: none
