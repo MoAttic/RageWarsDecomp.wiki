@@ -457,6 +457,6 @@ Returns: always zero.
 
 ## Related
 
-- Uses: [game_session](Include--Common--game_session), [menulistscreen](Include--Common--menulistscreen), [osviscale](Include--Common--osviscale), [widget_texture_retention](Include--Common--widget_texture_retention), [widget_tree](Include--Common--widget_tree), [game_options_labels](Include--Frontend--game_options_labels), [menu_advancefademeter](Include--Menu--menu_advancefademeter), [types](Include--types), [menuimage](Source--Frontend--menuimage)
+- Uses: [game_session](Include--Common--game_session), [menulistscreen](Include--Common--menulistscreen), [osviscale](Include--Common--osviscale), [widget_tree](Include--Common--widget_tree), [game_options_labels](Include--Frontend--game_options_labels), [menu_advancefademeter](Include--Menu--menu_advancefademeter), [types](Include--types), [menuimage](Source--Frontend--menuimage)
 - Used By: none
 - Related Blobs: none

@@ -76,7 +76,7 @@
   - [actorresourceheader](Include--Common--actorresourceheader): 11 types, 0 functions
   - [ai_behaviour_types](Include--Common--ai_behaviour_types): 10 types, 0 functions
   - [aiprofile](Include--Common--aiprofile): 8 types, 0 functions
-  - [alauxbus_s](Include--Common--alauxbus_s): 9 types, 0 functions
+  - [alauxbus_s](Include--Common--alauxbus_s): 7 types, 0 functions
   - [albank_s](Include--Common--albank_s): 1 type, 0 functions
   - [alparam_s](Include--Common--alparam_s): 7 types, 0 functions
   - [alsequenceplayer](Include--Common--alsequenceplayer): 0 types, 1 function
@@ -90,7 +90,7 @@
   - [audio_effect_chain](Include--Common--audio_effect_chain): 6 types, 0 functions
   - [audio_initialize](Include--Common--audio_initialize): 3 types, 0 functions
   - [audio_loaddecodedsamples](Include--Common--audio_loaddecodedsamples): 8 types, 0 functions
-  - [audio_voice_allocation](Include--Common--audio_voice_allocation): 4 types, 0 functions
+  - [audio_voice_allocation](Include--Common--audio_voice_allocation): 3 types, 0 functions
   - [box_contact](Include--Common--box_contact): 9 types, 0 functions
   - [brain](Include--Common--brain): 1 type, 0 functions
   - [breakable_hits](Include--Common--breakable_hits): 2 types, 0 functions
@@ -186,7 +186,6 @@
   - [player_action_and_pose_views](Include--Common--player_action_and_pose_views): 4 types, 0 functions
   - [player_item_inventory](Include--Common--player_item_inventory): 1 type, 0 functions
   - [player_join_requests](Include--Common--player_join_requests): 4 types, 0 functions
-  - [player_message_menu](Include--Common--player_message_menu): 1 type, 0 functions
   - [player_pool_and_inode_cache_views](Include--Common--player_pool_and_inode_cache_views): 3 types, 0 functions
   - [player_score_table](Include--Common--player_score_table): 4 types, 0 functions
   - [probe](Include--Common--probe): 7 types, 0 functions
@@ -243,7 +242,6 @@
   - [virtual_pager](Include--Common--virtual_pager): 8 types, 0 functions
   - [weapon_marker_and_profile_views](Include--Common--weapon_marker_and_profile_views): 5 types, 0 functions
   - [weapon_unlock_presets](Include--Common--weapon_unlock_presets): 2 types, 0 functions
-  - [widget_texture_retention](Include--Common--widget_texture_retention): 1 type, 0 functions
   - [widget_tree](Include--Common--widget_tree): 11 types, 0 functions
   - [world](Include--Common--world): 9 types, 0 functions
   - [worldsortentry](Include--Common--worldsortentry): 5 types, 0 functions
@@ -520,9 +518,9 @@
   - [defs](Source--Engine--defs): 0 types, 21 functions
   - [earlier_credits](Source--Engine--earlier_credits): 1 type, 0 functions
   - [early_math_literals](Source--Engine--early_math_literals): 1 type, 0 functions
-  - [events](Source--Engine--events): 14 types, 27 functions
+  - [events](Source--Engine--events): 14 types, 63 functions
   - [gdynlight](Source--Engine--gdynlight): 0 types, 6 functions
-  - [geometry](Source--Engine--geometry): 2 types, 19 functions
+  - [geometry](Source--Engine--geometry): 2 types, 49 functions
   - [ghot](Source--Engine--ghot): 5 types, 1 function
   - [graphics_math](Source--Engine--graphics_math): 1 type, 109 functions
   - [gregion](Source--Engine--gregion): 1 type, 31 functions
@@ -535,9 +533,9 @@
   - [ppdecom](Source--Engine--ppdecom): 0 types, 2 functions
   - [resource_sort](Source--Engine--resource_sort): 0 types, 2 functions
   - [rumble](Source--Engine--rumble): 3 types, 13 functions
-  - [scene](Source--Engine--scene): 8 types, 15 functions
+  - [scene](Source--Engine--scene): 9 types, 118 functions
   - [sched](Source--Engine--sched): 0 types, 6 functions
-  - [session](Source--Engine--session): 5 types, 43 functions
+  - [session](Source--Engine--session): 6 types, 146 functions
   - [simppool](Source--Engine--simppool): 0 types, 2 functions
   - [tengine](Source--Engine--tengine): 0 types, 3 functions
   - [textload](Source--Engine--textload): 1 type, 28 functions
@@ -559,7 +557,7 @@
     - [sequencer](Source--Engine--Audio--sequencer): 4 types, 13 functions
     - [soundinfo](Source--Engine--Audio--soundinfo): 0 types, 14 functions
   - Cache
-    - [cache](Source--Engine--Cache--cache): 6 types, 36 functions
+    - [cache](Source--Engine--Cache--cache): 6 types, 80 functions
     - [decmprsr](Source--Engine--Cache--decmprsr): 0 types, 8 functions
     - [hashtable](Source--Engine--Cache--hashtable): 1 type, 5 functions
     - [heap](Source--Engine--Cache--heap): 3 types, 8 functions
@@ -635,9 +633,9 @@
   - [optiontransition](Source--Menu--optiontransition): 0 types, 8 functions
   - [pak](Source--Menu--pak): 1 type, 49 functions
   - [paktext](Source--Menu--paktext): 1 type, 5 functions
-  - [player](Source--Menu--player): 0 types, 11 functions
+  - [player](Source--Menu--player): 0 types, 24 functions
   - [sessionoptions](Source--Menu--sessionoptions): 0 types, 3 functions
-  - [sound](Source--Menu--sound): 0 types, 5 functions
+  - [sound](Source--Menu--sound): 0 types, 14 functions
   - [title](Source--Menu--title): 0 types, 7 functions
   - [track](Source--Menu--track): 0 types, 26 functions
   - [track_angles](Source--Menu--track_angles): 0 types, 28 functions
@@ -666,7 +664,7 @@
   - Level
     - [event](Source--Menu--Level--event): 0 types, 1 function
   - Misc
-    - [playerstate](Source--Menu--Misc--playerstate): 0 types, 18 functions
+    - [playerstate](Source--Menu--Misc--playerstate): 0 types, 30 functions
   - Pak
     - [button](Source--Menu--Pak--button): 0 types, 3 functions
     - [note](Source--Menu--Pak--note): 0 types, 38 functions
@@ -715,7 +713,7 @@
     - [tsmos_updatefrontend](Source--Ui--Tsmos--tsmos_updatefrontend): 0 types, 2 functions
     - Screens
       - [match_reason](Source--Ui--Tsmos--Screens--match_reason): 0 types, 12 functions
-      - [pakinterfacescreen](Source--Ui--Tsmos--Screens--pakinterfacescreen): 18 types, 5 functions
+      - [pakinterfacescreen](Source--Ui--Tsmos--Screens--pakinterfacescreen): 54 types, 54 functions
       - [scenariosetupscreen](Source--Ui--Tsmos--Screens--scenariosetupscreen): 2 types, 48 functions
     - Smp
       - [linked](Source--Ui--Tsmos--Smp--linked): 0 types, 9 functions
@@ -724,7 +722,7 @@
       - [smp_flicker](Source--Ui--Tsmos--Smp--smp_flicker): 0 types, 11 functions
       - [smp_frameanim](Source--Ui--Tsmos--Smp--smp_frameanim): 0 types, 15 functions
       - [smp_list](Source--Ui--Tsmos--Smp--smp_list): 0 types, 7 functions
-      - [smp_overlay](Source--Ui--Tsmos--Smp--smp_overlay): 0 types, 21 functions
+      - [smp_overlay](Source--Ui--Tsmos--Smp--smp_overlay): 0 types, 31 functions
       - [smp_slider](Source--Ui--Tsmos--Smp--smp_slider): 0 types, 17 functions
   - XFiles
     - [x_math](Source--Ui--XFiles--x_math): 3 types, 109 functions

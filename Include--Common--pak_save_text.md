@@ -86,6 +86,6 @@ Returns: Pointer to the note header view.
 
 ## Related
 
-- Uses: [note_state](Include--Common--note_state), [player_message_menu](Include--Common--player_message_menu), [runtime_declarations](Include--Common--runtime_declarations), [shared_gameslot](Include--Common--shared_gameslot), [pakinterfacescreen](Source--Ui--Tsmos--Screens--pakinterfacescreen)
+- Uses: [note_state](Include--Common--note_state), [runtime_declarations](Include--Common--runtime_declarations), [shared_gameslot](Include--Common--shared_gameslot), [pakinterfacescreen](Source--Ui--Tsmos--Screens--pakinterfacescreen)
 - Used By: [snapshot](Source--Menu--Pak--snapshot), [timer](Source--Menu--Pak--timer), [pakinterfacescreen](Source--Ui--Tsmos--Screens--pakinterfacescreen)
 - Related Blobs: none

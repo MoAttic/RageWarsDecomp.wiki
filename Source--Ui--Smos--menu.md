@@ -417,6 +417,6 @@ Parameters:
 
 ## Related
 
-- Uses: [player_join_requests](Include--Common--player_join_requests), [widget_texture_retention](Include--Common--widget_texture_retention), [Include/Frontend/frontend](Include--Frontend--frontend), [N64_Eng](Source--Ui--Quag--N64_Eng), [SM_SMngr](Source--Ui--Smos--SM_SMngr), [Source/menu](Source--menu)
+- Uses: [player_join_requests](Include--Common--player_join_requests), [Include/Frontend/frontend](Include--Frontend--frontend), [N64_Eng](Source--Ui--Quag--N64_Eng), [SM_SMngr](Source--Ui--Smos--SM_SMngr), [Source/menu](Source--menu)
 - Used By: none
 - Related Blobs: none

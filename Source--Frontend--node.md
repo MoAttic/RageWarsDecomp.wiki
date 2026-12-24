@@ -1455,6 +1455,6 @@ Returns: always 0.
 
 ## Related
 
-- Uses: [widget_texture_retention](Include--Common--widget_texture_retention), [type_text_event_table](Include--Data--Ui--type_text_event_table), [archivedata](Include--Frontend--archivedata), [node_layouts](Include--Frontend--node_layouts), [resmgr_string_memory](Include--Resmgr--resmgr_string_memory), [types](Include--types), [N64_Eng](Source--Ui--Quag--N64_Eng)
+- Uses: [type_text_event_table](Include--Data--Ui--type_text_event_table), [archivedata](Include--Frontend--archivedata), [node_layouts](Include--Frontend--node_layouts), [resmgr_string_memory](Include--Resmgr--resmgr_string_memory), [types](Include--types), [N64_Eng](Source--Ui--Quag--N64_Eng)
 - Used By: none
 - Related Blobs: none

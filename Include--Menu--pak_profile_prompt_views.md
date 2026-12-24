@@ -89,5 +89,5 @@ None.
 ## Related
 
 - Uses: [sharedplayer](Include--Common--sharedplayer), [vector4f](Include--Common--vector4f), [types](Include--types)
-- Used By: [player_message_menu](Include--Common--player_message_menu), [runtime_declarations](Include--Common--runtime_declarations), [prompt](Source--Menu--Pak--prompt), [timer](Source--Menu--Pak--timer)
+- Used By: [runtime_declarations](Include--Common--runtime_declarations), [prompt](Source--Menu--Pak--prompt), [timer](Source--Menu--Pak--timer)
 - Related Blobs: none

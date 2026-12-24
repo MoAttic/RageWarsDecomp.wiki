@@ -385,15 +385,13 @@ Page: [aiprofile](Include--Common--aiprofile)
 
 Page: [alauxbus_s](Include--Common--alauxbus_s)
 
-- [alauxbus_s struct ALParam_s1C](Include--Common--alauxbus_s#struct-alparam_s1c): No docblock yet.
-- [alauxbus_s struct ALLoadFilter](Include--Common--alauxbus_s#struct-alloadfilter): No docblock yet.
-- [alauxbus_s struct ALFilter_sC](Include--Common--alauxbus_s#struct-alfilter_sc): No docblock yet.
-- [alauxbus_s struct ALSynth4C](Include--Common--alauxbus_s#struct-alsynth4c): No docblock yet.
-- [alauxbus_s struct ALAuxBus_s](Include--Common--alauxbus_s#struct-alauxbus_s): No docblock yet.
-- [alauxbus_s struct ALResampler](Include--Common--alauxbus_s#struct-alresampler): No docblock yet.
-- [alauxbus_s struct ALMainBus_s](Include--Common--alauxbus_s#struct-almainbus_s): No docblock yet.
-- [alauxbus_s struct AudioStopVoiceUpdate](Include--Common--alauxbus_s#struct-audiostopvoiceupdate): No docblock yet.
-- [alauxbus_s struct ALSave](Include--Common--alauxbus_s#struct-alsave): No docblock yet.
+- [alauxbus_s struct ALParam_s1C](Include--Common--alauxbus_s#struct-alparam_s1c): Audio parameter update node of 0x1C bytes.
+- [alauxbus_s struct ALFilter_sC](Include--Common--alauxbus_s#struct-alfilter_sc): Start of an audio filter node: its source and callbacks.
+- [alauxbus_s struct ALSynth4C](Include--Common--alauxbus_s#struct-alsynth4c): State of the audio synthesizer driver.
+- [alauxbus_s struct ALAuxBus_s](Include--Common--alauxbus_s#struct-alauxbus_s): An effect send bus mixing the voices routed to it.
+- [alauxbus_s struct ALMainBus_s](Include--Common--alauxbus_s#struct-almainbus_s): The main output bus.
+- [alauxbus_s struct AudioStopVoiceUpdate](Include--Common--alauxbus_s#struct-audiostopvoiceupdate): Parameter update that stops a voice.
+- [alauxbus_s struct ALSave](Include--Common--alauxbus_s#struct-alsave): Filter that writes the mixed output to memory.
 
 ## Include/Common/albank_s.h
 
@@ -548,10 +546,9 @@ Page: [audio_loaddecodedsamples](Include--Common--audio_loaddecodedsamples)
 
 Page: [audio_voice_allocation](Include--Common--audio_voice_allocation)
 
-- [audio_voice_allocation struct AudioVoiceAllocationUpdate](Include--Common--audio_voice_allocation#struct-audiovoiceallocationupdate): No docblock yet.
-- [audio_voice_allocation struct AudioIntegerControlUpdate](Include--Common--audio_voice_allocation#struct-audiointegercontrolupdate): No docblock yet.
-- [audio_voice_allocation struct AudioPitchControlUpdate](Include--Common--audio_voice_allocation#struct-audiopitchcontrolupdate): No docblock yet.
-- [audio_voice_allocation struct Limit](Include--Common--audio_voice_allocation#struct-limit): No docblock yet.
+- [audio_voice_allocation struct AudioVoiceAllocationUpdate](Include--Common--audio_voice_allocation#struct-audiovoiceallocationupdate): Queued filter update used while a voice is allocated.
+- [audio_voice_allocation struct AudioIntegerControlUpdate](Include--Common--audio_voice_allocation#struct-audiointegercontrolupdate): Queued voice update carrying one integer setting.
+- [audio_voice_allocation struct AudioPitchControlUpdate](Include--Common--audio_voice_allocation#struct-audiopitchcontrolupdate): Queued voice update carrying a pitch ratio.
 
 ## Include/Common/box_contact.h
 
@@ -642,9 +639,9 @@ Page: [characterselectionroot](Include--Common--characterselectionroot)
 
 Page: [cheatcode](Include--Common--cheatcode)
 
-- [cheatcode struct CheatCode](Include--Common--cheatcode#struct-cheatcode): No docblock yet.
-- [cheatcode struct MenuPointerEntry](Include--Common--cheatcode#struct-menupointerentry): No docblock yet.
-- [cheatcode struct EncodedTextEntry](Include--Common--cheatcode#struct-encodedtextentry): No docblock yet.
+- [cheatcode struct CheatCode](Include--Common--cheatcode#struct-cheatcode): One cheat code with its label, flags and sound.
+- [cheatcode struct MenuPointerEntry](Include--Common--cheatcode#struct-menupointerentry): A cheat record seen from its label: the records are offset by one word.
+- [cheatcode struct EncodedTextEntry](Include--Common--cheatcode#struct-encodedtextentry): State of the encoded text entry editor, followed by its text table.
 
 ## Include/Common/colorentry.h
 
@@ -657,12 +654,12 @@ Page: [colorentry](Include--Common--colorentry)
 
 Page: [compressed_sequence_and_event_views](Include--Common--compressed_sequence_and_event_views)
 
-- [compressed_sequence_and_event_views struct InitParams](Include--Common--compressed_sequence_and_event_views#struct-initparams): No docblock yet.
-- [compressed_sequence_and_event_views struct CompressedSequenceEventNode](Include--Common--compressed_sequence_and_event_views#struct-compressedsequenceeventnode): No docblock yet.
-- [compressed_sequence_and_event_views struct CompressedSequenceEventQueueHead](Include--Common--compressed_sequence_and_event_views#struct-compressedsequenceeventqueuehead): No docblock yet.
-- [compressed_sequence_and_event_views struct DecodeResult](Include--Common--compressed_sequence_and_event_views#struct-decoderesult): No docblock yet.
-- [compressed_sequence_and_event_views struct CompressedSequenceEventLink](Include--Common--compressed_sequence_and_event_views#struct-compressedsequenceeventlink): No docblock yet.
-- [compressed_sequence_and_event_views struct CompressedSequenceMetaEvent](Include--Common--compressed_sequence_and_event_views#struct-compressedsequencemetaevent): No docblock yet.
+- [compressed_sequence_and_event_views struct InitParams](Include--Common--compressed_sequence_and_event_views#struct-initparams): Setup values of a sequence player, in the libaudio sequence player configuration layout.
+- [compressed_sequence_and_event_views struct CompressedSequenceEventNode](Include--Common--compressed_sequence_and_event_views#struct-compressedsequenceeventnode): Head of one item of the sequence event queue: its list links, delay and event type.
+- [compressed_sequence_and_event_views struct CompressedSequenceEventQueueHead](Include--Common--compressed_sequence_and_event_views#struct-compressedsequenceeventqueuehead): Start of an audio event queue: the free list followed by the allocated list.
+- [compressed_sequence_and_event_views struct DecodeResult](Include--Common--compressed_sequence_and_event_views#struct-decoderesult): One decoded compressed sequence event.
+- [compressed_sequence_and_event_views struct CompressedSequenceEventLink](Include--Common--compressed_sequence_and_event_views#struct-compressedsequenceeventlink): The forward link at the start of a sequence event item.
+- [compressed_sequence_and_event_views struct CompressedSequenceMetaEvent](Include--Common--compressed_sequence_and_event_views#struct-compressedsequencemetaevent): A sequence meta event carrying a tempo split into three bytes.
 
 ## Include/Common/contreadformat.h
 
@@ -856,7 +853,7 @@ Page: [geometry_blend_and_instance_views](Include--Common--geometry_blend_and_in
 
 Page: [group](Include--Common--group)
 
-- [group struct GameState](Include--Common--group#struct-gamestate): No docblock yet.
+- [group struct GameState](Include--Common--group#struct-gamestate): The busy and paused flags of the game state block.
 
 ## Include/Common/heap_arena.h
 
@@ -1087,9 +1084,9 @@ Page: [menu_model_preview](Include--Common--menu_model_preview)
 
 Page: [menu_options_and_results](Include--Common--menu_options_and_results)
 
-- [menu_options_and_results struct OptionsCommitContext](Include--Common--menu_options_and_results#struct-optionscommitcontext): No docblock yet.
-- [menu_options_and_results struct CompactOptionsCommitContext](Include--Common--menu_options_and_results#struct-compactoptionscommitcontext): No docblock yet.
-- [menu_options_and_results enum MatchEnd](Include--Common--menu_options_and_results#enum-matchend): No docblock yet.
+- [menu_options_and_results struct OptionsCommitContext](Include--Common--menu_options_and_results#struct-optionscommitcontext): Widgets and state of the options screen.
+- [menu_options_and_results struct CompactOptionsCommitContext](Include--Common--menu_options_and_results#struct-compactoptionscommitcontext): Widgets of the compact options screen.
+- [menu_options_and_results enum MatchEnd](Include--Common--menu_options_and_results#enum-matchend): Reason a match ended.
 
 ## Include/Common/menu_overlay.h
 
@@ -1254,15 +1251,15 @@ Page: [navigation_node_and_route_views](Include--Common--navigation_node_and_rou
 
 Page: [note_state](Include--Common--note_state)
 
-- [note_state struct SceneFrameItemReference](Include--Common--note_state#struct-sceneframeitemreference): No docblock yet.
-- [note_state struct NoteState](Include--Common--note_state#struct-notestate): No docblock yet.
+- [note_state struct SceneFrameItemReference](Include--Common--note_state#struct-sceneframeitemreference): A 32 byte scene frame item reference.
+- [note_state struct NoteState](Include--Common--note_state#struct-notestate): Controller Pak directory fields of one note.
 
 ## Include/Common/numberpadscreen.h
 
 Page: [numberpadscreen](Include--Common--numberpadscreen)
 
-- [numberpadscreen struct Meter](Include--Common--numberpadscreen#struct-meter): No docblock yet.
-- [numberpadscreen struct NumberPadScreen](Include--Common--numberpadscreen#struct-numberpadscreen): No docblock yet.
+- [numberpadscreen struct Meter](Include--Common--numberpadscreen#struct-meter): A menu fade meter and the widget that draws it.
+- [numberpadscreen struct NumberPadScreen](Include--Common--numberpadscreen#struct-numberpadscreen): The extra options screen with its option lists and number pad.
 
 ## Include/Common/obj.h
 
@@ -1438,7 +1435,7 @@ Page: [player_action_and_pose_views](Include--Common--player_action_and_pose_vie
 
 Page: [player_item_inventory](Include--Common--player_item_inventory)
 
-- [player_item_inventory struct Flagged](Include--Common--player_item_inventory#struct-flagged): No docblock yet.
+- [player_item_inventory struct Flagged](Include--Common--player_item_inventory#struct-flagged): The third entry of a built menu, counted from its first entry.
 
 ## Include/Common/player_join_requests.h
 
@@ -1448,12 +1445,6 @@ Page: [player_join_requests](Include--Common--player_join_requests)
 - [player_join_requests struct RequestDrawScreen](Include--Common--player_join_requests#struct-requestdrawscreen): No docblock yet.
 - [player_join_requests struct RequestDrawPair](Include--Common--player_join_requests#struct-requestdrawpair): No docblock yet.
 - [player_join_requests struct CourseOptionsScreen](Include--Common--player_join_requests#struct-courseoptionsscreen): No docblock yet.
-
-## Include/Common/player_message_menu.h
-
-Page: [player_message_menu](Include--Common--player_message_menu)
-
-- [player_message_menu struct Messages](Include--Common--player_message_menu#struct-messages): No docblock yet.
 
 ## Include/Common/player_pool_and_inode_cache_views.h
 
@@ -1569,12 +1560,12 @@ Page: [respawn_menu_actor](Include--Common--respawn_menu_actor)
 
 Page: [response](Include--Common--response)
 
-- [response struct Response](Include--Common--response#struct-response): No docblock yet.
-- [response struct TransferScratch](Include--Common--response#struct-transferscratch): No docblock yet.
-- [response struct WriteWord](Include--Common--response#struct-writeword): No docblock yet.
-- [response struct WordAndByteResult](Include--Common--response#struct-wordandbyteresult): No docblock yet.
-- [response struct CommandState](Include--Common--response#struct-commandstate): No docblock yet.
-- [response struct ReadHalfword](Include--Common--response#struct-readhalfword): No docblock yet.
+- [response struct Response](Include--Common--response#struct-response): Reply block of a debug link transfer.
+- [response struct TransferScratch](Include--Common--response#struct-transferscratch): Scratch result of one debug link transfer step.
+- [response struct WriteWord](Include--Common--response#struct-writeword): A pending debug link write.
+- [response struct WordAndByteResult](Include--Common--response#struct-wordandbyteresult): A word read from the debug link and the byte after it.
+- [response struct CommandState](Include--Common--response#struct-commandstate): State of the debug link command parser.
+- [response struct ReadHalfword](Include--Common--response#struct-readhalfword): Result of a debug link halfword read.
 
 ## Include/Common/results.h
 
@@ -1925,8 +1916,8 @@ Page: [soundvoicepool](Include--Common--soundvoicepool)
 
 Page: [stagepreset](Include--Common--stagepreset)
 
-- [stagepreset struct StagePreset](Include--Common--stagepreset#struct-stagepreset): No docblock yet.
-- [stagepreset struct LevelChallenge](Include--Common--stagepreset#struct-levelchallenge): No docblock yet.
+- [stagepreset struct StagePreset](Include--Common--stagepreset#struct-stagepreset): Stage entry of the match being set up: recorded flag, seven opponents, score, limit, time and laps.
+- [stagepreset struct LevelChallenge](Include--Common--stagepreset#struct-levelchallenge): Head of a level challenge record: title, opponent character and starting weapons.
 
 ## Include/Common/statepair.h
 
@@ -2056,12 +2047,6 @@ Page: [weapon_unlock_presets](Include--Common--weapon_unlock_presets)
 
 - [weapon_unlock_presets struct Preset](Include--Common--weapon_unlock_presets#struct-preset): No docblock yet.
 - [weapon_unlock_presets struct PresetRow](Include--Common--weapon_unlock_presets#struct-presetrow): No docblock yet.
-
-## Include/Common/widget_texture_retention.h
-
-Page: [widget_texture_retention](Include--Common--widget_texture_retention)
-
-- [widget_texture_retention struct ManagerFrontendReleaseAllChunkImages](Include--Common--widget_texture_retention#struct-managerfrontendreleaseallchunkimages): No docblock yet.
 
 ## Include/Common/widget_tree.h
 
@@ -2867,12 +2852,12 @@ Page: [node_layouts](Include--Frontend--node_layouts)
 
 Page: [player_menu_records](Include--Frontend--player_menu_records)
 
-- [player_menu_records struct MenuFrontendUpdatePlayModeMenu](Include--Frontend--player_menu_records#struct-menufrontendupdateplaymodemenu): Partial view of the play mode menu whose list widget pointer sits at offset 0x44.
-- [player_menu_records struct ControllerInitStatusBytes](Include--Frontend--player_menu_records#struct-controllerinitstatusbytes): Four bytes of controller initialization status holding an id, a team and a slot.
-- [player_menu_records struct FrontendKeySlotEntry](Include--Frontend--player_menu_records#struct-frontendkeyslotentry): One 0x70 byte key unlock entry that leads with its key value.
-- [player_menu_records struct PlayerRecord](Include--Frontend--player_menu_records#struct-playerrecord): One saved player profile of 400 bytes.
-- [player_menu_records struct RecordCMenuProfileUpdateProfileModeLabel](Include--Frontend--player_menu_records#struct-recordcmenuprofileupdateprofilemodelabel): Partial view of a profile record whose mode byte sits at offset 0x7B.
-- [player_menu_records struct OwnerCMenuProfileUpdateProfileModeLabel](Include--Frontend--player_menu_records#struct-ownercmenuprofileupdateprofilemodelabel): Partial view of the profile menu whose profile record pointer sits at offset 0x5D8.
+- [player_menu_records struct MenuFrontendUpdatePlayModeMenu](Include--Frontend--player_menu_records#struct-menufrontendupdateplaymodemenu): Fade widget that a menu screen keeps as its parent menu, in fade widget layout.
+- [player_menu_records struct ControllerInitStatusBytes](Include--Frontend--player_menu_records#struct-controllerinitstatusbytes): Initialization status of one controller: id, team and slot.
+- [player_menu_records struct FrontendKeySlotEntry](Include--Frontend--player_menu_records#struct-frontendkeyslotentry): One 0x70 byte character row seen from its unlock key.
+- [player_menu_records struct PlayerRecord](Include--Frontend--player_menu_records#struct-playerrecord): A 400 byte stride over the saved player profiles.
+- [player_menu_records struct RecordCMenuProfileUpdateProfileModeLabel](Include--Frontend--player_menu_records#struct-recordcmenuprofileupdateprofilemodelabel): Head of a player profile up to its control mode.
+- [player_menu_records struct OwnerCMenuProfileUpdateProfileModeLabel](Include--Frontend--player_menu_records#struct-ownercmenuprofileupdateprofilemodelabel): Head of a player record up to its profile pointer.
 
 ## Include/Frontend/playmodemenu_state.h
 
@@ -3079,9 +3064,9 @@ Page: [save_snapshot](Include--Menu--Pak--save_snapshot)
 
 Page: [snapshot_payload](Include--Menu--Pak--snapshot_payload)
 
-- [snapshot_payload struct PakSnapshotHeader](Include--Menu--Pak--snapshot_payload#struct-paksnapshotheader): A snapshot payload starts with its total length (the last word of that length is the stored checksum), followed by the number of note bytes it saved.
-- [snapshot_payload struct PreviewTextValue](Include--Menu--Pak--snapshot_payload#struct-previewtextvalue): The text value of a pak preview: a halfword shown as a number.
-- [snapshot_payload struct ControllerPakPayload](Include--Menu--Pak--snapshot_payload#struct-controllerpakpayload): The block the Controller Pak menus currently work on. Each reader sees it as one record kind: the raw bytes read from a note, its header, the saved game snapshot, or a preview shown in the menu.
+- [snapshot_payload struct PakSnapshotHeader](Include--Menu--Pak--snapshot_payload#struct-paksnapshotheader): A snapshot payload starts with its total length, the last word of which is the checksum, then the number of note bytes saved.
+- [snapshot_payload struct PreviewTextValue](Include--Menu--Pak--snapshot_payload#struct-previewtextvalue): A saved snapshot up to its respawn health, printed beside a preview.
+- [snapshot_payload struct ControllerPakPayload](Include--Menu--Pak--snapshot_payload#struct-controllerpakpayload): The block the Controller Pak menus work on, read as bytes, header, snapshot or preview.
 
 ## Include/Menu/bound.h
 
@@ -3227,7 +3212,7 @@ Page: [pak_load](Include--Menu--pak_load)
 
 Page: [pak_preview_views](Include--Menu--pak_preview_views)
 
-- [pak_preview_views struct PakPreview](Include--Menu--pak_preview_views#struct-pakpreview): The pak preview block g_controllerPakSnapshotPayload: a position, a packed value and the colour depth.
+- [pak_preview_views struct PakPreview](Include--Menu--pak_preview_views#struct-pakpreview): The start of a saved snapshot as the pak menu previews it: time, player and world values.
 
 ## Include/Menu/pak_profile_prompt_views.h
 
@@ -3250,7 +3235,7 @@ Page: [pak_prompt_lines](Include--Menu--pak_prompt_lines)
 
 Page: [pak_records](Include--Menu--pak_records)
 
-- [pak_records struct EntryPakCreateMenuFromParameters](Include--Menu--pak_records#struct-entrypakcreatemenufromparameters): One 0x24 byte menu entry that leads with its type.
+- [pak_records struct EntryPakCreateMenuFromParameters](Include--Menu--pak_records#struct-entrypakcreatemenufromparameters): One 0x24 byte menu item of a pak dialog, in menu item layout.
 
 ## Include/Menu/player_settings_text.h
 
@@ -3443,12 +3428,12 @@ Page: [pickup_applyspecialpickup_symbols](Include--Pickup--pickup_applyspecialpi
 
 Page: [pickup_definitions](Include--Pickup--pickup_definitions)
 
-- [pickup_definitions struct PickupIds](Include--Pickup--pickup_definitions#struct-pickupids): Identity of a power-up or weapon pickup: the item id, its sound, the weapon slot it feeds and the argument it carries.
+- [pickup_definitions struct PickupIds](Include--Pickup--pickup_definitions#struct-pickupids): Identity of a power up or weapon pickup.
 - [pickup_definitions struct PickupShortIds](Include--Pickup--pickup_definitions#struct-pickupshortids): Identity of a health or special pickup.
-- [pickup_definitions struct PickupPowerupDefinition](Include--Pickup--pickup_definitions#struct-pickuppowerupdefinition): The `label` of each record is the address of its screen text; `handler` words are the addresses of the functions that apply the pickup (called as handler(actor, record)).
-- [pickup_definitions struct PickupWeaponDefinition](Include--Pickup--pickup_definitions#struct-pickupweapondefinition): One weapon pickup definition.
-- [pickup_definitions struct PickupHealthDefinition](Include--Pickup--pickup_definitions#struct-pickuphealthdefinition): One health pickup definition.
-- [pickup_definitions struct PickupSpecialDefinition](Include--Pickup--pickup_definitions#struct-pickupspecialdefinition): One special pickup definition.
+- [pickup_definitions struct PickupPowerupDefinition](Include--Pickup--pickup_definitions#struct-pickuppowerupdefinition): A power up pickup: screen text, identity, flags and handler.
+- [pickup_definitions struct PickupWeaponDefinition](Include--Pickup--pickup_definitions#struct-pickupweapondefinition): A weapon pickup: screen text, identity and handler.
+- [pickup_definitions struct PickupHealthDefinition](Include--Pickup--pickup_definitions#struct-pickuphealthdefinition): A health pickup: screen text, identity, values and handler.
+- [pickup_definitions struct PickupSpecialDefinition](Include--Pickup--pickup_definitions#struct-pickupspecialdefinition): A special pickup: screen text, identity and handler.
 
 ## Include/Pickup/pickup_trailing_text.h
 
@@ -3627,7 +3612,7 @@ Page: [timed_effect_and_item_menu_views](Include--System--timed_effect_and_item_
 
 Page: [archive_image_records](Include--Texture--archive_image_records)
 
-- [archive_image_records struct ImageHeader](Include--Texture--archive_image_records#struct-imageheader): Header of an image.
+- [archive_image_records struct ImageHeader](Include--Texture--archive_image_records#struct-imageheader): Header of an archived image with its pixel data behind it.
 
 ## Include/Texture/cache_recycleloadrequest.h
 
@@ -3759,8 +3744,8 @@ Page: [player_inventory](Include--Weapons--player_inventory)
 
 Page: [weapon_switch_actions](Include--Weapons--weapon_switch_actions)
 
-- [weapon_switch_actions struct SourceWeaponApplyScaledSideYaw](Include--Weapons--weapon_switch_actions#struct-sourceweaponapplyscaledsideyaw): Source field of the side yaw.
-- [weapon_switch_actions struct Event](Include--Weapons--weapon_switch_actions#struct-event): Side yaw event.
+- [weapon_switch_actions struct SourceWeaponApplyScaledSideYaw](Include--Weapons--weapon_switch_actions#struct-sourceweaponapplyscaledsideyaw): The yaw source of a weapon event, seen up to its speed.
+- [weapon_switch_actions struct Event](Include--Weapons--weapon_switch_actions#struct-event): A side yaw event of a weapon.
 
 ## Include/World/actor_motion_event.h
 
@@ -3773,7 +3758,7 @@ Page: [actor_motion_event](Include--World--actor_motion_event)
 Page: [collision_records](Include--World--collision_records)
 
 - [collision_records struct Block70](Include--World--collision_records#struct-block70): A 112 byte block of words.
-- [collision_records struct CollisionSegmentLimit](Include--World--collision_records#struct-collisionsegmentlimit): Limit value of a collision segment.
+- [collision_records struct CollisionSegmentLimit](Include--World--collision_records#struct-collisionsegmentlimit): Limit record of a collision segment.
 
 ## Include/data_overlay_layouts.h
 
@@ -3794,7 +3779,7 @@ Page: [data_overlay_sn_records](Include--data_overlay_sn_records)
 
 Page: [frontend_symbols](Include--frontend_symbols)
 
-- [frontend_symbols struct CollisionInfoSlot](Include--frontend_symbols#struct-collisioninfoslot): One 32-byte collision slot: the 28-byte collision response followed by 4 bytes the setup table never reads.
+- [frontend_symbols struct CollisionInfoSlot](Include--frontend_symbols#struct-collisioninfoslot): A 32 byte slot holding one collision response.
 
 ## Include/fx.h
 

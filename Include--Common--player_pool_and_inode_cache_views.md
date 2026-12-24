@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Common--player_message_menu) | [Up](Home) | [Next](Include--Common--player_score_table)
+[Prev](Include--Common--player_join_requests) | [Up](Home) | [Next](Include--Common--player_score_table)
 
 # player_pool_and_inode_cache_views
 

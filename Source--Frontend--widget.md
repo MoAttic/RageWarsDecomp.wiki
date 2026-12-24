@@ -600,6 +600,6 @@ Note: The result of the clip intersection is ignored, so the children are drawn 
 
 ## Related
 
-- Uses: [rectangle_draw](Include--Common--rectangle_draw), [resident_event_handler](Include--Common--resident_event_handler), [texture](Include--Common--texture), [widget_texture_retention](Include--Common--widget_texture_retention), [widget_layouts](Include--Frontend--widget_layouts), [player_updatefragtagselection_data](Include--Gfx--player_updatefragtagselection_data), [types](Include--types)
+- Uses: [rectangle_draw](Include--Common--rectangle_draw), [resident_event_handler](Include--Common--resident_event_handler), [texture](Include--Common--texture), [widget_layouts](Include--Frontend--widget_layouts), [player_updatefragtagselection_data](Include--Gfx--player_updatefragtagselection_data), [types](Include--types)
 - Used By: none
 - Related Blobs: none
