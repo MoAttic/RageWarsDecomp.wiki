@@ -26,11 +26,11 @@ Behavior:
 struct Shield
 ```
 
-Shield of an actor that scales and reflects incoming damage.
+Model node that covers a hit, used as the shield of an actor.
 
 Behavior:
 
-- The factor scales the damage the shield takes, and the effect kind selects the reflect response, 4 or 5.
+- The node's damage scaler multiplies the damage taken, and its material type selects the reflect response, 4 or 5.
 
 ### struct Target
 
@@ -38,47 +38,11 @@ Behavior:
 struct Target
 ```
 
-Head of an actor record that names its kind and type.
+Head of an instance record.
 
 Behavior:
 
-- Holds the actor category byte and its 16-bit object type.
-
-### struct ActorEventsComputeDamageScale
-
-```c
-struct ActorEventsComputeDamageScale
-```
-
-Fields of an actor that the damage scale reads.
-
-Behavior:
-
-- Holds the actor position, height, flag word and its player pointer.
-
-### struct NodeEventsStartCameraFadeAtPoint
-
-```c
-struct NodeEventsStartCameraFadeAtPoint
-```
-
-Link of the camera list that the fade event walks.
-
-Behavior:
-
-- Holds the link to the next camera of the list.
-
-### struct ActorEventBitWord
-
-```c
-struct ActorEventBitWord
-```
-
-Word of an actor record that holds its event bits.
-
-Behavior:
-
-- Holds the event bit word at offset 0x2E0.
+- Holds the instance category, its model and texture selectors and its 16-bit object type.
 
 ### struct TripleEventsFireWithinHeightRange
 
@@ -115,30 +79,6 @@ Damage packet passed by value to the area-hit callbacks.
 Behavior:
 
 - Holds the hit radius, the damage amount and a control word whose low byte is the impulse.
-
-### struct EventCallbackEntry
-
-```c
-struct EventCallbackEntry
-```
-
-Entry of the event callback table.
-
-Behavior:
-
-- Holds the handler that Events_DispatchCallback calls for an event kind.
-
-### struct ActorEventsSpawnRiderImpactEffect
-
-```c
-struct ActorEventsSpawnRiderImpactEffect
-```
-
-Actor fields the rider impact effect reads.
-
-Behavior:
-
-- Holds the player pointer at offset 0x1D8.
 
 ### struct Vec4s
 
@@ -749,7 +689,7 @@ Note: DE builds also require actor to be active.
 ### Events_ComputeDamageScale
 
 ```c
-f32 Events_ComputeDamageScale(ActorEventsComputeDamageScale *self, Target *target, CVector3 position, f32 radius, s32 falloff, s32 flags, Shield **found);
+f32 Events_ComputeDamageScale(LevelActor *self, Target *target, CVector3 position, f32 radius, s32 falloff, s32 flags, Shield **found);
 ```
 
 Computes the share of a hit that reaches the victim after shields and distance falloff.
@@ -773,7 +713,7 @@ Returns: The damage multiplier, 0 beyond reach.
 ### Events_SpawnRiderImpactEffect
 
 ```c
-void Events_SpawnRiderImpactEffect(Player *target, ActorEventsSpawnRiderImpactEffect *actor, Triple position, CVector3 direction, s32 kind);
+void Events_SpawnRiderImpactEffect(Player *target, LevelActor *actor, Triple position, CVector3 direction, s32 kind);
 ```
 
 Spawns the deflected-hit spark and event clips for an actor when a player has a rider.
@@ -1479,6 +1419,6 @@ Parameters:
 
 ## Related
 
-- Uses: [Include/Ai/Nav/Patrol/patrol](Include--Ai--Nav--Patrol--patrol), [animationtriggerdefinition](Include--Common--animationtriggerdefinition), [gameplay_sound_table](Include--Common--gameplay_sound_table), [model_tree_region_operations](Include--Common--model_tree_region_operations), [output](Include--Common--output), [particle_lighting](Include--Common--particle_lighting), [runtime_declarations](Include--Common--runtime_declarations), [sharedplayer](Include--Common--sharedplayer), [small_records](Include--Common--small_records), [vector4f](Include--Common--vector4f), [events_layouts](Include--Engine--events_layouts), [rangenode](Include--Render--rangenode), [contact_effect](Include--System--contact_effect), [types](Include--types), [cbarrel](Source--Ai--cbarrel), [gobjinst](Source--Engine--Instance--gobjinst), [Source/Engine/session](Source--Engine--session)
+- Uses: [Include/Ai/Nav/Patrol/patrol](Include--Ai--Nav--Patrol--patrol), [actorresourceheader](Include--Common--actorresourceheader), [animationtriggerdefinition](Include--Common--animationtriggerdefinition), [gameplay_sound_table](Include--Common--gameplay_sound_table), [model_tree_region_operations](Include--Common--model_tree_region_operations), [output](Include--Common--output), [particle_lighting](Include--Common--particle_lighting), [runtime_declarations](Include--Common--runtime_declarations), [sharedplayer](Include--Common--sharedplayer), [small_records](Include--Common--small_records), [vector4f](Include--Common--vector4f), [events_layouts](Include--Engine--events_layouts), [rangenode](Include--Render--rangenode), [contact_effect](Include--System--contact_effect), [types](Include--types), [cbarrel](Source--Ai--cbarrel), [gobjinst](Source--Engine--Instance--gobjinst), [Source/Engine/session](Source--Engine--session)
 - Used By: [actionhit](Source--Ai--Devices--actionhit), [nav](Source--Ai--nav), [gobjinst](Source--Engine--Instance--gobjinst), [instcol](Source--Engine--Unicol--instcol), [geometry](Source--Engine--geometry), [particle](Source--Engine--particle), [playerstate](Source--Menu--Misc--playerstate)
 - Related Blobs: none

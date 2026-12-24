@@ -278,7 +278,7 @@ Parameters:
 ### Node_DrawButtonImage
 
 ```c
-void Node_DrawButtonImage(ButtonWidget *widget, sm_dldc args);
+void Node_DrawButtonImage(DraftWidget *widget, sm_dldc args);
 ```
 
 Renders the image of a button that matches its interaction state.
@@ -289,7 +289,7 @@ Behavior:
 
 Parameters:
 
-- `widget`: button widget with its three image pointers.
+- `widget`: button widget with its normal, selected and disabled images.
 - `args`: draw context passed by value: position, scale and state flags.
 
 ### Node_DrawClippedChildren
@@ -1455,6 +1455,6 @@ Returns: always 0.
 
 ## Related
 
-- Uses: [type_text_event_table](Include--Data--Ui--type_text_event_table), [archivedata](Include--Frontend--archivedata), [node_layouts](Include--Frontend--node_layouts), [resmgr_string_memory](Include--Resmgr--resmgr_string_memory), [types](Include--types), [N64_Eng](Source--Ui--Quag--N64_Eng)
+- Uses: [type_text_event_table](Include--Data--Ui--type_text_event_table), [archivedata](Include--Frontend--archivedata), [node_layouts](Include--Frontend--node_layouts), [widget_layouts](Include--Frontend--widget_layouts), [resmgr_string_memory](Include--Resmgr--resmgr_string_memory), [types](Include--types), [N64_Eng](Source--Ui--Quag--N64_Eng)
 - Used By: none
 - Related Blobs: none

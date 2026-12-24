@@ -14,11 +14,11 @@ Source: `Include/Ovlgame/player_layouts.h`
 struct RespawnPlayer
 ```
 
-Player fields reset on respawn.
+Player record as the respawn reset sees it.
 
 Behavior:
 
-- Respawn MUST restore health and clear timers, effects and the carried object. Unnamed spans belong to fields of struct Player that respawn does not touch.
+- Respawn MUST restore health and clear timers, effects and the carried object through the canonical player record.
 
 ## Functions
 
@@ -28,6 +28,6 @@ None.
 
 ## Related
 
-- Uses: [types](Include--types)
+- Uses: [aiprofile](Include--Common--aiprofile), [types](Include--types)
 - Used By: [Source/Ovlgame/player](Source--Ovlgame--player)
 - Related Blobs: none

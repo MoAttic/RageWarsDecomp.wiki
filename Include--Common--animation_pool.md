@@ -14,23 +14,23 @@ Source: `Include/Common/animation_pool.h`
 struct EffectDesc
 ```
 
-No docblock yet.
+Description of a scene effect to spawn, laid out as a level actor.
 
 Behavior:
 
-- Description of a scene effect to spawn. Holds the effect id, position, owner, count, direction, color, scale and variant.
+- A spawn reads the model index from kind, the model id from type, the definition, the owner from model, position0, the heading from yaw, the offset from position1 and the extent from scale.
 
-### struct RecordAnimPoolSpawnAnimationObject
+### struct CROMObjectInfo
 
 ```c
-struct RecordAnimPoolSpawnAnimationObject
+struct CROMObjectInfo
 ```
 
-No docblock yet.
+Object information record of an animation object.
 
 Behavior:
 
-- Animation object view read when spawning from the animation pool. Exposes a count and an angle at offset 0x1C.
+- Spawning from the animation pool takes the definition index from variation and the packed size factor from unitScale.
 
 ### struct Six
 
@@ -62,11 +62,11 @@ Behavior:
 struct AnimationBlendEntry
 ```
 
-No docblock yet.
+Blend parameters of a transition into an animation.
 
 Behavior:
 
-- Eight byte easing parameters returned for a motion animation segment. Holds the frame count and the start and end values.
+- A nonzero frame count starts a blend that eases between the start and end values.
 
 ## Functions
 
@@ -76,6 +76,6 @@ None.
 
 ## Related
 
-- Uses: [runtime_declarations](Include--Common--runtime_declarations), [sharedplayer](Include--Common--sharedplayer), [world](Include--Common--world), [types](Include--types)
+- Uses: [level_actor](Include--Common--level_actor), [runtime_declarations](Include--Common--runtime_declarations), [sharedplayer](Include--Common--sharedplayer), [world](Include--Common--world), [types](Include--types)
 - Used By: [rangenode](Include--Render--rangenode), [GAState](Source--Engine--Anim--GAState), [gobjinst](Source--Engine--Instance--gobjinst), [animpool](Source--Engine--animpool), [contpad](Source--Engine--contpad)
 - Related Blobs: none

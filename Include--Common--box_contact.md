@@ -26,35 +26,15 @@ Behavior:
 struct BoxContactActor
 ```
 
-No docblock yet.
+A level actor as the box contact tests receive it.
 
 Behavior:
 
-- Views the parts of an actor that box contact tests read, including its scale, transform, bones, bounding box and part mask.
+- The tests read its kind, scale, transform, bone matrices, bounds, part mask and linked actor.
 
-### struct ContactProjectile
+Invariants:
 
-```c
-struct ContactProjectile
-```
-
-No docblock yet.
-
-Behavior:
-
-- Views a projectile for contact tests, holding its type, position, color, owning actor, remaining ticks and last actor hit.
-
-### struct BoxContactMaterial
-
-```c
-struct BoxContactMaterial
-```
-
-No docblock yet.
-
-Behavior:
-
-- Describes the surface material a contact ray can strike, with its flags, primary and alternate kind and response factor.
+- Starts at the first byte of a LevelActor.
 
 ### struct BoxContactTransform
 
@@ -66,7 +46,11 @@ No docblock yet.
 
 Behavior:
 
-- Describes one collision part with its eight box corners, a sphere radius, flags and the part mask it belongs to.
+- Describes one collision part of a model with its eight box corners, a sphere radius, node data and the part mask it belongs to.
+
+Invariants:
+
+- The layout is that of ModelBoneRecord.
 
 ### struct BoxContactPolygon
 
@@ -78,7 +62,11 @@ No docblock yet.
 
 Behavior:
 
-- Records one contact result with its surface type, response, hit point, normal, struck actor and the part transform that was hit.
+- Records one contact result with its surface type, response, polygon, struck actor and the part transform that was hit.
+
+Invariants:
+
+- The layout is that of the Polygon record inside ActorMotion.
 
 ### struct BoxContactPartTable
 
@@ -98,11 +86,15 @@ Behavior:
 struct BoxContactRay
 ```
 
-No docblock yet.
+A moving sweep as the box contact tests see it.
 
 Behavior:
 
-- Holds a contact ray with its start, end, direction, bounds and slack, plus the nearest polygon hit found so far.
+- Holds the sweep settings, start, end, direction, bounds and slack, plus the nearest polygon hit found so far.
+
+Invariants:
+
+- The layout is that of ActorMotion up to and including its contact record, which nearest covers.
 
 ### struct ContactEffectStyle
 
@@ -124,6 +116,6 @@ None.
 
 ## Related
 
-- Uses: [sharedplayer](Include--Common--sharedplayer), [types](Include--types)
+- Uses: [ccollisioninfo2_t](Include--Common--ccollisioninfo2_t), [level_actor](Include--Common--level_actor), [sharedplayer](Include--Common--sharedplayer), [types](Include--types)
 - Used By: [legacy_collision_actor](Include--Common--legacy_collision_actor), [motion_step](Include--Common--motion_step), [rendersortrecord](Include--Common--rendersortrecord), [attack_selectweightedattackbehavior](Include--Game--attack_selectweightedattackbehavior), [contact_effect](Include--System--contact_effect), [engine_data_source](Include--System--engine_data_source), [instcol](Source--Engine--Unicol--instcol)
 - Related Blobs: none

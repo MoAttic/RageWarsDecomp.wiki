@@ -193,5 +193,5 @@ None.
 ## Related
 
 - Uses: [actor_definition](Include--Common--actor_definition), [ccollisioninfo2_t](Include--Common--ccollisioninfo2_t), [characterselectionroot](Include--Common--characterselectionroot), [particle_lighting](Include--Common--particle_lighting), [resident_event_handler](Include--Common--resident_event_handler), [sharedplayer](Include--Common--sharedplayer), [small_records](Include--Common--small_records), [vector4f](Include--Common--vector4f), [types](Include--types)
-- Used By: [runtime_declarations](Include--Common--runtime_declarations), [world](Include--Common--world), [Source/Data/Overlays/Weaponslot/constants](Source--Data--Overlays--Weaponslot--constants), [gobjinst](Source--Engine--Instance--gobjinst), [simpinst](Source--Engine--Instance--simpinst), [particle](Source--Engine--particle)
+- Used By: [runtime_declarations](Include--Common--runtime_declarations), [world](Include--Common--world), [Source/Data/Overlays/Weaponslot/constants](Source--Data--Overlays--Weaponslot--constants), [gobjinst](Source--Engine--Instance--gobjinst), [simpinst](Source--Engine--Instance--simpinst), [instcol](Source--Engine--Unicol--instcol), [particle](Source--Engine--particle)
 - Related Blobs: none

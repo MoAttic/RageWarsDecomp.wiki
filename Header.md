@@ -261,13 +261,9 @@ Page: [camera_layouts](Include--Camera--camera_layouts)
 Page: [collision_sweep_views](Include--Camera--collision_sweep_views)
 
 - [collision_sweep_views struct UnicolMotionSettings](Include--Camera--collision_sweep_views#struct-unicolmotionsettings): How an actor's motion reacts to the ground and to other actors.
-- [collision_sweep_views struct Access_s32_C4](Include--Camera--collision_sweep_views#struct-access_s32_c4): A word at offset 0xC4 of a collision actor.
-- [collision_sweep_views struct Access_s32_D0](Include--Camera--collision_sweep_views#struct-access_s32_d0): A word at offset 0xD0 of a collision actor.
 - [collision_sweep_views struct Group](Include--Camera--collision_sweep_views#struct-group): A group of actors with a lead and its members.
 - [collision_sweep_views struct VectorPair](Include--Camera--collision_sweep_views#struct-vectorpair): Two vectors, the start and the end of a sweep.
 - [collision_sweep_views struct CollisionSweepWork](Include--Camera--collision_sweep_views#struct-collisionsweepwork): Scratch space of one collision sweep.
-- [collision_sweep_views struct UnicolCurrentActorRoom](Include--Camera--collision_sweep_views#struct-unicolcurrentactorroom): The room position of the actor being moved.
-- [collision_sweep_views struct Access_s8_E6](Include--Camera--collision_sweep_views#struct-access_s8_e6): A byte at offset 0xE6 of a collision actor.
 
 ## Include/Camera/fade_and_color_blend_views.h
 
@@ -325,16 +321,11 @@ Page: [actorresourceheader](Include--Common--actorresourceheader)
 
 Page: [ai_behaviour_types](Include--Common--ai_behaviour_types)
 
-- [ai_behaviour_types struct Behaviour](Include--Common--ai_behaviour_types#struct-behaviour): No docblock yet.
-- [ai_behaviour_types struct PitchProfile](Include--Common--ai_behaviour_types#struct-pitchprofile): No docblock yet.
-- [ai_behaviour_types struct PitchModel](Include--Common--ai_behaviour_types#struct-pitchmodel): No docblock yet.
-- [ai_behaviour_types struct PitchPlayer](Include--Common--ai_behaviour_types#struct-pitchplayer): No docblock yet.
-- [ai_behaviour_types struct PitchTarget](Include--Common--ai_behaviour_types#struct-pitchtarget): No docblock yet.
-- [ai_behaviour_types struct PitchBrain](Include--Common--ai_behaviour_types#struct-pitchbrain): No docblock yet.
-- [ai_behaviour_types struct AiTarget](Include--Common--ai_behaviour_types#struct-aitarget): No docblock yet.
-- [ai_behaviour_types struct AiBehaviourEntry](Include--Common--ai_behaviour_types#struct-aibehaviourentry): No docblock yet.
-- [ai_behaviour_types struct AiBehaviourTable](Include--Common--ai_behaviour_types#struct-aibehaviourtable): No docblock yet.
-- [ai_behaviour_types struct AiController](Include--Common--ai_behaviour_types#struct-aicontroller): No docblock yet.
+- [ai_behaviour_types struct Behaviour](Include--Common--ai_behaviour_types#struct-behaviour): Behaviour a computer player is running: the leading words of its behaviour table entry.
+- [ai_behaviour_types struct AiTarget](Include--Common--ai_behaviour_types#struct-aitarget): Candidate target of a computer player, laid over the record of a player.
+- [ai_behaviour_types struct AiBehaviourEntry](Include--Common--ai_behaviour_types#struct-aibehaviourentry): One entry of an AI behaviour table.
+- [ai_behaviour_types struct AiBehaviourTable](Include--Common--ai_behaviour_types#struct-aibehaviourtable): Linked table of AI behaviours or weapon animations.
+- [ai_behaviour_types struct AiController](Include--Common--ai_behaviour_types#struct-aicontroller): State of one computer controlled player: route, targets, wheel rays, aim solver and action timers.
 
 ## Include/Common/aiprofile.h
 
@@ -397,11 +388,11 @@ Page: [animation](Include--Common--animation)
 
 Page: [animation_pool](Include--Common--animation_pool)
 
-- [animation_pool struct EffectDesc](Include--Common--animation_pool#struct-effectdesc): No docblock yet.
-- [animation_pool struct RecordAnimPoolSpawnAnimationObject](Include--Common--animation_pool#struct-recordanimpoolspawnanimationobject): No docblock yet.
+- [animation_pool struct EffectDesc](Include--Common--animation_pool#struct-effectdesc): Description of a scene effect to spawn, laid out as a level actor.
+- [animation_pool struct CROMObjectInfo](Include--Common--animation_pool#struct-cromobjectinfo): Object information record of an animation object.
 - [animation_pool struct Six](Include--Common--animation_pool#struct-six): No docblock yet.
 - [animation_pool struct ResourceEntry](Include--Common--animation_pool#struct-resourceentry): No docblock yet.
-- [animation_pool struct AnimationBlendEntry](Include--Common--animation_pool#struct-animationblendentry): No docblock yet.
+- [animation_pool struct AnimationBlendEntry](Include--Common--animation_pool#struct-animationblendentry): Blend parameters of a transition into an animation.
 
 ## Include/Common/animationtriggerdefinition.h
 
@@ -450,18 +441,13 @@ Page: [approachlocation](Include--Common--approachlocation)
 
 Page: [archive_chunk_images](Include--Common--archive_chunk_images)
 
-- [archive_chunk_images struct ArchiveOwnedImageSlot](Include--Common--archive_chunk_images#struct-archiveownedimageslot): No docblock yet.
-- [archive_chunk_images struct ResourceFrontendUpdateImageReleaseTimers](Include--Common--archive_chunk_images#struct-resourcefrontendupdateimagereleasetimers): No docblock yet.
 - [archive_chunk_images struct TimerFrontendUpdateImageReleaseTimers](Include--Common--archive_chunk_images#struct-timerfrontendupdateimagereleasetimers): No docblock yet.
 - [archive_chunk_images struct ArchiveImageReleasePool](Include--Common--archive_chunk_images#struct-archiveimagereleasepool): No docblock yet.
-- [archive_chunk_images struct ArchiveOwnedImageEntry](Include--Common--archive_chunk_images#struct-archiveownedimageentry): No docblock yet.
 - [archive_chunk_images struct PoolFrontendReleaseActiveChunkImages](Include--Common--archive_chunk_images#struct-poolfrontendreleaseactivechunkimages): No docblock yet.
 - [archive_chunk_images struct Style](Include--Common--archive_chunk_images#struct-style): No docblock yet.
 - [archive_chunk_images struct UiWidget](Include--Common--archive_chunk_images#struct-uiwidget): No docblock yet.
 - [archive_chunk_images struct ArchiveTextureEntry](Include--Common--archive_chunk_images#struct-archivetextureentry): No docblock yet.
 - [archive_chunk_images struct FileHeader](Include--Common--archive_chunk_images#struct-fileheader): No docblock yet.
-- [archive_chunk_images struct Pair2C](Include--Common--archive_chunk_images#struct-pair2c): No docblock yet.
-- [archive_chunk_images struct ButtonWidget](Include--Common--archive_chunk_images#struct-buttonwidget): No docblock yet.
 
 ## Include/Common/argb_color.h
 
@@ -522,13 +508,11 @@ Page: [audio_voice_allocation](Include--Common--audio_voice_allocation)
 Page: [box_contact](Include--Common--box_contact)
 
 - [box_contact struct BoxContactBone](Include--Common--box_contact#struct-boxcontactbone): No docblock yet.
-- [box_contact struct BoxContactActor](Include--Common--box_contact#struct-boxcontactactor): No docblock yet.
-- [box_contact struct ContactProjectile](Include--Common--box_contact#struct-contactprojectile): No docblock yet.
-- [box_contact struct BoxContactMaterial](Include--Common--box_contact#struct-boxcontactmaterial): No docblock yet.
+- [box_contact struct BoxContactActor](Include--Common--box_contact#struct-boxcontactactor): A level actor as the box contact tests receive it.
 - [box_contact struct BoxContactTransform](Include--Common--box_contact#struct-boxcontacttransform): No docblock yet.
 - [box_contact struct BoxContactPolygon](Include--Common--box_contact#struct-boxcontactpolygon): No docblock yet.
 - [box_contact struct BoxContactPartTable](Include--Common--box_contact#struct-boxcontactparttable): No docblock yet.
-- [box_contact struct BoxContactRay](Include--Common--box_contact#struct-boxcontactray): No docblock yet.
+- [box_contact struct BoxContactRay](Include--Common--box_contact#struct-boxcontactray): A moving sweep as the box contact tests see it.
 - [box_contact struct ContactEffectStyle](Include--Common--box_contact#struct-contacteffectstyle): No docblock yet.
 
 ## Include/Common/brain.h
@@ -680,34 +664,18 @@ Page: [format](Include--Common--format)
 
 Page: [frag_tag_scores](Include--Common--frag_tag_scores)
 
-- [frag_tag_scores struct Scores](Include--Common--frag_tag_scores#struct-scores): No docblock yet.
-- [frag_tag_scores struct FragTagPlayerListNode](Include--Common--frag_tag_scores#struct-fragtagplayerlistnode): No docblock yet.
-- [frag_tag_scores struct Root](Include--Common--frag_tag_scores#struct-root): No docblock yet.
-- [frag_tag_scores struct ObjRecV6](Include--Common--frag_tag_scores#struct-objrecv6): No docblock yet.
-- [frag_tag_scores struct HudGlobals](Include--Common--frag_tag_scores#struct-hudglobals): No docblock yet.
-- [frag_tag_scores struct SubActor](Include--Common--frag_tag_scores#struct-subactor): No docblock yet.
-- [frag_tag_scores struct PlayerDamageVisualState](Include--Common--frag_tag_scores#struct-playerdamagevisualstate): No docblock yet.
-- [frag_tag_scores struct WorldWeaponsUpdateWorldPlayers](Include--Common--frag_tag_scores#struct-worldweaponsupdateworldplayers): No docblock yet.
-- [frag_tag_scores struct Receiver](Include--Common--frag_tag_scores#struct-receiver): No docblock yet.
-- [frag_tag_scores struct CPlayerDamageOverTime_t](Include--Common--frag_tag_scores#struct-cplayerdamageovertime_t): No docblock yet.
-- [frag_tag_scores struct PlayerWorldActorTables](Include--Common--frag_tag_scores#struct-playerworldactortables): No docblock yet.
-- [frag_tag_scores struct ViewState](Include--Common--frag_tag_scores#struct-viewstate): No docblock yet.
-- [frag_tag_scores struct IntegerStateB4C](Include--Common--frag_tag_scores#struct-integerstateb4c): No docblock yet.
-- [frag_tag_scores struct Game](Include--Common--frag_tag_scores#struct-game): No docblock yet.
-- [frag_tag_scores struct ActorNode](Include--Common--frag_tag_scores#struct-actornode): No docblock yet.
-- [frag_tag_scores struct TransientPlayerWorldCounts](Include--Common--frag_tag_scores#struct-transientplayerworldcounts): No docblock yet.
-- [frag_tag_scores struct MenuWeaponsUpdateWorldPlayers](Include--Common--frag_tag_scores#struct-menuweaponsupdateworldplayers): No docblock yet.
-- [frag_tag_scores struct TransientPlayerDamagePacket](Include--Common--frag_tag_scores#struct-transientplayerdamagepacket): No docblock yet.
-- [frag_tag_scores struct Stats](Include--Common--frag_tag_scores#struct-stats): No docblock yet.
-- [frag_tag_scores struct HudState](Include--Common--frag_tag_scores#struct-hudstate): No docblock yet.
-- [frag_tag_scores struct Player16C0](Include--Common--frag_tag_scores#struct-player16c0): No docblock yet.
-- [frag_tag_scores struct Inventory](Include--Common--frag_tag_scores#struct-inventory): No docblock yet.
-- [frag_tag_scores struct PlayerResourceHandle](Include--Common--frag_tag_scores#struct-playerresourcehandle): No docblock yet.
-- [frag_tag_scores struct ObjRecV5](Include--Common--frag_tag_scores#struct-objrecv5): No docblock yet.
-- [frag_tag_scores struct Round](Include--Common--frag_tag_scores#struct-round): No docblock yet.
-- [frag_tag_scores struct ForcePlayer](Include--Common--frag_tag_scores#struct-forceplayer): No docblock yet.
-- [frag_tag_scores struct ForcePlayerList](Include--Common--frag_tag_scores#struct-forceplayerlist): No docblock yet.
-- [frag_tag_scores struct ForceBody](Include--Common--frag_tag_scores#struct-forcebody): No docblock yet.
+- [frag_tag_scores struct HudGlobals](Include--Common--frag_tag_scores#struct-hudglobals): Heads up display globals at the sprite mode word.
+- [frag_tag_scores struct PlayerDamageVisualState](Include--Common--frag_tag_scores#struct-playerdamagevisualstate): Player damage state and health that drive the damage visuals.
+- [frag_tag_scores struct WorldWeaponsUpdateWorldPlayers](Include--Common--frag_tag_scores#struct-worldweaponsupdateworldplayers): World record words past the player list.
+- [frag_tag_scores struct Receiver](Include--Common--frag_tag_scores#struct-receiver): Receiving end of a transfer inside a player record.
+- [frag_tag_scores struct CPlayerDamageOverTime_t](Include--Common--frag_tag_scores#struct-cplayerdamageovertime_t): A damage over time effect on a player.
+- [frag_tag_scores struct IntegerStateB4C](Include--Common--frag_tag_scores#struct-integerstateb4c): World record lists of the players that can receive an interaction.
+- [frag_tag_scores struct Game](Include--Common--frag_tag_scores#struct-game): State of the running round: the state word and its rules.
+- [frag_tag_scores struct MenuWeaponsUpdateWorldPlayers](Include--Common--frag_tag_scores#struct-menuweaponsupdateworldplayers): Match words the player update reads before it opens the frontend.
+- [frag_tag_scores struct TransientPlayerDamagePacket](Include--Common--frag_tag_scores#struct-transientplayerdamagepacket): A hit on a player: who dealt it and how much.
+- [frag_tag_scores struct HudState](Include--Common--frag_tag_scores#struct-hudstate): Countdown timer record that starts at the display state byte.
+- [frag_tag_scores struct Player16C0](Include--Common--frag_tag_scores#struct-player16c0): Marker matrices of a player record.
+- [frag_tag_scores struct Inventory](Include--Common--frag_tag_scores#struct-inventory): Ammo counts inside a player record.
 
 ## Include/Common/frontend_video_mode.h
 
@@ -767,14 +735,11 @@ Page: [gameplay_movement](Include--Common--gameplay_movement)
 
 Page: [gameplay_reactions](Include--Common--gameplay_reactions)
 
-- [gameplay_reactions struct CDamageInfo_t](Include--Common--gameplay_reactions#struct-cdamageinfo_t): No docblock yet.
-- [gameplay_reactions struct Shared_ReactionObjectKind](Include--Common--gameplay_reactions#struct-shared_reactionobjectkind): No docblock yet.
-- [gameplay_reactions struct Shared_ReactionActor](Include--Common--gameplay_reactions#struct-shared_reactionactor): No docblock yet.
-- [gameplay_reactions struct Shared_ReactionPlayer](Include--Common--gameplay_reactions#struct-shared_reactionplayer): No docblock yet.
-- [gameplay_reactions struct Shared_ReactionFlags](Include--Common--gameplay_reactions#struct-shared_reactionflags): No docblock yet.
-- [gameplay_reactions struct Shared_ReactionPlayerIndex](Include--Common--gameplay_reactions#struct-shared_reactionplayerindex): No docblock yet.
-- [gameplay_reactions struct Shared_ReactionStatistics](Include--Common--gameplay_reactions#struct-shared_reactionstatistics): No docblock yet.
-- [gameplay_reactions struct Shared_ReactionPlayerRecord](Include--Common--gameplay_reactions#struct-shared_reactionplayerrecord): No docblock yet.
+- [gameplay_reactions struct CDamageInfo_t](Include--Common--gameplay_reactions#struct-cdamageinfo_t): Damage request handed to a damage hook.
+- [gameplay_reactions struct Shared_ReactionObjectKind](Include--Common--gameplay_reactions#struct-shared_reactionobjectkind): Leading bytes of a level actor that classify it.
+- [gameplay_reactions struct Shared_ReactionActor](Include--Common--gameplay_reactions#struct-shared_reactionactor): Level actor as seen by damage and reaction code.
+- [gameplay_reactions struct Shared_ReactionPlayer](Include--Common--gameplay_reactions#struct-shared_reactionplayer): Player record as seen by damage and reaction code.
+- [gameplay_reactions struct Shared_ReactionFlags](Include--Common--gameplay_reactions#struct-shared_reactionflags): Attributes of a level model record.
 
 ## Include/Common/gameplay_settings.h
 
@@ -1105,28 +1070,13 @@ Page: [mtx](Include--Common--mtx)
 
 Page: [multiplayeroptions](Include--Common--multiplayeroptions)
 
-- [multiplayeroptions struct BodyPlayerUpdateStandingState](Include--Common--multiplayeroptions#struct-bodyplayerupdatestandingstate): No docblock yet.
-- [multiplayeroptions struct BodyPlayerUpdateWadingState](Include--Common--multiplayeroptions#struct-bodyplayerupdatewadingstate): No docblock yet.
-- [multiplayeroptions struct BodyPlayerUpdateFloatingState](Include--Common--multiplayeroptions#struct-bodyplayerupdatefloatingstate): No docblock yet.
-- [multiplayeroptions struct Tuning](Include--Common--multiplayeroptions#struct-tuning): No docblock yet.
-- [multiplayeroptions struct ActorHealthDefinition](Include--Common--multiplayeroptions#struct-actorhealthdefinition): No docblock yet.
-- [multiplayeroptions struct PickupHealthActorDefinition](Include--Common--multiplayeroptions#struct-pickuphealthactordefinition): No docblock yet.
-- [multiplayeroptions struct MovementDescriptor](Include--Common--multiplayeroptions#struct-movementdescriptor): No docblock yet.
-- [multiplayeroptions struct PlayerWeaponsUpdatePlayerCamera](Include--Common--multiplayeroptions#struct-playerweaponsupdateplayercamera): No docblock yet.
-- [multiplayeroptions struct BodyWeaponsUpdatePlayerCamera](Include--Common--multiplayeroptions#struct-bodyweaponsupdateplayercamera): No docblock yet.
-- [multiplayeroptions struct PlayerViewSavedBytes](Include--Common--multiplayeroptions#struct-playerviewsavedbytes): No docblock yet.
-- [multiplayeroptions struct Shared_HudOwner](Include--Common--multiplayeroptions#struct-shared_hudowner): No docblock yet.
-- [multiplayeroptions struct Shared_HudPlayer](Include--Common--multiplayeroptions#struct-shared_hudplayer): No docblock yet.
-- [multiplayeroptions struct SharedMovement](Include--Common--multiplayeroptions#struct-sharedmovement): No docblock yet.
-- [multiplayeroptions struct DraftAimPlayer](Include--Common--multiplayeroptions#struct-draftaimplayer): No docblock yet.
-- [multiplayeroptions struct DraftAimWeapon](Include--Common--multiplayeroptions#struct-draftaimweapon): No docblock yet.
-- [multiplayeroptions struct ThrowDefinition](Include--Common--multiplayeroptions#struct-throwdefinition): No docblock yet.
-- [multiplayeroptions struct ThrowState](Include--Common--multiplayeroptions#struct-throwstate): No docblock yet.
-- [multiplayeroptions struct ThrowActor](Include--Common--multiplayeroptions#struct-throwactor): No docblock yet.
-- [multiplayeroptions struct ThrowPlayer](Include--Common--multiplayeroptions#struct-throwplayer): No docblock yet.
-- [multiplayeroptions struct ThrowPosition](Include--Common--multiplayeroptions#struct-throwposition): No docblock yet.
-- [multiplayeroptions struct PowerHudAnimation](Include--Common--multiplayeroptions#struct-powerhudanimation): No docblock yet.
-- [multiplayeroptions struct PowerHudPlayer](Include--Common--multiplayeroptions#struct-powerhudplayer): No docblock yet.
+- [multiplayeroptions struct SharedMovement](Include--Common--multiplayeroptions#struct-sharedmovement): Movement tuning of one movement mode.
+- [multiplayeroptions struct Tuning](Include--Common--multiplayeroptions#struct-tuning): Movement tuning read by the climb and swim states.
+- [multiplayeroptions struct ActorHealthDefinition](Include--Common--multiplayeroptions#struct-actorhealthdefinition): Actor definition that carries a health word.
+- [multiplayeroptions struct PickupHealthActorDefinition](Include--Common--multiplayeroptions#struct-pickuphealthactordefinition): Pickup definition that carries a health half word.
+- [multiplayeroptions struct MovementDescriptor](Include--Common--multiplayeroptions#struct-movementdescriptor): Character definition as read by movement and pickup setup.
+- [multiplayeroptions struct DraftAimWeapon](Include--Common--multiplayeroptions#struct-draftaimweapon): Leading part of a weapon information record.
+- [multiplayeroptions struct HudTickerWords](Include--Common--multiplayeroptions#struct-hudtickerwords): Words the heads up display keeps in the player record beyond those the record names.
 
 ## Include/Common/name.h
 
@@ -1135,16 +1085,12 @@ Page: [name](Include--Common--name)
 - [name struct Name](Include--Common--name#struct-name): No docblock yet.
 - [name struct PakDisplayName](Include--Common--name#struct-pakdisplayname): No docblock yet.
 - [name struct PakNoteText](Include--Common--name#struct-paknotetext): No docblock yet.
-- [name struct PakProfilePanelState](Include--Common--name#struct-pakprofilepanelstate): No docblock yet.
+- [name struct PakProfilePanelState](Include--Common--name#struct-pakprofilepanelstate): The pak profile panel of one player: menu state, profile records, note and name lists and the name entry cursor.
 - [name struct PakMenuLink](Include--Common--name#struct-pakmenulink): No docblock yet.
 - [name struct PakSavePacket](Include--Common--name#struct-paksavepacket): No docblock yet.
 - [name struct PakMenuController](Include--Common--name#struct-pakmenucontroller): No docblock yet.
-- [name struct Char](Include--Common--name#struct-char): No docblock yet.
-- [name struct RecordPAKInterfaceReassignLocalProfiles](Include--Common--name#struct-recordpakinterfacereassignlocalprofiles): No docblock yet.
-- [name struct Shared_Item](Include--Common--name#struct-shared_item): No docblock yet.
-- [name struct MatchSetupGlobals](Include--Common--name#struct-matchsetupglobals): No docblock yet.
-- [name struct ItemFrontendRelabelSlotRows](Include--Common--name#struct-itemfrontendrelabelslotrows): No docblock yet.
-- [name struct Blk](Include--Common--name#struct-blk): No docblock yet.
+- [name struct Shared_Item](Include--Common--name#struct-shared_item): A name entry letter widget: the widget header, three navigation links and the next letter.
+- [name struct ItemFrontendRelabelSlotRows](Include--Common--name#struct-itemfrontendrelabelslotrows): One frontend slot row widget and its label child.
 
 ## Include/Common/navigation_actor_search_views.h
 
@@ -1405,9 +1351,8 @@ Page: [propgeometry](Include--Common--propgeometry)
 
 - [propgeometry struct PackedPlacedPropDefinition](Include--Common--propgeometry#struct-packedplacedpropdefinition): No docblock yet.
 - [propgeometry struct PlacedPropRecord](Include--Common--propgeometry#struct-placedproprecord): No docblock yet.
-- [propgeometry struct PropGeometry](Include--Common--propgeometry#struct-propgeometry): No docblock yet.
 - [propgeometry struct StaticModelAnimationDescriptor](Include--Common--propgeometry#struct-staticmodelanimationdescriptor): No docblock yet.
-- [propgeometry struct ResourceOwner](Include--Common--propgeometry#struct-resourceowner): No docblock yet.
+- [propgeometry struct ResourceOwner](Include--Common--propgeometry#struct-resourceowner): Static instance seen as the owner of its cached model geometry.
 
 ## Include/Common/rec.h
 
@@ -1948,15 +1893,15 @@ Page: [weapon_unlock_presets](Include--Common--weapon_unlock_presets)
 Page: [widget_tree](Include--Common--widget_tree)
 
 - [widget_tree struct WidgetRect](Include--Common--widget_tree#struct-widgetrect): No docblock yet.
-- [widget_tree struct WidgetTreeNode](Include--Common--widget_tree#struct-widgettreenode): No docblock yet.
+- [widget_tree struct WidgetTreeNode](Include--Common--widget_tree#struct-widgettreenode): A widget seen as a node of the screen tree: links, id, type, bounds and transform.
 - [widget_tree struct NodeFrontendReplaceWidgetLinks](Include--Common--widget_tree#struct-nodefrontendreplacewidgetlinks): No docblock yet.
-- [widget_tree struct WidgetNode](Include--Common--widget_tree#struct-widgetnode): No docblock yet.
-- [widget_tree struct WidgetFrontendDrawImageWidget](Include--Common--widget_tree#struct-widgetfrontenddrawimagewidget): No docblock yet.
-- [widget_tree struct WidgetLayout](Include--Common--widget_tree#struct-widgetlayout): No docblock yet.
-- [widget_tree struct Tree](Include--Common--widget_tree#struct-tree): No docblock yet.
-- [widget_tree struct t_dldc](Include--Common--widget_tree#struct-t_dldc): No docblock yet.
-- [widget_tree struct WidgetFrontendUpdateSliderGeometry](Include--Common--widget_tree#struct-widgetfrontendupdateslidergeometry): No docblock yet.
-- [widget_tree struct Slider](Include--Common--widget_tree#struct-slider): No docblock yet.
+- [widget_tree struct WidgetNode](Include--Common--widget_tree#struct-widgetnode): A widget seen as a link of its parent chain, with its resource id, flags and position.
+- [widget_tree struct WidgetFrontendDrawImageWidget](Include--Common--widget_tree#struct-widgetfrontenddrawimagewidget): An image widget: the common widget header followed by its image number.
+- [widget_tree struct WidgetLayout](Include--Common--widget_tree#struct-widgetlayout): A widget header followed by four corner colours, as bounds layout and gradient drawing read it.
+- [widget_tree struct Tree](Include--Common--widget_tree#struct-tree): A widget seen by the tree edit functions: links, id, type, flags and position.
+- [widget_tree struct t_dldc](Include--Common--widget_tree#struct-t_dldc): A draw context: origin, flags, scale, alpha and clip region.
+- [widget_tree struct WidgetFrontendUpdateSliderGeometry](Include--Common--widget_tree#struct-widgetfrontendupdateslidergeometry): A slider part widget, read and resized through its position and size.
+- [widget_tree struct Slider](Include--Common--widget_tree#struct-slider): A slider widget: the widget header and data words followed by its range, value, track bounds and parts.
 - [widget_tree struct BatchRec](Include--Common--widget_tree#struct-batchrec): No docblock yet.
 
 ## Include/Common/world.h
@@ -2221,7 +2166,6 @@ Page: [rest_source_records](Include--Data--rest_source_records)
 - [rest_source_records struct RestDecimalPowersPool793](Include--Data--rest_source_records#struct-restdecimalpowerspool793): Decimal powers table with a prefix and tail.
 - [rest_source_records struct Ovldat10EncodedWordsBlock17AfterLayout](Include--Data--rest_source_records#struct-ovldat10encodedwordsblock17afterlayout): Linker records that follow the block 17 of the tenth overlay data.
 - [rest_source_records struct Ovldat10EncodedWordsBlock17MidLayout](Include--Data--rest_source_records#struct-ovldat10encodedwordsblock17midlayout): Linker records in the middle of block 17 of the tenth overlay data.
-- [rest_source_records struct Ovldat10EncodedWordsBlock14RestLayout](Include--Data--rest_source_records#struct-ovldat10encodedwordsblock14restlayout): Linker records of block 14 of the tenth overlay data.
 - [rest_source_records struct Ovldat10EncodedWordsBlock3Layout](Include--Data--rest_source_records#struct-ovldat10encodedwordsblock3layout): Linker records of block 3 of the tenth overlay data.
 - [rest_source_records struct Ovldat10EncodedWordsBlock4Layout](Include--Data--rest_source_records#struct-ovldat10encodedwordsblock4layout): Linker records of block 4 of the tenth overlay data.
 - [rest_source_records struct Ovldat10EncodedWordsBlock8Layout](Include--Data--rest_source_records#struct-ovldat10encodedwordsblock8layout): Linker records of block 8 of the tenth overlay data.
@@ -2460,16 +2404,11 @@ Page: [debug_value_labels](Include--Engine--debug_value_labels)
 Page: [events](Source--Engine--events)
 
 - [events struct Extra](Source--Engine--events#struct-extra): Effect id and scale pair.
-- [events struct Shield](Source--Engine--events#struct-shield): Shield of an actor that scales and reflects incoming damage.
-- [events struct Target](Source--Engine--events#struct-target): Head of an actor record that names its kind and type.
-- [events struct ActorEventsComputeDamageScale](Source--Engine--events#struct-actoreventscomputedamagescale): Fields of an actor that the damage scale reads.
-- [events struct NodeEventsStartCameraFadeAtPoint](Source--Engine--events#struct-nodeeventsstartcamerafadeatpoint): Link of the camera list that the fade event walks.
-- [events struct ActorEventBitWord](Source--Engine--events#struct-actoreventbitword): Word of an actor record that holds its event bits.
+- [events struct Shield](Source--Engine--events#struct-shield): Model node that covers a hit, used as the shield of an actor.
+- [events struct Target](Source--Engine--events#struct-target): Head of an instance record.
 - [events struct TripleEventsFireWithinHeightRange](Source--Engine--events#struct-tripleeventsfirewithinheightrange): Event position as passed by the fire within height range event.
 - [events struct Spawn](Source--Engine--events#struct-spawn): Request to spawn an effect.
 - [events struct Shared_DamageParameters](Source--Engine--events#struct-shared_damageparameters): Damage packet passed by value to the area-hit callbacks.
-- [events struct EventCallbackEntry](Source--Engine--events#struct-eventcallbackentry): Entry of the event callback table.
-- [events struct ActorEventsSpawnRiderImpactEffect](Source--Engine--events#struct-actoreventsspawnriderimpacteffect): Actor fields the rider impact effect reads.
 - [events struct Vec4s](Source--Engine--events#struct-vec4s): Four signed 16-bit values.
 - [events struct s_CEventValueFormat7a](Source--Engine--events#struct-s_ceventvalueformat7a): Event value that starts a camera fade.
 
@@ -3173,13 +3112,9 @@ Page: [player_slots](Include--Multi--player_slots)
 
 Page: [setup_setupnamespinner](Include--Multi--setup_setupnamespinner)
 
-- [setup_setupnamespinner struct NameSlotPart](Include--Multi--setup_setupnamespinner#struct-nameslotpart): Name-slot model a spinner menu points at: four 0x28-byte part records from +0x30, each with display flags at +0 (0x1800000 marks the highlighted slot).
-- [setup_setupnamespinner struct NameSlotModel](Include--Multi--setup_setupnamespinner#struct-nameslotmodel): Name slot model with four parts.
-- [setup_setupnamespinner struct NameSpinnerMenu](Include--Multi--setup_setupnamespinner#struct-namespinnermenu): Name spinner menu fields.
-- [setup_setupnamespinner struct PlayerOptionsEntry](Include--Multi--setup_setupnamespinner#struct-playeroptionsentry): Player options entry fields.
-- [setup_setupnamespinner struct StyleMultiDrawNameCursor](Include--Multi--setup_setupnamespinner#struct-stylemultidrawnamecursor): Style fields used to draw the name cursor.
+- [setup_setupnamespinner struct NameSpinnerMenu](Include--Multi--setup_setupnamespinner#struct-namespinnermenu): The front of a live menu block as the name entry callbacks use it, up to the second opening factor.
+- [setup_setupnamespinner struct PlayerOptionsEntry](Include--Multi--setup_setupnamespinner#struct-playeroptionsentry): The front of the player options menu block: cursor, placement and entries.
 - [setup_setupnamespinner struct NameSpinnerEntry](Include--Multi--setup_setupnamespinner#struct-namespinnerentry): Name entry state of one player.
-- [setup_setupnamespinner struct NameEditMenuContext](Include--Multi--setup_setupnamespinner#struct-nameeditmenucontext): Name edit menu context.
 
 ## Include/Ovlgame/menu_handlesessionoptionpage.h
 
@@ -3204,7 +3139,7 @@ Page: [ovlgame_initializeplayerpool](Include--Ovlgame--ovlgame_initializeplayerp
 
 Page: [Include/Ovlgame/player_layouts](Include--Ovlgame--player_layouts)
 
-- [Include/Ovlgame/player_layouts struct RespawnPlayer](Include--Ovlgame--player_layouts#struct-respawnplayer): Player fields reset on respawn.
+- [Include/Ovlgame/player_layouts struct RespawnPlayer](Include--Ovlgame--player_layouts#struct-respawnplayer): Player record as the respawn reset sees it.
 
 ## Include/Ovlgame/render_buffer_resources.h
 
@@ -3372,7 +3307,6 @@ Page: [simple_instance_record](Include--Scene--simple_instance_record)
 Page: [sky_postscreenmessage](Include--Sched--sky_postscreenmessage)
 
 - [sky_postscreenmessage struct Rotor](Include--Sched--sky_postscreenmessage#struct-rotor): A sky layer record as the rotor update and the layer sorts use it.
-- [sky_postscreenmessage struct Reusable](Include--Sched--sky_postscreenmessage#struct-reusable): The current collision result as the reset code writes it, with the contact records at 0x9C to 0xC4.
 - [sky_postscreenmessage struct BlockVirtualFreeVirtualRegion](Include--Sched--sky_postscreenmessage#struct-blockvirtualfreevirtualregion): Request to free a virtual region.
 - [sky_postscreenmessage struct PagerState](Include--Sched--sky_postscreenmessage#struct-pagerstate): State of the resource pager.
 - [sky_postscreenmessage struct Block10](Include--Sched--sky_postscreenmessage#struct-block10): Pager operation request.

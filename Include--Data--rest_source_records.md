@@ -1679,7 +1679,7 @@ Behavior:
 ### struct RestPlayerDispatchPlayerSettingsEventDataVariant2
 
 ```c
-struct RestPlayerDispatchPlayerSettingsEventDataVariant2
+struct RestPlayerDispatchPlayerSettingsEventDataVariant2 (typedef __attribute__)
 ```
 
 Second layout of the player settings event handlers.
@@ -2095,18 +2095,6 @@ Linker records in the middle of block 17 of the tenth overlay data.
 Behavior:
 
 - The overlay linker records are read as patches and switch offsets in this block.
-
-### struct Ovldat10EncodedWordsBlock14RestLayout
-
-```c
-struct Ovldat10EncodedWordsBlock14RestLayout
-```
-
-Linker records of block 14 of the tenth overlay data.
-
-Behavior:
-
-- The overlay linker records are read as line increments and patches in this block.
 
 ### struct Ovldat10EncodedWordsBlock3Layout
 
