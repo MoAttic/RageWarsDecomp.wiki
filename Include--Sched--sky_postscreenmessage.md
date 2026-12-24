@@ -14,11 +14,11 @@ Source: `Include/Sched/sky_postscreenmessage.h`
 struct Rotor
 ```
 
-Rotor fields of a sky layer.
+A sky layer record as the rotor update and the layer sorts use it.
 
 Behavior:
 
-- Sky code reads the descriptor, mask, angles, throttle, phase, speed and trim through this layout.
+- Sky code advances the throttle, phase, scroll and depth of the wrapped layer.
 
 ### struct Reusable
 
@@ -26,11 +26,11 @@ Behavior:
 struct Reusable
 ```
 
-Reusable object with its counters.
+The current collision result as the reset code writes it, with the contact records at 0x9C to 0xC4.
 
 Behavior:
 
-- Sky code reads the collision counter and the reserved words through this layout.
+- Resetting MUST zero the hit instances and contact words and set the part index to -1.
 
 ### struct BlockVirtualFreeVirtualRegion
 
@@ -68,18 +68,6 @@ Behavior:
 
 - The pager reads the operation, source address, region and completion queue from this record.
 
-### struct AnimationInfo
-
-```c
-struct AnimationInfo
-```
-
-Frame count and frames of an animation.
-
-Behavior:
-
-- Animation code reads the frame count and the frames through this layout.
-
 ## Functions
 
 None.
@@ -88,6 +76,6 @@ None.
 
 ## Related
 
-- Uses: [gameplay_camera](Include--Common--gameplay_camera), [sky_layers](Include--Common--sky_layers), [virtual_pager](Include--Common--virtual_pager)
+- Uses: [gameplay_camera](Include--Common--gameplay_camera), [sky_layers](Include--Common--sky_layers), [small_records](Include--Common--small_records), [virtual_pager](Include--Common--virtual_pager), [collision_records](Include--World--collision_records)
 - Used By: [output](Include--Common--output), [gsky](Source--Camera--gsky), [collide](Source--Engine--Unicol--collide), [vhandler](Source--Engine--Virtual--vhandler), [sched](Source--Engine--sched)
 - Related Blobs: none

@@ -77,7 +77,7 @@
   - [albank_s](Include--Common--albank_s): 1 type, 0 functions
   - [alparam_s](Include--Common--alparam_s): 7 types, 0 functions
   - [alsequenceplayer](Include--Common--alsequenceplayer): 0 types, 1 function
-  - [animation](Include--Common--animation): 4 types, 0 functions
+  - [animation](Include--Common--animation): 3 types, 0 functions
   - [animation_pool](Include--Common--animation_pool): 5 types, 0 functions
   - [animationtriggerdefinition](Include--Common--animationtriggerdefinition): 32 types, 0 functions
   - [approachlocation](Include--Common--approachlocation): 0 types, 1 function
@@ -144,12 +144,12 @@
   - [menu_match_globals](Include--Common--menu_match_globals): 2 types, 0 functions
   - [menu_model_preview](Include--Common--menu_model_preview): 3 types, 0 functions
   - [menu_options_and_results](Include--Common--menu_options_and_results): 3 types, 0 functions
-  - [menu_screen_elements](Include--Common--menu_screen_elements): 7 types, 0 functions
+  - [menu_screen_elements](Include--Common--menu_screen_elements): 6 types, 0 functions
   - [menu_screen_setup](Include--Common--menu_screen_setup): 3 types, 0 functions
   - [menu_ui_providers](Include--Common--menu_ui_providers): 1 type, 0 functions
   - [menulistscreen](Include--Common--menulistscreen): 4 types, 0 functions
   - [menuselectionmessage](Include--Common--menuselectionmessage): 1 type, 0 functions
-  - [model_instance](Include--Common--model_instance): 1 type, 0 functions
+  - [model_instance](Include--Common--model_instance): 2 types, 0 functions
   - [model_preview_transform](Include--Common--model_preview_transform): 1 type, 0 functions
   - [model_tree_region_operations](Include--Common--model_tree_region_operations): 2 types, 0 functions
   - [motion_step](Include--Common--motion_step): 2 types, 0 functions
@@ -196,7 +196,7 @@
   - [response](Include--Common--response): 6 types, 0 functions
   - [results](Include--Common--results): 3 types, 0 functions
   - [results_text](Include--Common--results_text): 0 types, 1 function
-  - [resultsoptionsscreen](Include--Common--resultsoptionsscreen): 6 types, 0 functions
+  - [resultsoptionsscreen](Include--Common--resultsoptionsscreen): 5 types, 0 functions
   - [rg](Include--Common--rg): 1 type, 0 functions
   - [round_session](Include--Common--round_session): 1 type, 0 functions
   - [round_state_variants](Include--Common--round_state_variants): 0 types, 8 functions
@@ -259,10 +259,9 @@
 - Engine
   - [cache](Include--Engine--cache): 1 type, 0 functions
   - [debug_value_labels](Include--Engine--debug_value_labels): 2 types, 0 functions
-  - [events_layouts](Include--Engine--events_layouts): 8 types, 0 functions
+  - [events_layouts](Include--Engine--events_layouts): 5 types, 0 functions
   - [geometry_layouts](Include--Engine--geometry_layouts): 1 type, 0 functions
   - [light_volume_lookup](Include--Engine--light_volume_lookup): 1 type, 0 functions
-  - [lighting_layouts](Include--Engine--lighting_layouts): 1 type, 0 functions
   - [scene_emac_text](Include--Engine--scene_emac_text): 1 type, 0 functions
   - Audio
     - [audio](Include--Engine--Audio--audio): 1 type, 0 functions
@@ -281,7 +280,7 @@
   - [frontend](Include--Frontend--frontend): 16 types, 0 functions
   - [frontend_address_symbols](Include--Frontend--frontend_address_symbols): 3 types, 0 functions
   - [frontend_dispatchplayercountevent](Include--Frontend--frontend_dispatchplayercountevent): 1 type, 0 functions
-  - [frontend_drawmodelpreview](Include--Frontend--frontend_drawmodelpreview): 3 types, 0 functions
+  - [frontend_drawmodelpreview](Include--Frontend--frontend_drawmodelpreview): 2 types, 0 functions
   - [game_options_labels](Include--Frontend--game_options_labels): 0 types, 1 function
   - [join_player_names](Include--Frontend--join_player_names): 1 type, 3 functions
   - [layout](Include--Frontend--layout): 5 types, 0 functions
@@ -378,7 +377,7 @@
   - [movingai](Include--Render--movingai): 3 types, 0 functions
   - [particle_spawninterpolatedtrail](Include--Render--particle_spawninterpolatedtrail): 2 types, 0 functions
   - [player_controller_reset_views](Include--Render--player_controller_reset_views): 3 types, 0 functions
-  - [rangenode](Include--Render--rangenode): 6 types, 0 functions
+  - [rangenode](Include--Render--rangenode): 5 types, 0 functions
   - [resident_texture_menu_views](Include--Render--resident_texture_menu_views): 6 types, 0 functions
   - [sequence_prompt_state_views](Include--Render--sequence_prompt_state_views): 1 type, 0 functions
   - [shared_reactioninteraction](Include--Render--shared_reactioninteraction): 1 type, 0 functions
@@ -386,11 +385,11 @@
 - Resmgr
   - [resmgr_string_memory](Include--Resmgr--resmgr_string_memory): 1 type, 0 functions
 - Scene
-  - [scene_updateanddrawworld](Include--Scene--scene_updateanddrawworld): 7 types, 0 functions
+  - [scene_updateanddrawworld](Include--Scene--scene_updateanddrawworld): 6 types, 0 functions
   - [sceneprimaryactors](Include--Scene--sceneprimaryactors): 1 type, 0 functions
   - [simple_instance_record](Include--Scene--simple_instance_record): 1 type, 0 functions
 - Sched
-  - [sky_postscreenmessage](Include--Sched--sky_postscreenmessage): 6 types, 0 functions
+  - [sky_postscreenmessage](Include--Sched--sky_postscreenmessage): 5 types, 0 functions
 - System
   - [contact_effect](Include--System--contact_effect): 1 type, 0 functions
   - [engine_data_source](Include--System--engine_data_source): 7 types, 0 functions
@@ -501,21 +500,21 @@
   - [defs](Source--Engine--defs): 0 types, 21 functions
   - [earlier_credits](Source--Engine--earlier_credits): 1 type, 0 functions
   - [early_math_literals](Source--Engine--early_math_literals): 1 type, 0 functions
-  - [events](Source--Engine--events): 14 types, 63 functions
+  - [events](Source--Engine--events): 14 types, 64 functions
   - [gdynlight](Source--Engine--gdynlight): 0 types, 6 functions
   - [geometry](Source--Engine--geometry): 2 types, 49 functions
-  - [ghot](Source--Engine--ghot): 5 types, 1 function
+  - [ghot](Source--Engine--ghot): 6 types, 1 function
   - [graphics_math](Source--Engine--graphics_math): 1 type, 109 functions
   - [gregion](Source--Engine--gregion): 1 type, 31 functions
-  - [lighting](Source--Engine--lighting): 12 types, 11 functions
+  - [lighting](Source--Engine--lighting): 11 types, 11 functions
   - [link](Source--Engine--link): 2 types, 5 functions
   - [lists](Source--Engine--lists): 0 types, 13 functions
   - [map](Source--Engine--map): 1 type, 2 functions
   - [mattable](Source--Engine--mattable): 1 type, 2 functions
-  - [particle](Source--Engine--particle): 4 types, 102 functions
+  - [particle](Source--Engine--particle): 2 types, 102 functions
   - [ppdecom](Source--Engine--ppdecom): 0 types, 2 functions
   - [resource_sort](Source--Engine--resource_sort): 0 types, 2 functions
-  - [rumble](Source--Engine--rumble): 3 types, 13 functions
+  - [rumble](Source--Engine--rumble): 2 types, 13 functions
   - [scene](Source--Engine--scene): 9 types, 118 functions
   - [sched](Source--Engine--sched): 0 types, 6 functions
   - [session](Source--Engine--session): 6 types, 146 functions

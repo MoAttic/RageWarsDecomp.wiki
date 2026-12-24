@@ -29,5 +29,5 @@ None.
 ## Related
 
 - Uses: [types](Include--types)
-- Used By: [gameplay_transition](Include--Common--gameplay_transition), [level_spawn](Include--Common--level_spawn), [selectionscreenstate](Include--Common--selectionscreenstate), [shared_gameslot](Include--Common--shared_gameslot), [shared_optionsscreen](Include--Common--shared_optionsscreen), [game_and_player_options](Include--Menu--Items--game_and_player_options), [match_qualifies](Source--Achieve--match_qualifies), [match_reason](Source--Ui--Tsmos--Screens--match_reason)
+- Used By: [gameplay_transition](Include--Common--gameplay_transition), [level_spawn](Include--Common--level_spawn), [selectionscreenstate](Include--Common--selectionscreenstate), [session_state](Include--Common--session_state), [shared_gameslot](Include--Common--shared_gameslot), [shared_optionsscreen](Include--Common--shared_optionsscreen), [game_and_player_options](Include--Menu--Items--game_and_player_options), [match_qualifies](Source--Achieve--match_qualifies), [match_reason](Source--Ui--Tsmos--Screens--match_reason)
 - Related Blobs: none

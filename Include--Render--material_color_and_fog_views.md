@@ -14,11 +14,11 @@ Source: `Include/Render/material_color_and_fog_views.h`
 struct Material
 ```
 
-Material flags.
+Material flags as render code reads them.
 
 Behavior:
 
-- Render code reads the material flag byte through this layout.
+- Lets drawing test the node type byte of a material.
 
 ### struct Owner104
 
@@ -26,11 +26,11 @@ Behavior:
 struct Owner104
 ```
 
-Owner flags.
+Actor whose flag word drawing reads.
 
 Behavior:
 
-- Render code reads the owner's flags halfword through this layout.
+- Lets the owner filtered passes test the low half of the actor flag word.
 
 ### struct SharedModelTintMaterial
 
@@ -38,11 +38,11 @@ Behavior:
 struct SharedModelTintMaterial
 ```
 
-Tint material of a shared model.
+Tint material of a shared model, laid out as a mesh material.
 
 Behavior:
 
-- Render code reads the flags, color and fog of the tint through this layout.
+- Menu and effect drawing override the flags, color and fog of the tint.
 
 ### struct QueuedModelInstance
 
@@ -54,7 +54,7 @@ Model instance waiting to be drawn.
 
 Behavior:
 
-- The renderer reads the matrix, lights, vertices and segmented flag of a queued instance from this record.
+- The renderer reads the matrix, lights, vertices and segmented flag of a queued instance.
 
 ## Functions
 
@@ -64,6 +64,6 @@ None.
 
 ## Related
 
-- Uses: [types](Include--types)
+- Uses: [model_instance](Include--Common--model_instance), [sharedplayer](Include--Common--sharedplayer), [types](Include--types)
 - Used By: [runtime_declarations](Include--Common--runtime_declarations), [Source/Achieve/results](Source--Achieve--results), [actionai](Source--Ai--Devices--actionai), [playerai](Source--Ai--playerai), [gobjinst](Source--Engine--Instance--gobjinst), [geometry](Source--Engine--geometry), [Source/Engine/session](Source--Engine--session), [Source/Frontend/menu](Source--Frontend--menu), [Source/Frontend/player](Source--Frontend--player), [Source/Frontend/results](Source--Frontend--results), [Source/Menu/Items/player](Source--Menu--Items--player), [character_unlocks](Source--Menu--character_unlocks), [items](Source--Menu--items), [match_reason](Source--Ui--Tsmos--Screens--match_reason), [pakinterfacescreen](Source--Ui--Tsmos--Screens--pakinterfacescreen), [ai](Source--ai), [Source/frontend](Source--frontend)
 - Related Blobs: none

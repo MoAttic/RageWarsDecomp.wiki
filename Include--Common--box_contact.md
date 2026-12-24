@@ -125,5 +125,5 @@ None.
 ## Related
 
 - Uses: [sharedplayer](Include--Common--sharedplayer), [types](Include--types)
-- Used By: [motion_step](Include--Common--motion_step), [rendersortrecord](Include--Common--rendersortrecord), [attack_selectweightedattackbehavior](Include--Game--attack_selectweightedattackbehavior), [contact_effect](Include--System--contact_effect), [engine_data_source](Include--System--engine_data_source), [instcol](Source--Engine--Unicol--instcol)
+- Used By: [legacy_collision_actor](Include--Common--legacy_collision_actor), [motion_step](Include--Common--motion_step), [rendersortrecord](Include--Common--rendersortrecord), [attack_selectweightedattackbehavior](Include--Game--attack_selectweightedattackbehavior), [contact_effect](Include--System--contact_effect), [engine_data_source](Include--System--engine_data_source), [instcol](Source--Engine--Unicol--instcol)
 - Related Blobs: none

@@ -14,7 +14,7 @@ Source: `Include/Common/menu_screen_elements.h`
 struct Element
 ```
 
-No docblock yet.
+A widget of a screen tree with the screen its select action opens and its event handler.
 
 Behavior:
 
@@ -26,7 +26,7 @@ Behavior:
 struct MenuHandlerEntry
 ```
 
-No docblock yet.
+Handlers registered for one widget kind.
 
 Behavior:
 
@@ -38,7 +38,7 @@ Behavior:
 struct MenuObjectContextEntry
 ```
 
-No docblock yet.
+One remembered element lookup.
 
 Behavior:
 
@@ -50,23 +50,11 @@ Behavior:
 struct Widget
 ```
 
-No docblock yet.
+A node of a screen tree as drawing and focus code uses it.
 
 Behavior:
 
 - Menu widget linked to its parent, next sibling and first child, with id, kind, flags, position, size, scale and four links.
-
-### struct Screen
-
-```c
-struct Screen
-```
-
-No docblock yet.
-
-Behavior:
-
-- Menu screen record exposing the widget that currently has focus.
 
 ### struct EntrySmosSetFocusedElement
 
@@ -74,7 +62,7 @@ Behavior:
 struct EntrySmosSetFocusedElement
 ```
 
-No docblock yet.
+One level of the screen stack.
 
 Behavior:
 
@@ -86,7 +74,7 @@ Behavior:
 struct ScreenManager
 ```
 
-No docblock yet.
+State of the menu system.
 
 Behavior:
 
@@ -101,5 +89,5 @@ None.
 ## Related
 
 - Uses: [aiprofile](Include--Common--aiprofile), [callback](Include--Common--callback), [resident_event_handler](Include--Common--resident_event_handler), [types](Include--types)
-- Used By: [navigation_actor_search_views](Include--Common--navigation_actor_search_views), [runtime_declarations](Include--Common--runtime_declarations), [statepair](Include--Common--statepair), [widget_tree](Include--Common--widget_tree), [archivedata](Include--Frontend--archivedata), [shared_widgetide](Include--Math--shared_widgetide), [SM_Xlate_layouts](Include--Ui--Smos--SM_Xlate_layouts), [N64_Eng](Source--Ui--Quag--N64_Eng), [math_controller_events](Source--Ui--Smos--Controller--math_controller_events), [SM_SMngr](Source--Ui--Smos--SM_SMngr), [smp_list](Source--Ui--Tsmos--Smp--smp_list), [screens](Source--Ui--Tsmos--screens), [tsmos_activatecontrollerstate](Source--Ui--Tsmos--tsmos_activatecontrollerstate), [tsmos_settimerstate](Source--Ui--Tsmos--tsmos_settimerstate), [smos_screen_events](Source--Ui--smos_screen_events)
+- Used By: [navigation_actor_search_views](Include--Common--navigation_actor_search_views), [runtime_declarations](Include--Common--runtime_declarations), [statepair](Include--Common--statepair), [widget_tree](Include--Common--widget_tree), [archivedata](Include--Frontend--archivedata), [shared_widgetide](Include--Math--shared_widgetide), [menu_advancefademeter](Include--Menu--menu_advancefademeter), [SM_Xlate_layouts](Include--Ui--Smos--SM_Xlate_layouts), [N64_Eng](Source--Ui--Quag--N64_Eng), [math_controller_events](Source--Ui--Smos--Controller--math_controller_events), [SM_SMngr](Source--Ui--Smos--SM_SMngr), [smp_list](Source--Ui--Tsmos--Smp--smp_list), [screens](Source--Ui--Tsmos--screens), [tsmos_activatecontrollerstate](Source--Ui--Tsmos--tsmos_activatecontrollerstate), [tsmos_settimerstate](Source--Ui--Tsmos--tsmos_settimerstate), [smos_screen_events](Source--Ui--smos_screen_events)
 - Related Blobs: none

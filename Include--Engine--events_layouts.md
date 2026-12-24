@@ -8,18 +8,6 @@ Source: `Include/Engine/events_layouts.h`
 
 ## Data
 
-### struct ContactNode
-
-```c
-struct ContactNode
-```
-
-Node of the chained player list that contact effects walk.
-
-Behavior:
-
-- Holds the link to the next node at offset 0x16E0.
-
 ### struct DamageDefinition
 
 ```c
@@ -30,7 +18,31 @@ Definition of an actor as the damage code reads it.
 
 Behavior:
 
-- Holds the definition kind.
+- Lets the damage rules choose by the kind of the actor definition.
+
+### struct ActorAnimateState
+
+```c
+struct ActorAnimateState
+```
+
+Playback state of one actor animation, named after the original CGameAnimateState record.
+
+Behavior:
+
+- Holds what an actor needs to play or blend one animation.
+
+### struct ActorIntelligence
+
+```c
+struct ActorIntelligence
+```
+
+Behaviour state of an actor, from offset 0x170 to 0x1D8, named after the original CAI record.
+
+Behavior:
+
+- Holds the health, mode and movement targets that the AI and hit code share.
 
 ### struct DamageActor
 
@@ -38,59 +50,13 @@ Behavior:
 struct DamageActor
 ```
 
-Actor as the damage code reads it.
+Actor or effect as the damage and hit reaction code reads it.
 
 Behavior:
 
-- Holds the actor category and kind, its definition, team, flag word, property table, owner and player.
+- Views a level actor or particle through the fields that the damage rules and feedback code use.
 
-### struct ReactionDisplay
-
-```c
-struct ReactionDisplay
-```
-
-Display of a player as the hit reaction reads it.
-
-Behavior:
-
-- Holds the origin of the player's view at offset 0x128.
-
-### struct ReactionPlayer
-
-```c
-struct ReactionPlayer
-```
-
-Player as the hit reaction reads it.
-
-Behavior:
-
-- Holds the player display and the sound base number.
-
-### struct ReactionActor
-
-```c
-struct ReactionActor
-```
-
-Actor as the hit reaction reads it.
-
-Behavior:
-
-- Holds the actor category, position, definition, velocity, turn, flag word, event and effect flags, and its player.
-
-### struct ReactionShield
-
-```c
-struct ReactionShield
-```
-
-Shield as the hit reaction reads it.
-
-Behavior:
-
-- Holds the impact response variant, 4 or 5, at offset 0x66.
+Note: A particle shares only the header and flags; properties and owner are its own at those offsets.
 
 ### struct PushScale
 
@@ -102,7 +68,7 @@ Impulse scale of a radial push.
 
 Behavior:
 
-- Holds the signed impulse byte of the damage packet in a word.
+- Passes the signed impulse byte of a damage packet as one word.
 
 ## Functions
 
@@ -112,6 +78,6 @@ None.
 
 ## Related
 
-- Uses: [vector](Include--Common--vector), [types](Include--types)
-- Used By: [events](Source--Engine--events)
+- Uses: [model_instance](Include--Common--model_instance), [sharedplayer](Include--Common--sharedplayer), [vector](Include--Common--vector), [vector4f](Include--Common--vector4f), [types](Include--types)
+- Used By: [rangenode](Include--Render--rangenode), [events](Source--Engine--events)
 - Related Blobs: none

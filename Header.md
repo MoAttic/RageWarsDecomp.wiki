@@ -389,10 +389,9 @@ Page: [alsequenceplayer](Include--Common--alsequenceplayer)
 
 Page: [animation](Include--Common--animation)
 
-- [animation struct FlickerUpdateState](Include--Common--animation#struct-flickerupdatestate): No docblock yet.
-- [animation struct MenuFadeWidget](Include--Common--animation#struct-menufadewidget): No docblock yet.
-- [animation struct Animation](Include--Common--animation#struct-animation): No docblock yet.
-- [animation struct MenuResourceWidget](Include--Common--animation#struct-menuresourcewidget): No docblock yet.
+- [animation struct FlickerUpdateState](Include--Common--animation#struct-flickerupdatestate): A flicker controller widget of kind 2914.
+- [animation struct MenuFadeWidget](Include--Common--animation#struct-menufadewidget): A fade controller widget of kind 2912, also the view of the frame and colour widgets it works on.
+- [animation struct Animation](Include--Common--animation#struct-animation): A frame animation controller widget of kind 2911.
 
 ## Include/Common/animation_pool.h
 
@@ -616,8 +615,8 @@ Page: [cheatcode](Include--Common--cheatcode)
 
 Page: [colorentry](Include--Common--colorentry)
 
-- [colorentry struct ColorEntry](Include--Common--colorentry#struct-colorentry): No docblock yet.
-- [colorentry struct AnimationPoseFrame](Include--Common--colorentry#struct-animationposeframe): No docblock yet.
+- [colorentry struct ColorEntry](Include--Common--colorentry#struct-colorentry): A fade duration paired with a red, green and blue color.
+- [colorentry struct AnimationPoseFrame](Include--Common--colorentry#struct-animationposeframe): One 0x38 byte record of section 1 of a platform route.
 
 ## Include/Common/compressed_sequence_and_event_views.h
 
@@ -804,12 +803,12 @@ Page: [gameplay_transition](Include--Common--gameplay_transition)
 
 Page: [geometry_blend_and_instance_views](Include--Common--geometry_blend_and_instance_views)
 
-- [geometry_blend_and_instance_views struct Mesh](Include--Common--geometry_blend_and_instance_views#struct-mesh): No docblock yet.
-- [geometry_blend_and_instance_views struct Material18](Include--Common--geometry_blend_and_instance_views#struct-material18): No docblock yet.
-- [geometry_blend_and_instance_views struct Group18](Include--Common--geometry_blend_and_instance_views#struct-group18): No docblock yet.
-- [geometry_blend_and_instance_views struct GeometryModelInstanceEntry](Include--Common--geometry_blend_and_instance_views#struct-geometrymodelinstanceentry): No docblock yet.
-- [geometry_blend_and_instance_views struct ResourceSource](Include--Common--geometry_blend_and_instance_views#struct-resourcesource): No docblock yet.
-- [geometry_blend_and_instance_views struct NodeGeometryGroupModelInstances](Include--Common--geometry_blend_and_instance_views#struct-nodegeometrygroupmodelinstances): No docblock yet.
+- [geometry_blend_and_instance_views struct Mesh](Include--Common--geometry_blend_and_instance_views#struct-mesh): Display list mesh segment linked into a material group.
+- [geometry_blend_and_instance_views struct Material18](Include--Common--geometry_blend_and_instance_views#struct-material18): Material record of a model group.
+- [geometry_blend_and_instance_views struct Group18](Include--Common--geometry_blend_and_instance_views#struct-group18): Model geometry group with a render mode, its material, its meshes and its links.
+- [geometry_blend_and_instance_views struct GeometryModelInstanceEntry](Include--Common--geometry_blend_and_instance_views#struct-geometrymodelinstanceentry): Queued model instance waiting in a material group.
+- [geometry_blend_and_instance_views struct ResourceSource](Include--Common--geometry_blend_and_instance_views#struct-resourcesource): Material read while model instances are grouped.
+- [geometry_blend_and_instance_views struct NodeGeometryGroupModelInstances](Include--Common--geometry_blend_and_instance_views#struct-nodegeometrygroupmodelinstances): Tree node keyed by material that holds the list of queued model instances.
 
 ## Include/Common/group.h
 
@@ -996,9 +995,9 @@ Page: [match_settings](Include--Common--match_settings)
 
 Page: [material_tree](Include--Common--material_tree)
 
-- [material_tree struct MaterialTreeNode](Include--Common--material_tree#struct-materialtreenode): No docblock yet.
-- [material_tree struct ModelBoundingBox](Include--Common--material_tree#struct-modelboundingbox): No docblock yet.
-- [material_tree struct ResourceSectionReference](Include--Common--material_tree#struct-resourcesectionreference): No docblock yet.
+- [material_tree struct MaterialTreeNode](Include--Common--material_tree#struct-materialtreenode): Node of the material search tree keyed by a material key.
+- [material_tree struct ModelBoundingBox](Include--Common--material_tree#struct-modelboundingbox): Axis aligned bounding box of a model.
+- [material_tree struct ResourceSectionReference](Include--Common--material_tree#struct-resourcesectionreference): Reference stored in section zero of a resource entry.
 
 ## Include/Common/memory_stream_buffer.h
 
@@ -1033,13 +1032,12 @@ Page: [menu_options_and_results](Include--Common--menu_options_and_results)
 
 Page: [menu_screen_elements](Include--Common--menu_screen_elements)
 
-- [menu_screen_elements struct Element](Include--Common--menu_screen_elements#struct-element): No docblock yet.
-- [menu_screen_elements struct MenuHandlerEntry](Include--Common--menu_screen_elements#struct-menuhandlerentry): No docblock yet.
-- [menu_screen_elements struct MenuObjectContextEntry](Include--Common--menu_screen_elements#struct-menuobjectcontextentry): No docblock yet.
-- [menu_screen_elements struct Widget](Include--Common--menu_screen_elements#struct-widget): No docblock yet.
-- [menu_screen_elements struct Screen](Include--Common--menu_screen_elements#struct-screen): No docblock yet.
-- [menu_screen_elements struct EntrySmosSetFocusedElement](Include--Common--menu_screen_elements#struct-entrysmossetfocusedelement): No docblock yet.
-- [menu_screen_elements struct ScreenManager](Include--Common--menu_screen_elements#struct-screenmanager): No docblock yet.
+- [menu_screen_elements struct Element](Include--Common--menu_screen_elements#struct-element): A widget of a screen tree with the screen its select action opens and its event handler.
+- [menu_screen_elements struct MenuHandlerEntry](Include--Common--menu_screen_elements#struct-menuhandlerentry): Handlers registered for one widget kind.
+- [menu_screen_elements struct MenuObjectContextEntry](Include--Common--menu_screen_elements#struct-menuobjectcontextentry): One remembered element lookup.
+- [menu_screen_elements struct Widget](Include--Common--menu_screen_elements#struct-widget): A node of a screen tree as drawing and focus code uses it.
+- [menu_screen_elements struct EntrySmosSetFocusedElement](Include--Common--menu_screen_elements#struct-entrysmossetfocusedelement): One level of the screen stack.
+- [menu_screen_elements struct ScreenManager](Include--Common--menu_screen_elements#struct-screenmanager): State of the menu system.
 
 ## Include/Common/menu_screen_setup.h
 
@@ -1074,7 +1072,8 @@ Page: [menuselectionmessage](Include--Common--menuselectionmessage)
 
 Page: [model_instance](Include--Common--model_instance)
 
-- [model_instance struct ObjectSceneChangeInstanceModel](Include--Common--model_instance#struct-objectscenechangeinstancemodel): No docblock yet.
+- [model_instance struct ActorInstanceBody](Include--Common--model_instance#struct-actorinstancebody): Motion, orientation and resource block of an actor instance, from offset 0x1C to 0xE4.
+- [model_instance struct ObjectSceneChangeInstanceModel](Include--Common--model_instance#struct-objectscenechangeinstancemodel): Actor record read when a scene switches its model.
 
 ## Include/Common/model_preview_transform.h
 
@@ -1086,8 +1085,8 @@ Page: [model_preview_transform](Include--Common--model_preview_transform)
 
 Page: [model_tree_region_operations](Include--Common--model_tree_region_operations)
 
-- [model_tree_region_operations struct RegionVertexReference](Include--Common--model_tree_region_operations#struct-regionvertexreference): No docblock yet.
-- [model_tree_region_operations struct ModelTreeNode](Include--Common--model_tree_region_operations#struct-modeltreenode): No docblock yet.
+- [model_tree_region_operations struct RegionVertexReference](Include--Common--model_tree_region_operations#struct-regionvertexreference): Region vertex reference read as a plain pointer or as a model tree node pointer.
+- [model_tree_region_operations struct ModelTreeNode](Include--Common--model_tree_region_operations#struct-modeltreenode): Node of a model tree with a model id, flags, three corners and three neighbour branches.
 
 ## Include/Common/motion_step.h
 
@@ -1274,17 +1273,17 @@ Page: [output](Include--Common--output)
 
 Page: [packed](Include--Common--packed)
 
-- [packed struct Packed](Include--Common--packed#struct-packed): No docblock yet.
-- [packed struct CGameRegion_t](Include--Common--packed#struct-cgameregion_t): No docblock yet.
-- [packed struct Triangle](Include--Common--packed#struct-triangle): No docblock yet.
-- [packed struct GeometryEdge](Include--Common--packed#struct-geometryedge): No docblock yet.
+- [packed struct Packed](Include--Common--packed#struct-packed): A packed collision region record as the level stores it.
+- [packed struct CGameRegion_t](Include--Common--packed#struct-cgameregion_t): A decoded game region with its kind, flags, two sets of three pointers and a mask.
+- [packed struct Triangle](Include--Common--packed#struct-triangle): A collision triangle with its flags and pointers to three vertices.
+- [packed struct GeometryEdge](Include--Common--packed#struct-geometryedge): Start and end of an edge with the vectors that the edge helpers derive.
 
 ## Include/Common/packedmeshmaterial.h
 
 Page: [packedmeshmaterial](Include--Common--packedmeshmaterial)
 
-- [packedmeshmaterial struct CROMSection](Include--Common--packedmeshmaterial#struct-cromsection): No docblock yet.
-- [packedmeshmaterial struct MeshMaterial](Include--Common--packedmeshmaterial#struct-meshmaterial): No docblock yet.
+- [packedmeshmaterial struct CROMSection](Include--Common--packedmeshmaterial#struct-cromsection): Section zero of a packed mesh material, named after the original CROMSection record.
+- [packedmeshmaterial struct MeshMaterial](Include--Common--packedmeshmaterial#struct-meshmaterial): Runtime material of a mesh, named after the original CGameSection record.
 
 ## Include/Common/pak_enter_player_options.h
 
@@ -1327,7 +1326,7 @@ Page: [pak_save_text](Include--Common--pak_save_text)
 
 Page: [pakqueuestate](Include--Common--pakqueuestate)
 
-- [pakqueuestate struct PakQueueState](Include--Common--pakqueuestate#struct-pakqueuestate): No docblock yet.
+- [pakqueuestate struct PakQueueState](Include--Common--pakqueuestate#struct-pakqueuestate): Status byte and message queue of controller pak operations.
 
 ## Include/Common/particle_lighting.h
 
@@ -1499,8 +1498,7 @@ Page: [resultsoptionsscreen](Include--Common--resultsoptionsscreen)
 - [resultsoptionsscreen struct PlayerSettingsOptionRow](Include--Common--resultsoptionsscreen#struct-playersettingsoptionrow): The portrait record of one character, 0x70 bytes, with its preview placement for each of four players.
 - [resultsoptionsscreen struct Pair](Include--Common--resultsoptionsscreen#struct-pair): Two 32-bit values followed by a third word that reads as one id or as two halfwords.
 - [resultsoptionsscreen struct ResultsOptionEntry](Include--Common--resultsoptionsscreen#struct-resultsoptionentry): One 28 byte node of the trial catalogue, with its widget id and stage selection.
-- [resultsoptionsscreen struct TableFrontendMarkLinkedTrialsAvailable](Include--Common--resultsoptionsscreen#struct-tablefrontendmarklinkedtrialsavailable): A link table row that lists the first trial and up to three follow-up trials that unlock together.
-- [resultsoptionsscreen struct RecordFrontendFillTrialPresetWeaponRows](Include--Common--resultsoptionsscreen#struct-recordfrontendfilltrialpresetweaponrows): The level data preset of a trial, seen from its weapon list.
+- [resultsoptionsscreen struct TableFrontendMarkLinkedTrialsAvailable](Include--Common--resultsoptionsscreen#struct-tablefrontendmarklinkedtrialsavailable): The head of a stage preset copy, seen as the record flag and the trials that finishing this one unlocks.
 
 ## Include/Common/rg.h
 
@@ -1625,8 +1623,8 @@ Page: [runtime_declarations](Include--Common--runtime_declarations)
 Page: [scene_switch](Include--Common--scene_switch)
 
 - [scene_switch struct Bounds2D37](Include--Common--scene_switch#struct-bounds2d37): No docblock yet.
-- [scene_switch struct SceneModelIdTable](Include--Common--scene_switch#struct-scenemodelidtable): No docblock yet.
-- [scene_switch struct SceneSwitchDescriptor](Include--Common--scene_switch#struct-sceneswitchdescriptor): No docblock yet.
+- [scene_switch struct SceneModelIdTable](Include--Common--scene_switch#struct-scenemodelidtable): Table of 16-bit model ids of a level.
+- [scene_switch struct SceneSwitchDescriptor](Include--Common--scene_switch#struct-sceneswitchdescriptor): Descriptor of a scene change object.
 - [scene_switch struct SceneStreamPair](Include--Common--scene_switch#struct-scenestreampair): No docblock yet.
 
 ## Include/Common/selectionscreenstate.h
@@ -1654,11 +1652,11 @@ Page: [self](Include--Common--self)
 
 Page: [session_state](Include--Common--session_state)
 
-- [session_state struct MessageList](Include--Common--session_state#struct-messagelist): No docblock yet.
-- [session_state struct RosterEntry](Include--Common--session_state#struct-rosterentry): No docblock yet.
-- [session_state struct Settings580](Include--Common--session_state#struct-settings580): No docblock yet.
-- [session_state struct GameRules](Include--Common--session_state#struct-gamerules): No docblock yet.
-- [session_state struct GameSessionState](Include--Common--session_state#struct-gamesessionstate): No docblock yet.
+- [session_state struct MessageList](Include--Common--session_state#struct-messagelist): The open menus of one owner: an intrusive list of menu nodes and the slot the next menu takes.
+- [session_state struct RosterEntry](Include--Common--session_state#struct-rosterentry): Roster record of one player slot, 0x96 bytes apart.
+- [session_state struct Settings580](Include--Common--session_state#struct-settings580): The option bytes and eight player roster at the start of the game settings record.
+- [session_state struct GameRules](Include--Common--session_state#struct-gamerules): The match clock, limits, scores and frag tag and capture the flag state, laid out as CGameStatus.
+- [session_state struct GameSessionState](Include--Common--session_state#struct-gamesessionstate): The fallback camera message list, the globals up to the game settings and the settings record, as one run of memory.
 
 ## Include/Common/shared_debugfield.h
 
@@ -1863,8 +1861,8 @@ Page: [texture_request](Include--Common--texture_request)
 
 Page: [timing_world](Include--Common--timing_world)
 
-- [timing_world struct TimingWorld](Include--Common--timing_world#struct-timingworld): No docblock yet.
-- [timing_world struct FrameCallback](Include--Common--timing_world#struct-framecallback): No docblock yet.
+- [timing_world struct TimingWorld](Include--Common--timing_world#struct-timingworld): Frontend timing world with the screen message viewport, elapsed time, mode transitions and fade.
+- [timing_world struct FrameCallback](Include--Common--timing_world#struct-framecallback): Frame callback table.
 
 ## Include/Common/track_spline.h
 
@@ -1979,11 +1977,11 @@ Page: [world](Include--Common--world)
 
 Page: [worldsortentry](Include--Common--worldsortentry)
 
-- [worldsortentry struct WorldSortEntry](Include--Common--worldsortentry#struct-worldsortentry): No docblock yet.
-- [worldsortentry struct Def](Include--Common--worldsortentry#struct-def): No docblock yet.
-- [worldsortentry struct Panel](Include--Common--worldsortentry#struct-panel): No docblock yet.
-- [worldsortentry struct OSScClientWork](Include--Common--worldsortentry#struct-osscclientwork): No docblock yet.
-- [worldsortentry struct ImageSet](Include--Common--worldsortentry#struct-imageset): No docblock yet.
+- [worldsortentry struct WorldSortEntry](Include--Common--worldsortentry#struct-worldsortentry): Sort entry pairing an item with its distance.
+- [worldsortentry struct Def](Include--Common--worldsortentry#struct-def): Definition record of an actor, seen through its type, flags and id.
+- [worldsortentry struct Panel](Include--Common--worldsortentry#struct-panel): Scheduler state, laid out like the OSSched record of libultra.
+- [worldsortentry struct OSScClientWork](Include--Common--worldsortentry#struct-osscclientwork): Scheduler client list node.
+- [worldsortentry struct ImageSet](Include--Common--worldsortentry#struct-imageset): Image set descriptor.
 
 ## Include/Data/CharacterPreview/character_preview.h
 
@@ -2479,21 +2477,18 @@ Page: [events](Source--Engine--events)
 
 Page: [events_layouts](Include--Engine--events_layouts)
 
-- [events_layouts struct ContactNode](Include--Engine--events_layouts#struct-contactnode): Node of the chained player list that contact effects walk.
 - [events_layouts struct DamageDefinition](Include--Engine--events_layouts#struct-damagedefinition): Definition of an actor as the damage code reads it.
-- [events_layouts struct DamageActor](Include--Engine--events_layouts#struct-damageactor): Actor as the damage code reads it.
-- [events_layouts struct ReactionDisplay](Include--Engine--events_layouts#struct-reactiondisplay): Display of a player as the hit reaction reads it.
-- [events_layouts struct ReactionPlayer](Include--Engine--events_layouts#struct-reactionplayer): Player as the hit reaction reads it.
-- [events_layouts struct ReactionActor](Include--Engine--events_layouts#struct-reactionactor): Actor as the hit reaction reads it.
-- [events_layouts struct ReactionShield](Include--Engine--events_layouts#struct-reactionshield): Shield as the hit reaction reads it.
+- [events_layouts struct ActorAnimateState](Include--Engine--events_layouts#struct-actoranimatestate): Playback state of one actor animation, named after the original CGameAnimateState record.
+- [events_layouts struct ActorIntelligence](Include--Engine--events_layouts#struct-actorintelligence): Behaviour state of an actor, from offset 0x170 to 0x1D8, named after the original CAI record.
+- [events_layouts struct DamageActor](Include--Engine--events_layouts#struct-damageactor): Actor or effect as the damage and hit reaction code reads it.
 - [events_layouts struct PushScale](Include--Engine--events_layouts#struct-pushscale): Impulse scale of a radial push.
 
 ## Include/Engine/geometry.h
 
 Page: [geometry](Source--Engine--geometry)
 
-- [geometry struct TreeNode](Source--Engine--geometry#struct-treenode): Node of a search tree keyed by a word.
-- [geometry struct ModelMaterial](Source--Engine--geometry#struct-modelmaterial): Minimal view of a model material.
+- [geometry struct TreeNode](Source--Engine--geometry#struct-treenode): Node of a material group search tree keyed by a word.
+- [geometry struct ModelMaterial](Source--Engine--geometry#struct-modelmaterial): Model material as the lighting setup reads it.
 
 ## Include/Engine/geometry_layouts.h
 
@@ -2505,11 +2500,12 @@ Page: [geometry_layouts](Include--Engine--geometry_layouts)
 
 Page: [ghot](Source--Engine--ghot)
 
-- [ghot struct AttachmentEffectFields](Source--Engine--ghot#struct-attachmenteffectfields): Eight-byte attachment effect payload.
+- [ghot struct AttachmentEffectFields](Source--Engine--ghot#struct-attachmenteffectfields): Eight byte attachment effect payload.
 - [ghot struct AttachmentEffectArgs](Source--Engine--ghot#struct-attachmenteffectargs): Attachment effect payload as it is passed to a call.
 - [ghot struct AttachmentEffectBinding](Source--Engine--ghot#struct-attachmenteffectbinding): Binding of an attachment effect to a bone.
 - [ghot struct ModelAttachmentEffect](Source--Engine--ghot#struct-modelattachmenteffect): Attachment effect entry of a model.
-- [ghot struct AttachmentTable](Source--Engine--ghot#struct-attachmenttable): Table of attachment nodes of a model.
+- [ghot struct AttachmentNode](Source--Engine--ghot#struct-attachmentnode): Skeleton node of a model, named after the original CROMNode record.
+- [ghot struct AttachmentTable](Source--Engine--ghot#struct-attachmenttable): Node section of a model.
 
 ## Include/Engine/graphics_math.h
 
@@ -2534,15 +2530,9 @@ Page: [light_volume_lookup](Include--Engine--light_volume_lookup)
 Page: [lighting](Source--Engine--lighting)
 
 - [lighting struct SceneLightVolume](Source--Engine--lighting#struct-scenelightvolume): Light volume of a scene.
-- [lighting struct LightVolumeList](Source--Engine--lighting#struct-lightvolumelist): Light volumes of a world sector.
-- [lighting struct LightVolumeRecord](Source--Engine--lighting#struct-lightvolumerecord): Light volume as the level resource stores it.
-- [lighting struct ActorEndFragment](Source--Engine--lighting#struct-actorendfragment): End-state word that closes an actor dispatch table.
-
-## Include/Engine/lighting_layouts.h
-
-Page: [lighting_layouts](Include--Engine--lighting_layouts)
-
-- [lighting_layouts struct HitBox](Include--Engine--lighting_layouts#struct-hitbox): Hit volume record of a lit object.
+- [lighting struct LightVolumeList](Source--Engine--lighting#struct-lightvolumelist): Light volumes of a world sector, section 2 of the sector model pack.
+- [lighting struct LightVolumeRecord](Source--Engine--lighting#struct-lightvolumerecord): Light volume as the level resource stores it, 76 bytes long.
+- [lighting struct ActorEndFragment](Source--Engine--lighting#struct-actorendfragment): End state word that closes an actor dispatch table.
 
 ## Include/Engine/link.h
 
@@ -2561,11 +2551,9 @@ Page: [map](Source--Engine--map)
 
 Page: [particle](Source--Engine--particle)
 
-- [particle struct ParticleAttachmentState](Source--Engine--particle#struct-particleattachmentstate): Collision state of the actor a particle is attached to.
 - [particle struct ParticleActionPair](Source--Engine--particle#struct-particleactionpair): Effect action arguments.
 - [particle particleCameraScale](Source--Engine--particle#particlecamerascale): Returns the size scale of a particle seen through a camera. A descriptor with flag 4 scales with distance, ramping between PARTICLE_DEPTH_RAMP_START and PARTICLE_DEPTH_RAMP_END (others use 1), then the result is corrected for the camera's vertical field of view against the 47.5 degree default.
-- [particle struct EmitterActionTable](Source--Engine--particle#struct-emitteractiontable): Per-surface action table of an emitter model.
-- [particle struct ParticleContactState](Source--Engine--particle#struct-particlecontactstate): Shared scratch record of the last particle contact.
+- [particle struct EmitterActionTable](Source--Engine--particle#struct-emitteractiontable): Per surface action table of an emitter model.
 
 ## Include/Engine/rumble.h
 
@@ -2573,7 +2561,6 @@ Page: [rumble](Source--Engine--rumble)
 
 - [rumble struct RumbleEffectNode](Source--Engine--rumble#struct-rumbleeffectnode): One playing rumble effect.
 - [rumble struct RumbleNodePool](Source--Engine--rumble#struct-rumblenodepool): Pool of rumble effect nodes.
-- [rumble struct RumbleSpatialEffectNode](Source--Engine--rumble#struct-rumblespatialeffectnode): One spatial rumble effect.
 
 ## Include/Engine/scene.h
 
@@ -2666,7 +2653,6 @@ Page: [frontend_dispatchplayercountevent](Include--Frontend--frontend_dispatchpl
 Page: [frontend_drawmodelpreview](Include--Frontend--frontend_drawmodelpreview)
 
 - [frontend_drawmodelpreview struct PreviewActorDefinition](Include--Frontend--frontend_drawmodelpreview#struct-previewactordefinition): The 0x188 byte actor definition a model preview copies in to describe the actor it shows.
-- [frontend_drawmodelpreview struct ModelPreviewActor](Include--Frontend--frontend_drawmodelpreview#struct-modelpreviewactor): The 0x2E8 byte level actor a model preview embeds, laid out as LevelActor so the object functions can drive it.
 - [frontend_drawmodelpreview struct ModelPreview](Include--Frontend--frontend_drawmodelpreview#struct-modelpreview): A model preview with its actor kind, actor definition copy, embedded actor, position, facing, angle and pitch.
 
 ## Include/Frontend/game_options_labels.h
@@ -2969,7 +2955,7 @@ Page: [levelselect_types](Include--Menu--levelselect_types)
 
 Page: [menu_advancefademeter](Include--Menu--menu_advancefademeter)
 
-- [menu_advancefademeter struct ObjMenuUpdatePakActionMenu](Include--Menu--menu_advancefademeter#struct-objmenuupdatepakactionmenu): A menu widget node as the fade meter reads it, up to its cell pointer.
+- [menu_advancefademeter struct ObjMenuUpdatePakActionMenu](Include--Menu--menu_advancefademeter#struct-objmenuupdatepakactionmenu): A screen element followed by the pointer to its transition cell.
 - [menu_advancefademeter struct ChoiceMenuState](Include--Menu--menu_advancefademeter#struct-choicemenustate): The state of a choice menu with its slider, label flicker, transition cell and timer, and the next screen.
 
 ## Include/Menu/menu_box.h
@@ -3285,9 +3271,9 @@ Page: [animation_frame_and_ribbon_views](Include--Render--animation_frame_and_ri
 
 Page: [material_color_and_fog_views](Include--Render--material_color_and_fog_views)
 
-- [material_color_and_fog_views struct Material](Include--Render--material_color_and_fog_views#struct-material): Material flags.
-- [material_color_and_fog_views struct Owner104](Include--Render--material_color_and_fog_views#struct-owner104): Owner flags.
-- [material_color_and_fog_views struct SharedModelTintMaterial](Include--Render--material_color_and_fog_views#struct-sharedmodeltintmaterial): Tint material of a shared model.
+- [material_color_and_fog_views struct Material](Include--Render--material_color_and_fog_views#struct-material): Material flags as render code reads them.
+- [material_color_and_fog_views struct Owner104](Include--Render--material_color_and_fog_views#struct-owner104): Actor whose flag word drawing reads.
+- [material_color_and_fog_views struct SharedModelTintMaterial](Include--Render--material_color_and_fog_views#struct-sharedmodeltintmaterial): Tint material of a shared model, laid out as a mesh material.
 - [material_color_and_fog_views struct QueuedModelInstance](Include--Render--material_color_and_fog_views#struct-queuedmodelinstance): Model instance waiting to be drawn.
 
 ## Include/Render/movingai.h
@@ -3317,22 +3303,21 @@ Page: [player_controller_reset_views](Include--Render--player_controller_reset_v
 
 Page: [rangenode](Include--Render--rangenode)
 
-- [rangenode struct Blast](Include--Render--rangenode#struct-blast): Blast radius and damage.
+- [rangenode struct Blast](Include--Render--rangenode#struct-blast): Parameters of a contact handler that carries a position and two words.
 - [rangenode struct ParamsEventsStartActorEmitter](Include--Render--rangenode#struct-paramseventsstartactoremitter): Parameters of the actor emitter start event.
-- [rangenode struct EventCounterParameters](Include--Render--rangenode#struct-eventcounterparameters): Parameters of the event counter.
-- [rangenode struct Filter](Include--Render--rangenode#struct-filter): Filter with a type and a mask.
-- [rangenode struct Inner](Include--Render--rangenode#struct-inner): Inner object that holds a resource.
+- [rangenode struct EventCounterParameters](Include--Render--rangenode#struct-eventcounterparameters): Parameters of the team clip event.
+- [rangenode struct Filter](Include--Render--rangenode#struct-filter): Actor whose category and model flags filter an effect.
 - [rangenode struct ContextEventsStartActorEmitter](Include--Render--rangenode#struct-contexteventsstartactoremitter): Context of the actor emitter start event.
 
 ## Include/Render/resident_texture_menu_views.h
 
 Page: [resident_texture_menu_views](Include--Render--resident_texture_menu_views)
 
-- [resident_texture_menu_views struct ResidentSlot](Include--Render--resident_texture_menu_views#struct-residentslot): Slot of the resident texture menu.
-- [resident_texture_menu_views struct ResidentEntry](Include--Render--resident_texture_menu_views#struct-residententry): Entry of the resident texture menu.
-- [resident_texture_menu_views struct SelectionTextLoadApplyArtsendTextureOverride](Include--Render--resident_texture_menu_views#struct-selectiontextloadapplyartsendtextureoverride): Texture override of the selection text load.
+- [resident_texture_menu_views struct ResidentSlot](Include--Render--resident_texture_menu_views#struct-residentslot): Resident texture menu state from its override switch on.
+- [resident_texture_menu_views struct ResidentEntry](Include--Render--resident_texture_menu_views#struct-residententry): Resident texture menu state from its loaded resource on.
+- [resident_texture_menu_views struct SelectionTextLoadApplyArtsendTextureOverride](Include--Render--resident_texture_menu_views#struct-selectiontextloadapplyartsendtextureoverride): Resident texture menu state from its resource word to its texture storage.
 - [resident_texture_menu_views struct FrontendInputSelector](Include--Render--resident_texture_menu_views#struct-frontendinputselector): Frontend action mapping selected by g_artsendActionMappingSelection.
-- [resident_texture_menu_views struct ArtsendTextureMenuState](Include--Render--resident_texture_menu_views#struct-artsendtexturemenustate): The us-rev1 resident texture menu state (g_artsendTextureViewer, 0x21BC bytes): TextLoad_ResetArtsendTextureState clears it, Tengine_LoadSelectedTexture loads the selected entry and Tengine_UpdateArtsendTexturePreview steps the selection.
+- [resident_texture_menu_views struct ArtsendTextureMenuState](Include--Render--resident_texture_menu_views#struct-artsendtexturemenustate): The us-rev1 resident texture menu state, 0x21BC bytes.
 - [resident_texture_menu_views struct ArtsendTextureSelection](Include--Render--resident_texture_menu_views#struct-artsendtextureselection): Selection of the texture viewer.
 
 ## Include/Render/sequence_prompt_state_views.h
@@ -3365,9 +3350,8 @@ Page: [scene_updateanddrawworld](Include--Scene--scene_updateanddrawworld)
 
 - [scene_updateanddrawworld struct FloorGrid](Include--Scene--scene_updateanddrawworld#struct-floorgrid): Grid of floor cells.
 - [scene_updateanddrawworld struct FloorPolygonTable](Include--Scene--scene_updateanddrawworld#struct-floorpolygontable): Counted polygon records in model resource section 2.
-- [scene_updateanddrawworld struct Entity](Include--Scene--scene_updateanddrawworld#struct-entity): A placed prop instance (0xE8 bytes), stored inline in a scene cell resource's section 0.
-- [scene_updateanddrawworld struct GlobalMode](Include--Scene--scene_updateanddrawworld#struct-globalmode): Global mode byte.
-- [scene_updateanddrawworld struct GridAxisSection](Include--Scene--scene_updateanddrawworld#struct-gridaxissection): Separate pack sections retain their actual element types; no payload overlay.
+- [scene_updateanddrawworld struct Entity](Include--Scene--scene_updateanddrawworld#struct-entity): A 20 byte load time trigger record, laid out like Trigger with its last byte in use.
+- [scene_updateanddrawworld struct GridAxisSection](Include--Scene--scene_updateanddrawworld#struct-gridaxissection): One axis of the floor grid.
 - [scene_updateanddrawworld struct WorldSectorExtentTable](Include--Scene--scene_updateanddrawworld#struct-worldsectorextenttable): Table of world sector extents.
 - [scene_updateanddrawworld struct ScenePropSection](Include--Scene--scene_updateanddrawworld#struct-scenepropsection): Section of scene props.
 
@@ -3387,12 +3371,11 @@ Page: [simple_instance_record](Include--Scene--simple_instance_record)
 
 Page: [sky_postscreenmessage](Include--Sched--sky_postscreenmessage)
 
-- [sky_postscreenmessage struct Rotor](Include--Sched--sky_postscreenmessage#struct-rotor): Rotor fields of a sky layer.
-- [sky_postscreenmessage struct Reusable](Include--Sched--sky_postscreenmessage#struct-reusable): Reusable object with its counters.
+- [sky_postscreenmessage struct Rotor](Include--Sched--sky_postscreenmessage#struct-rotor): A sky layer record as the rotor update and the layer sorts use it.
+- [sky_postscreenmessage struct Reusable](Include--Sched--sky_postscreenmessage#struct-reusable): The current collision result as the reset code writes it, with the contact records at 0x9C to 0xC4.
 - [sky_postscreenmessage struct BlockVirtualFreeVirtualRegion](Include--Sched--sky_postscreenmessage#struct-blockvirtualfreevirtualregion): Request to free a virtual region.
 - [sky_postscreenmessage struct PagerState](Include--Sched--sky_postscreenmessage#struct-pagerstate): State of the resource pager.
 - [sky_postscreenmessage struct Block10](Include--Sched--sky_postscreenmessage#struct-block10): Pager operation request.
-- [sky_postscreenmessage struct AnimationInfo](Include--Sched--sky_postscreenmessage#struct-animationinfo): Frame count and frames of an animation.
 
 ## Include/System/contact_effect.h
 

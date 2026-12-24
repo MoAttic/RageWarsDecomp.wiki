@@ -62,23 +62,11 @@ Behavior:
 struct TableFrontendMarkLinkedTrialsAvailable
 ```
 
-A link table row that lists the first trial and up to three follow-up trials that unlock together.
+The head of a stage preset copy, seen as the record flag and the trials that finishing this one unlocks.
 
 Behavior:
 
-- Tells which trials become available when the first one is finished.
-
-### struct RecordFrontendFillTrialPresetWeaponRows
-
-```c
-struct RecordFrontendFillTrialPresetWeaponRows
-```
-
-The level data preset of a trial, seen from its weapon list.
-
-Behavior:
-
-- Supplies the weapon rows that the frontend lists for a trial.
+- Tells which trials become available when a trial is finished.
 
 ## Functions
 

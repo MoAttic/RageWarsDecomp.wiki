@@ -14,11 +14,11 @@ Source: `Include/Common/session_state.h`
 struct MessageList
 ```
 
-No docblock yet.
+The open menus of one owner: an intrusive list of menu nodes and the slot the next menu takes.
 
 Behavior:
 
-- Head of the on-screen message list that stores the first menu node, a flag and the list rotation.
+- Head of the on-screen menu list, with its link offsets, live node count and list rotation.
 
 ### struct RosterEntry
 
@@ -26,11 +26,11 @@ Behavior:
 struct RosterEntry
 ```
 
-No docblock yet.
+Roster record of one player slot, 0x96 bytes apart.
 
 Behavior:
 
-- Roster record of one player slot that exposes the active flag at offset 0x78 and the team byte at offset 0x92.
+- Session code reads whether the slot is active and which team it plays for.
 
 ### struct Settings580
 
@@ -38,7 +38,7 @@ Behavior:
 struct Settings580
 ```
 
-No docblock yet.
+The option bytes and eight player roster at the start of the game settings record.
 
 Behavior:
 
@@ -50,7 +50,7 @@ Behavior:
 struct GameRules
 ```
 
-No docblock yet.
+The match clock, limits, scores and frag tag and capture the flag state, laid out as CGameStatus.
 
 Behavior:
 
@@ -62,7 +62,7 @@ Behavior:
 struct GameSessionState
 ```
 
-No docblock yet.
+The fallback camera message list, the globals up to the game settings and the settings record, as one run of memory.
 
 Behavior:
 
@@ -76,6 +76,6 @@ None.
 
 ## Related
 
-- Uses: [types](Include--types)
+- Uses: [gameplay_settings](Include--Common--gameplay_settings), [types](Include--types)
 - Used By: [game_session](Include--Common--game_session), [gameplay_camera](Include--Common--gameplay_camera), [runtime_declarations](Include--Common--runtime_declarations), [shared_optionsscreen](Include--Common--shared_optionsscreen), [textlayermetrics](Include--Common--textlayermetrics), [player_rules](Include--Game--player_rules), [menu_createmenufromparameters](Include--Menu--menu_createmenufromparameters), [nav](Source--Ai--nav)
 - Related Blobs: none

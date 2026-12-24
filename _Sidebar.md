@@ -257,7 +257,6 @@
     - [events_layouts](Include--Engine--events_layouts)
     - [geometry_layouts](Include--Engine--geometry_layouts)
     - [light_volume_lookup](Include--Engine--light_volume_lookup)
-    - [lighting_layouts](Include--Engine--lighting_layouts)
     - [scene_emac_text](Include--Engine--scene_emac_text)
     - Audio
       - [audio](Include--Engine--Audio--audio)

@@ -20,6 +20,10 @@ Behavior:
 
 - Actor record used by collision movement, holding type, position, room, vertical velocity, ground height, contact data, angle and status.
 
+Invariants:
+
+- The layout is that of the first 0x104 bytes of LevelActor.
+
 ### struct Shared_CollisionProbeState
 
 ```c
@@ -56,6 +60,10 @@ Behavior:
 
 - Working frame of one collision move, holding the actor, sweep reach, start and target points, hit data, probe words and the resulting position.
 
+Invariants:
+
+- The first 0x1B0 bytes have the layout of ActorMotion and the ground record at 0x1B0 that of SurfaceHit.
+
 ## Functions
 
 None.
@@ -64,6 +72,6 @@ None.
 
 ## Related
 
-- Uses: [types](Include--types)
+- Uses: [box_contact](Include--Common--box_contact), [vector](Include--Common--vector), [types](Include--types)
 - Used By: [collision_sweep_views](Include--Camera--collision_sweep_views), [runtime_declarations](Include--Common--runtime_declarations), [frontend_address_symbols](Include--Frontend--frontend_address_symbols)
 - Related Blobs: none

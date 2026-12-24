@@ -14,11 +14,11 @@ Source: `Include/Render/rangenode.h`
 struct Blast
 ```
 
-Blast radius and damage.
+Parameters of a contact handler that carries a position and two words.
 
 Behavior:
 
-- Blast code reads the radius and the damage through this layout.
+- Passes the event position, radius and damage to the blast handlers by value.
 
 ### struct ParamsEventsStartActorEmitter
 
@@ -30,7 +30,7 @@ Parameters of the actor emitter start event.
 
 Behavior:
 
-- The emitter start reads the value, angle and scale from this record.
+- The emitter start reads the clip group, angle and scale from this record.
 
 ### struct EventCounterParameters
 
@@ -38,11 +38,11 @@ Behavior:
 struct EventCounterParameters
 ```
 
-Parameters of the event counter.
+Parameters of the team clip event.
 
 Behavior:
 
-- The event counter reads the half value, the value and the team from this record.
+- Passes the sound id and team number to Events_PlayTeamClip by value.
 
 ### struct Filter
 
@@ -50,23 +50,11 @@ Behavior:
 struct Filter
 ```
 
-Filter with a type and a mask.
+Actor whose category and model flags filter an effect.
 
 Behavior:
 
-- Event code reads the type and the mask of the filter through this layout.
-
-### struct Inner
-
-```c
-struct Inner
-```
-
-Inner object that holds a resource.
-
-Behavior:
-
-- The emitter start reaches the resource of the inner object through this layout.
+- Events_SpawnFilteredActorEffect chooses its team test from it.
 
 ### struct ContextEventsStartActorEmitter
 
@@ -78,7 +66,7 @@ Context of the actor emitter start event.
 
 Behavior:
 
-- The emitter start reaches the inner object through this layout.
+- The emitter start reaches the player of the context actor through it.
 
 ## Functions
 
@@ -88,6 +76,6 @@ None.
 
 ## Related
 
-- Uses: [aiprofile](Include--Common--aiprofile), [animation_pool](Include--Common--animation_pool), [audio_voice_allocation](Include--Common--audio_voice_allocation), [geometry_blend_and_instance_views](Include--Common--geometry_blend_and_instance_views), [resident_event_handler](Include--Common--resident_event_handler), [Include/Common/results](Include--Common--results), [sharedplayer](Include--Common--sharedplayer), [types](Include--types)
+- Uses: [aiprofile](Include--Common--aiprofile), [animation_pool](Include--Common--animation_pool), [audio_voice_allocation](Include--Common--audio_voice_allocation), [geometry_blend_and_instance_views](Include--Common--geometry_blend_and_instance_views), [resident_event_handler](Include--Common--resident_event_handler), [Include/Common/results](Include--Common--results), [sharedplayer](Include--Common--sharedplayer), [events_layouts](Include--Engine--events_layouts), [types](Include--types)
 - Used By: [polycol_tracegeometry](Include--Engine--Unicol--Polycol--polycol_tracegeometry), [portal](Source--Ai--Nav--portal), [cteamselect](Source--Ai--cteamselect), [nav](Source--Ai--nav), [playerai](Source--Ai--playerai), [Source/Ai/weapon](Source--Ai--weapon), [camera](Source--Camera--camera), [BitArray](Source--Engine--Anim--BitArray), [RAXPlayer](Source--Engine--Audio--RAXPlayer), [instcol](Source--Engine--Unicol--instcol), [events](Source--Engine--events), [gdynlight](Source--Engine--gdynlight), [geometry](Source--Engine--geometry), [link](Source--Engine--link), [mattable](Source--Engine--mattable), [particle](Source--Engine--particle), [visdata_decoderegiongrid](Source--Engine--visdata_decoderegiongrid), [volume](Source--Engine--volume), [Source/Frontend/join](Source--Frontend--join), [Source/Frontend/menu](Source--Frontend--menu), [menu_image](Source--Frontend--menu_image), [menuimage](Source--Frontend--menuimage), [pakprofile](Source--Frontend--pakprofile), [Source/Frontend/player](Source--Frontend--player), [playercount](Source--Frontend--playercount), [Source/Frontend/results](Source--Frontend--results), [playerstate](Source--Menu--Misc--playerstate), [Source/Menu/character](Source--Menu--character), [encoded](Source--Menu--encoded), [Source/Menu/player](Source--Menu--player), [sound](Source--Menu--sound), [Source/Ovlgame/scene](Source--Ovlgame--scene), [N64_Eng](Source--Ui--Quag--N64_Eng), [pakinterfacescreen](Source--Ui--Tsmos--Screens--pakinterfacescreen), [scenariosetupscreen](Source--Ui--Tsmos--Screens--scenariosetupscreen), [smp_button](Source--Ui--Tsmos--Smp--smp_button), [smp_flicker](Source--Ui--Tsmos--Smp--smp_flicker), [smp_list](Source--Ui--Tsmos--Smp--smp_list), [smp_slider](Source--Ui--Tsmos--Smp--smp_slider), [Source/frontend](Source--frontend), [itemmenu](Source--itemmenu), [Source/menu](Source--menu)
 - Related Blobs: none
