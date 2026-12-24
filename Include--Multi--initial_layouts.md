@@ -8,29 +8,17 @@ Source: `Include/Multi/initial_layouts.h`
 
 ## Data
 
-### struct FlagOwnerMultiResetPlayerGameOverTimer
-
-```c
-struct FlagOwnerMultiResetPlayerGameOverTimer
-```
-
-Owner whose flags the game over timer reset changes.
-
-Behavior:
-
-- The timer reset clears a flag bit of the owner through this layout.
-
 ### struct HolderMultiResetPlayerGameOverTimer
 
 ```c
 struct HolderMultiResetPlayerGameOverTimer
 ```
 
-Holder of the game over timer owner.
+Game over menu whose second entry is hidden by the timer reset.
 
 Behavior:
 
-- The timer reset reaches its owner through this layout.
+- The reset MUST clear only the highlight bit of that entry.
 
 ## Functions
 
@@ -40,6 +28,6 @@ None.
 
 ## Related
 
-- Uses: [types](Include--types)
+- Uses: [built_menu](Include--Menu--built_menu), [types](Include--types)
 - Used By: [initial](Source--Multi--initial)
 - Related Blobs: none

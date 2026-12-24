@@ -16,7 +16,7 @@ Page: [Include/Achieve/achieve](Include--Achieve--achieve)
 
 Page: [achieve_advanceresultmodelpreview](Include--Achieve--achieve_advanceresultmodelpreview)
 
-- [achieve_advanceresultmodelpreview struct SelectionMessageScreen](Include--Achieve--achieve_advanceresultmodelpreview#struct-selectionmessagescreen): Selection message screen of the results preview.
+- [achieve_advanceresultmodelpreview struct SelectionMessageScreen](Include--Achieve--achieve_advanceresultmodelpreview#struct-selectionmessagescreen): Results preview screen read through its selection message fields.
 
 ## Include/Achieve/match_getresulttext.h
 
@@ -28,7 +28,7 @@ Page: [match_getresulttext](Include--Achieve--match_getresulttext)
 
 Page: [preset_and_weapon_unlock_views](Include--Achieve--preset_and_weapon_unlock_views)
 
-- [preset_and_weapon_unlock_views struct PresetTable](Include--Achieve--preset_and_weapon_unlock_views#struct-presettable): Table of preset rows of a level.
+- [preset_and_weapon_unlock_views struct PresetTable](Include--Achieve--preset_and_weapon_unlock_views#struct-presettable): Per level data record with its weapon preset rows.
 
 ## Include/Achieve/weapon_unlock_records.h
 
@@ -275,7 +275,7 @@ Page: [cache_allocresourceblock](Include--Cache--cache_allocresourceblock)
 
 Page: [camera_layouts](Include--Camera--camera_layouts)
 
-- [camera_layouts struct TransformWorld](Include--Camera--camera_layouts#struct-transformworld): The world record that holds the camera shake effects.
+- [camera_layouts struct TransformWorld](Include--Camera--camera_layouts#struct-transformworld): Screen message owner seen from its primary camera.
 
 ## Include/Camera/collision_sweep_views.h
 
@@ -294,13 +294,13 @@ Page: [collision_sweep_views](Include--Camera--collision_sweep_views)
 
 Page: [fade_and_color_blend_views](Include--Camera--fade_and_color_blend_views)
 
-- [fade_and_color_blend_views struct ViewFlags](Include--Camera--fade_and_color_blend_views#struct-viewflags): The flag word of a view.
-- [fade_and_color_blend_views struct ColorBlendRecord](Include--Camera--fade_and_color_blend_views#struct-colorblendrecord): A color keyframe of an area's environment.
-- [fade_and_color_blend_views struct Overlay](Include--Camera--fade_and_color_blend_views#struct-overlay): A screen overlay with its fade timings.
-- [fade_and_color_blend_views struct LensFlareEffectState](Include--Camera--fade_and_color_blend_views#struct-lensflareeffectstate): The state of a lens flare effect.
-- [fade_and_color_blend_views struct ThreeChannels](Include--Camera--fade_and_color_blend_views#struct-threechannels): Three color channels of a screen effect.
-- [fade_and_color_blend_views struct Rotation](Include--Camera--fade_and_color_blend_views#struct-rotation): A rotation of four floats that can also be read as four words.
-- [fade_and_color_blend_views struct TransformVector](Include--Camera--fade_and_color_blend_views#struct-transformvector): A vector that can also be read as three words.
+- [fade_and_color_blend_views struct ViewFlags](Include--Camera--fade_and_color_blend_views#struct-viewflags): Flag word of a view.
+- [fade_and_color_blend_views struct ColorBlendRecord](Include--Camera--fade_and_color_blend_views#struct-colorblendrecord): Area record of 0x64 bytes from the level's model section.
+- [fade_and_color_blend_views struct Overlay](Include--Camera--fade_and_color_blend_views#struct-overlay): Fade block of a camera record.
+- [fade_and_color_blend_views struct LensFlareEffectState](Include--Camera--fade_and_color_blend_views#struct-lensflareeffectstate): State of a lens flare effect.
+- [fade_and_color_blend_views struct ThreeChannels](Include--Camera--fade_and_color_blend_views#struct-threechannels): Camera read for its clear color.
+- [fade_and_color_blend_views struct Rotation](Include--Camera--fade_and_color_blend_views#struct-rotation): Rotation usable as floats or raw words.
+- [fade_and_color_blend_views struct TransformVector](Include--Camera--fade_and_color_blend_views#struct-transformvector): Vector usable as floats or raw words.
 
 ## Include/Common/active.h
 
@@ -746,16 +746,16 @@ Page: [frag_tag_scores](Include--Common--frag_tag_scores)
 
 Page: [frontend_video_mode](Include--Common--frontend_video_mode)
 
-- [frontend_video_mode struct FrontendVideoModeParameters](Include--Common--frontend_video_mode#struct-frontendvideomodeparameters): No docblock yet.
-- [frontend_video_mode struct FrontendVideoDimensions](Include--Common--frontend_video_mode#struct-frontendvideodimensions): No docblock yet.
-- [frontend_video_mode struct FrontendScreenViewport](Include--Common--frontend_video_mode#struct-frontendscreenviewport): No docblock yet.
-- [frontend_video_mode struct VideoViewList](Include--Common--frontend_video_mode#struct-videoviewlist): No docblock yet.
+- [frontend_video_mode struct FrontendVideoModeParameters](Include--Common--frontend_video_mode#struct-frontendvideomodeparameters): Parameters of one frontend video mode.
+- [frontend_video_mode struct FrontendVideoDimensions](Include--Common--frontend_video_mode#struct-frontendvideodimensions): Size of a frontend video mode.
+- [frontend_video_mode struct FrontendScreenViewport](Include--Common--frontend_video_mode#struct-frontendscreenviewport): Gameplay camera resized as a screen view.
+- [frontend_video_mode struct VideoViewList](Include--Common--frontend_video_mode#struct-videoviewlist): Camera group header followed by the default view.
 
 ## Include/Common/game_player_and_menu_state.h
 
 Page: [game_player_and_menu_state](Include--Common--game_player_and_menu_state)
 
-- [game_player_and_menu_state struct GamePlayerAndMenuState](Include--Common--game_player_and_menu_state#struct-gameplayerandmenustate): No docblock yet.
+- [game_player_and_menu_state struct GamePlayerAndMenuState](Include--Common--game_player_and_menu_state#struct-gameplayerandmenustate): Player pool record followed by the resident frontend state.
 
 ## Include/Common/game_session.h
 
@@ -869,20 +869,20 @@ Page: [heap_arena](Include--Common--heap_arena)
 
 Page: [hud_effects](Include--Common--hud_effects)
 
-- [hud_effects struct MarkerItemMenuRestoreBootMemory](Include--Common--hud_effects#struct-markeritemmenurestorebootmemory): No docblock yet.
-- [hud_effects struct EffectList](Include--Common--hud_effects#struct-effectlist): No docblock yet.
-- [hud_effects struct EffectPool](Include--Common--hud_effects#struct-effectpool): No docblock yet.
-- [hud_effects struct COverlay](Include--Common--hud_effects#struct-coverlay): No docblock yet.
-- [hud_effects struct Bar](Include--Common--hud_effects#struct-bar): No docblock yet.
-- [hud_effects struct EffectTimer](Include--Common--hud_effects#struct-effecttimer): No docblock yet.
-- [hud_effects struct RibbonSegment](Include--Common--hud_effects#struct-ribbonsegment): No docblock yet.
-- [hud_effects struct RibbonActor](Include--Common--hud_effects#struct-ribbonactor): No docblock yet.
-- [hud_effects struct ProjectedMarkTransform](Include--Common--hud_effects#struct-projectedmarktransform): No docblock yet.
-- [hud_effects struct ProjectedMark](Include--Common--hud_effects#struct-projectedmark): No docblock yet.
-- [hud_effects struct RibbonWorld](Include--Common--hud_effects#struct-ribbonworld): No docblock yet.
-- [hud_effects struct Hud](Include--Common--hud_effects#struct-hud): No docblock yet.
-- [hud_effects struct CItem](Include--Common--hud_effects#struct-citem): No docblock yet.
-- [hud_effects struct CItemMenu_t](Include--Common--hud_effects#struct-citemmenu_t): No docblock yet.
+- [hud_effects struct MarkerItemMenuRestoreBootMemory](Include--Common--hud_effects#struct-markeritemmenurestorebootmemory): Text of the warm boot marker.
+- [hud_effects struct EffectList](Include--Common--hud_effects#struct-effectlist): Short effect list without the relative link offsets of an intrusive list.
+- [hud_effects struct EffectPool](Include--Common--hud_effects#struct-effectpool): Fixed set of effect entries split by use.
+- [hud_effects struct COverlay](Include--Common--hud_effects#struct-coverlay): On screen overlay widget that moves toward a target under a script.
+- [hud_effects struct Bar](Include--Common--hud_effects#struct-bar): HUD status bar built on a moving overlay.
+- [hud_effects struct EffectTimer](Include--Common--hud_effects#struct-effecttimer): Linked entry that calls a function at a fixed interval.
+- [hud_effects struct RibbonSegment](Include--Common--hud_effects#struct-ribbonsegment): One segment of a ribbon trail, stride 0xB8.
+- [hud_effects struct RibbonActor](Include--Common--hud_effects#struct-ribbonactor): Ribbon trail of 0x54 bytes from the HUD ribbon pool.
+- [hud_effects struct ProjectedMarkTransform](Include--Common--hud_effects#struct-projectedmarktransform): Fixed point matrix of a projected mark.
+- [hud_effects struct ProjectedMark](Include--Common--hud_effects#struct-projectedmark): Projected impact mark kept in a surface cell list.
+- [hud_effects struct RibbonWorld](Include--Common--hud_effects#struct-ribbonworld): Storage for every HUD ribbon effect, timer and projected mark.
+- [hud_effects struct Hud](Include--Common--hud_effects#struct-hud): HUD allocation shared by the session and the tutorial.
+- [hud_effects struct CItem](Include--Common--hud_effects#struct-citem): One slot of the toggle item menu.
+- [hud_effects struct CItemMenu_t](Include--Common--hud_effects#struct-citemmenu_t): Four slot toggle menu of a player.
 
 ## Include/Common/integerstate2c.h
 
@@ -926,7 +926,7 @@ Page: [lens_flare](Include--Common--lens_flare)
 
 Page: [Include/Common/level](Include--Common--level)
 
-- [Include/Common/level struct ItemOvlSceneDispatchSelectedEntityKinds](Include--Common--level#struct-itemovlscenedispatchselectedentitykinds): No docblock yet.
+- [Include/Common/level struct ItemOvlSceneDispatchSelectedEntityKinds](Include--Common--level#struct-itemovlscenedispatchselectedentitykinds): World trigger whose activation code selects dispatch.
 
 ## Include/Common/level_actor.h
 
@@ -1426,10 +1426,9 @@ Page: [pickup_entry_tables](Include--Common--pickup_entry_tables)
 
 Page: [player_action_and_pose_views](Include--Common--player_action_and_pose_views)
 
-- [player_action_and_pose_views struct EntryPlayerHasLinkedWorldFlagSix](Include--Common--player_action_and_pose_views#struct-entryplayerhaslinkedworldflagsix): No docblock yet.
-- [player_action_and_pose_views struct PlayerRangedPitchLimits](Include--Common--player_action_and_pose_views#struct-playerrangedpitchlimits): No docblock yet.
-- [player_action_and_pose_views struct Actor126](Include--Common--player_action_and_pose_views#struct-actor126): No docblock yet.
-- [player_action_and_pose_views struct Object126](Include--Common--player_action_and_pose_views#struct-object126): No docblock yet.
+- [player_action_and_pose_views struct PlayerRangedPitchLimits](Include--Common--player_action_and_pose_views#struct-playerrangedpitchlimits): Pose definition that pitches the body by the player's aim.
+- [player_action_and_pose_views struct Actor126](Include--Common--player_action_and_pose_views#struct-actor126): Player drawn with a force marker.
+- [player_action_and_pose_views struct Object126](Include--Common--player_action_and_pose_views#struct-object126): Actor used as the force marker object.
 
 ## Include/Common/player_item_inventory.h
 
@@ -1519,7 +1518,7 @@ Page: [rendercounters](Include--Common--rendercounters)
 
 Page: [rendersettings](Include--Common--rendersettings)
 
-- [rendersettings struct RenderSettings](Include--Common--rendersettings#struct-rendersettings): No docblock yet.
+- [rendersettings struct RenderSettings](Include--Common--rendersettings#struct-rendersettings): Render settings of the session at offset 0x26D8C.
 
 ## Include/Common/rendersortrecord.h
 
@@ -1857,9 +1856,9 @@ Page: [sharedplayer](Include--Common--sharedplayer)
 
 Page: [sky_layers](Include--Common--sky_layers)
 
-- [sky_layers struct Host](Include--Common--sky_layers#struct-host): No docblock yet.
-- [sky_layers struct CROMSkyLayer](Include--Common--sky_layers#struct-cromskylayer): No docblock yet.
-- [sky_layers struct Effect](Include--Common--sky_layers#struct-effect): No docblock yet.
+- [sky_layers struct Host](Include--Common--sky_layers#struct-host): Camera that hosts a sky rotor.
+- [sky_layers struct CROMSkyLayer](Include--Common--sky_layers#struct-cromskylayer): Sky layer definition loaded from the level.
+- [sky_layers struct Effect](Include--Common--sky_layers#struct-effect): Sky layer runtime record being initialized.
 
 ## Include/Common/small_records.h
 
@@ -3181,7 +3180,7 @@ Page: [optioneditstate](Include--Menu--optioneditstate)
 
 Page: [options_types](Include--Menu--options_types)
 
-- [options_types struct Shared_OptionsScreen](Include--Menu--options_types#struct-shared_optionsscreen): The options screen with its cursor, tabs, page, title, header, footer, icons, sliders, lists, state and prompt.
+- [options_types struct Shared_OptionsScreen](Include--Menu--options_types#struct-shared_optionsscreen): State of the options screen.
 
 ## Include/Menu/pak_directory_views.h
 
@@ -3338,17 +3337,16 @@ Page: [widget_records](Include--Menu--widget_records)
 
 Page: [initial](Source--Multi--initial)
 
-- [initial struct HolderMultiIsPlayerItemAvailable](Source--Multi--initial#struct-holdermultiisplayeritemavailable): Holder of the player item availability.
-- [initial struct MultiplayerAvailabilityItem](Source--Multi--initial#struct-multiplayeravailabilityitem): Menu item of multiplayer availability.
-- [initial struct ControllerPakDialogContext](Source--Multi--initial#struct-controllerpakdialogcontext): Context of the controller pak dialogs.
-- [initial struct Part](Source--Multi--initial#struct-part): Part with an active flag.
+- [initial struct HolderMultiIsPlayerItemAvailable](Source--Multi--initial#struct-holdermultiisplayeritemavailable): Menu whose player and fade values drive the item availability icons.
+- [initial struct MultiplayerAvailabilityItem](Source--Multi--initial#struct-multiplayeravailabilityitem): Menu whose third entry offers multiplayer.
+- [initial struct ControllerPakDialogContext](Source--Multi--initial#struct-controllerpakdialogcontext): Menu that opens a Controller Pak dialog.
+- [initial struct Part](Source--Multi--initial#struct-part): Player option record written by match setup.
 
 ## Include/Multi/initial_layouts.h
 
 Page: [initial_layouts](Include--Multi--initial_layouts)
 
-- [initial_layouts struct FlagOwnerMultiResetPlayerGameOverTimer](Include--Multi--initial_layouts#struct-flagownermultiresetplayergameovertimer): Owner whose flags the game over timer reset changes.
-- [initial_layouts struct HolderMultiResetPlayerGameOverTimer](Include--Multi--initial_layouts#struct-holdermultiresetplayergameovertimer): Holder of the game over timer owner.
+- [initial_layouts struct HolderMultiResetPlayerGameOverTimer](Include--Multi--initial_layouts#struct-holdermultiresetplayergameovertimer): Game over menu whose second entry is hidden by the timer reset.
 
 ## Include/Multi/player_slots.h
 
@@ -3385,8 +3383,8 @@ Page: [ovlgame_initializedynamiclightpool](Include--Ovlgame--ovlgame_initialized
 
 Page: [ovlgame_initializeplayerpool](Include--Ovlgame--ovlgame_initializeplayerpool)
 
-- [ovlgame_initializeplayerpool struct PlayerSpawnActivationActor](Include--Ovlgame--ovlgame_initializeplayerpool#struct-playerspawnactivationactor): Player fields used to activate a spawn.
-- [ovlgame_initializeplayerpool struct MenuPlayerPoolRecord](Include--Ovlgame--ovlgame_initializeplayerpool#struct-menuplayerpoolrecord): A 0x44-byte record: three leading words, two lists of 0x16DC/0x16E0-linked nodes, four trailing words.
+- [ovlgame_initializeplayerpool struct PlayerSpawnActivationActor](Include--Ovlgame--ovlgame_initializeplayerpool#struct-playerspawnactivationactor): Player being activated at a spawn point.
+- [ovlgame_initializeplayerpool struct MenuPlayerPoolRecord](Include--Ovlgame--ovlgame_initializeplayerpool#struct-menuplayerpoolrecord): Menu player pool of 0x44 bytes.
 
 ## Include/Ovlgame/player_layouts.h
 
@@ -3404,12 +3402,12 @@ Page: [render_buffer_resources](Include--Ovlgame--render_buffer_resources)
 
 Page: [scene_dispatchandrecyclequeuedtriggers](Include--Ovlgame--scene_dispatchandrecyclequeuedtriggers)
 
-- [scene_dispatchandrecyclequeuedtriggers struct Level](Include--Ovlgame--scene_dispatchandrecyclequeuedtriggers#struct-level): Level fields used to dispatch triggers.
-- [scene_dispatchandrecyclequeuedtriggers struct SceneFrameItemBank](Include--Ovlgame--scene_dispatchandrecyclequeuedtriggers#struct-sceneframeitembank): Bank of frame items.
-- [scene_dispatchandrecyclequeuedtriggers struct Ent](Include--Ovlgame--scene_dispatchandrecyclequeuedtriggers#struct-ent): Definition entry with scaled values.
-- [scene_dispatchandrecyclequeuedtriggers struct ParticleEffectRelocationFrame](Include--Ovlgame--scene_dispatchandrecyclequeuedtriggers#struct-particleeffectrelocationframe): Frame of the particle effect relocation.
+- [scene_dispatchandrecyclequeuedtriggers struct Level](Include--Ovlgame--scene_dispatchandrecyclequeuedtriggers#struct-level): World record whose trigger tables are dispatched.
+- [scene_dispatchandrecyclequeuedtriggers struct SceneFrameItemBank](Include--Ovlgame--scene_dispatchandrecyclequeuedtriggers#struct-sceneframeitembank): Bank of frame item references.
+- [scene_dispatchandrecyclequeuedtriggers struct Ent](Include--Ovlgame--scene_dispatchandrecyclequeuedtriggers#struct-ent): Actor definition record scaled after unpacking.
+- [scene_dispatchandrecyclequeuedtriggers struct ParticleEffectRelocationFrame](Include--Ovlgame--scene_dispatchandrecyclequeuedtriggers#struct-particleeffectrelocationframe): Point set of a route whose frames carry item references.
 - [scene_dispatchandrecyclequeuedtriggers struct PieceGroup](Include--Ovlgame--scene_dispatchandrecyclequeuedtriggers#struct-piecegroup): Group of particle effect pieces.
-- [scene_dispatchandrecyclequeuedtriggers struct SceneTriggerQueueOwner](Include--Ovlgame--scene_dispatchandrecyclequeuedtriggers#struct-scenetriggerqueueowner): Owner of the queued triggers.
+- [scene_dispatchandrecyclequeuedtriggers struct SceneTriggerQueueOwner](Include--Ovlgame--scene_dispatchandrecyclequeuedtriggers#struct-scenetriggerqueueowner): World record that owns the trigger timer queues.
 - [scene_dispatchandrecyclequeuedtriggers Scene_DispatchAndRecycleQueuedTriggers](Include--Ovlgame--scene_dispatchandrecyclequeuedtriggers#scene_dispatchandrecyclequeuedtriggers): Release every active entry of owner and move it onto the spare list.
 
 ## Include/Pakinterfacescreen/ovl1_j.h
@@ -3605,8 +3603,8 @@ Page: [polytrak2_decodescalarsamples_data](Include--System--polytrak2_decodescal
 
 Page: [timed_effect_and_item_menu_views](Include--System--timed_effect_and_item_menu_views)
 
-- [timed_effect_and_item_menu_views struct EffectColorContribution](Include--System--timed_effect_and_item_menu_views#struct-effectcolorcontribution): Color contribution of a timed effect.
-- [timed_effect_and_item_menu_views struct GameSprite](Include--System--timed_effect_and_item_menu_views#struct-gamesprite): Sprite of an image.
+- [timed_effect_and_item_menu_views struct EffectColorContribution](Include--System--timed_effect_and_item_menu_views#struct-effectcolorcontribution): Animator read as a menu model color contribution.
+- [timed_effect_and_item_menu_views struct GameSprite](Include--System--timed_effect_and_item_menu_views#struct-gamesprite): Loaded sprite image.
 
 ## Include/Texture/archive_image_records.h
 
@@ -3798,10 +3796,10 @@ Page: [Source/menu](Source--menu)
 
 Page: [onscrn](Source--onscrn)
 
-- [onscrn struct LoadedImageTable](Source--onscrn#struct-loadedimagetable): Loaded image resource: an eight-byte header followed by count eight-byte entries. Header bytes +2..+7 still require resource-format provenance.
+- [onscrn struct LoadedImageTable](Source--onscrn#struct-loadedimagetable): Loaded image resource: an eight byte header followed by eight byte entries.
 - [onscrn struct TextureTileBlock](Source--onscrn#struct-texturetileblock): One tile block of a texture.
 - [onscrn struct TextureTileGrid](Source--onscrn#struct-texturetilegrid): Grid of texture tile blocks.
-- [onscrn struct ResolvedImageResource](Source--onscrn#struct-resolvedimageresource): Resolved image payload and its one-byte resource tag; trailing bytes are ABI padding.
+- [onscrn struct ResolvedImageResource](Source--onscrn#struct-resolvedimageresource): Image payload resolved from an image table entry.
 
 ## Include/options.h
 

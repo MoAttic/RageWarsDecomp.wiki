@@ -183,7 +183,7 @@
   - [pakqueuestate](Include--Common--pakqueuestate): 1 type, 0 functions
   - [particle_lighting](Include--Common--particle_lighting): 1 type, 0 functions
   - [pickup_entry_tables](Include--Common--pickup_entry_tables): 9 types, 0 functions
-  - [player_action_and_pose_views](Include--Common--player_action_and_pose_views): 4 types, 0 functions
+  - [player_action_and_pose_views](Include--Common--player_action_and_pose_views): 3 types, 0 functions
   - [player_item_inventory](Include--Common--player_item_inventory): 1 type, 0 functions
   - [player_join_requests](Include--Common--player_join_requests): 4 types, 0 functions
   - [player_pool_and_inode_cache_views](Include--Common--player_pool_and_inode_cache_views): 3 types, 0 functions
@@ -367,7 +367,7 @@
     - [save_snapshot](Include--Menu--Pak--save_snapshot): 4 types, 0 functions
     - [snapshot_payload](Include--Menu--Pak--snapshot_payload): 3 types, 0 functions
 - Multi
-  - [initial_layouts](Include--Multi--initial_layouts): 2 types, 0 functions
+  - [initial_layouts](Include--Multi--initial_layouts): 1 type, 0 functions
   - [player_slots](Include--Multi--player_slots): 2 types, 0 functions
   - [setup_setupnamespinner](Include--Multi--setup_setupnamespinner): 7 types, 0 functions
 - Ovlgame
