@@ -32,13 +32,25 @@ Behavior:
 
 - A weapon state is entered and updated through its callbacks and drives its animation, scale, threshold and flags.
 
+### struct WeaponStateTableHeader
+
+```c
+struct WeaponStateTableHeader
+```
+
+The head of a state table: the next table to search when a state is not found, then seven words that Actor_RequestActorState and the state walkers never read (zero in every table).
+
+Behavior:
+
+- A weapon state that is missing from a table is searched in the next one.
+
 ### struct WeaponStateTable
 
 ```c
 struct WeaponStateTable
 ```
 
-A state table: the next table to search when id is not found (the entries end with id -1), seven words that Actor_RequestActorState and the state walkers never read (zero in every table), then the entries.
+A state table: its head, then the entries, which end with id -1.
 
 Behavior:
 
@@ -53,5 +65,5 @@ None.
 ## Related
 
 - Uses: [types](Include--types)
-- Used By: [runtime_declarations](Include--Common--runtime_declarations), [weapon_state_tables](Include--WeaponStateTables--weapon_state_tables)
+- Used By: [runtime_declarations](Include--Common--runtime_declarations), [weapon_state_tables](Include--WeaponStateTables--weapon_state_tables), [earlier_weapon_requirements](Source--Ai--earlier_weapon_requirements)
 - Related Blobs: none

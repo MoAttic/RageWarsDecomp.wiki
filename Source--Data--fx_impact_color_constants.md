@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Source--Data--frontend_stale_tag_text) | [Up](Home) | [Next](Source--Data--libsn_debug_vector_patches)
+[Prev](Source--Data--common) | [Up](Home) | [Next](Source--Data--libsn_debug_vector_patches)
 
 # fx_impact_color_constants
 

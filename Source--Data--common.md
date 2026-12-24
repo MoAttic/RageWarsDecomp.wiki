@@ -1,20 +1,12 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Source--Camera--sky) | [Up](Home) | [Next](Source--Data--common_constant)
+[Prev](Source--Camera--sky) | [Up](Home) | [Next](Source--Data--fx_impact_color_constants)
 
 # common
 
 Source: `Source/Data/common.c`
 
 ## Data
-
-### struct PickupLifeDefinition
-
-```c
-struct PickupLifeDefinition
-```
-
-No docblock yet.
 
 ### struct TargetedPickupData
 

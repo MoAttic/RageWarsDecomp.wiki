@@ -543,5 +543,5 @@ Parameters:
 ## Related
 
 - Uses: [manager](Include--Common--manager), [osthread_s](Include--Common--osthread_s), [runtime_declarations](Include--Common--runtime_declarations), [small_records](Include--Common--small_records), [vector4f](Include--Common--vector4f), [weapon_marker_and_profile_views](Include--Common--weapon_marker_and_profile_views), [Include/Engine/cache](Include--Engine--cache), [types](Include--types), [heap](Source--Engine--Cache--heap), [Source/Engine/session](Source--Engine--session)
-- Used By: [game_object_move_to_xz_keep_height_retained_words](Source--Data--Engine--Instance--game_object_move_to_xz_keep_height_retained_words), [gobjinst_packaffinematrixwords_encoded_bytes](Source--Data--Engine--Instance--gobjinst_packaffinematrixwords_encoded_bytes), [gobjinst](Source--Engine--Instance--gobjinst), [simpinst](Source--Engine--Instance--simpinst), [Source/Engine/Instance/statinst](Source--Engine--Instance--statinst), [Source/Ovlgame/scene](Source--Ovlgame--scene)
+- Used By: [gobjinst](Source--Engine--Instance--gobjinst), [simpinst](Source--Engine--Instance--simpinst), [Source/Engine/Instance/statinst](Source--Engine--Instance--statinst), [Source/Ovlgame/scene](Source--Ovlgame--scene)
 - Related Blobs: none

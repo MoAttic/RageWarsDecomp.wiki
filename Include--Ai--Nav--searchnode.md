@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Ai--Nav--farthest) | [Up](Home) | [Next](Include--Ai--Nav--Patrol--patrol)
+[Prev](Include--Ai--Nav--nav_controller_states) | [Up](Home) | [Next](Include--Ai--Nav--Patrol--patrol)
 
 # searchnode
 

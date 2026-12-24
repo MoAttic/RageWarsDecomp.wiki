@@ -29,5 +29,5 @@ None.
 ## Related
 
 - Uses: [small_records](Include--Common--small_records), [types](Include--types)
-- Used By: [Source/Ai/Nav/patrol](Source--Ai--Nav--patrol), [playerai](Source--Ai--playerai), [linktables](Source--Data--Overlays--Actor--linktables), [events](Source--Engine--events), [rumble](Source--Engine--rumble), [playerstate](Source--Menu--Misc--playerstate)
+- Used By: [Source/Ai/Nav/patrol](Source--Ai--Nav--patrol), [playerai](Source--Ai--playerai), [events](Source--Engine--events), [rumble](Source--Engine--rumble), [playerstate](Source--Menu--Misc--playerstate)
 - Related Blobs: none

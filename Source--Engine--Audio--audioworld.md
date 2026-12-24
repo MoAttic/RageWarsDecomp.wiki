@@ -28,14 +28,6 @@ struct AudioBankHeader
 
 No docblock yet.
 
-### struct VoiceMix
-
-```c
-struct VoiceMix
-```
-
-No docblock yet.
-
 ### struct SoundVoiceGroup
 
 ```c
@@ -1269,6 +1261,6 @@ Parameters:
 
 ## Related
 
-- Uses: [list_and_channel_views](Include--Audio--list_and_channel_views), [listnode](Include--Common--listnode), [self](Include--Common--self), [sharedplayer](Include--Common--sharedplayer), [small_records](Include--Common--small_records), [vector4f](Include--Common--vector4f), [channel_layouts](Include--Engine--Audio--channel_layouts), [cartridge_dma_and_audio_timing_views](Include--Texture--cartridge_dma_and_audio_timing_views), [types](Include--types), [RAXPlayer](Source--Engine--Audio--RAXPlayer), [loader](Source--Engine--Cache--loader), [Source/Engine/session](Source--Engine--session)
+- Uses: [list_and_channel_views](Include--Audio--list_and_channel_views), [listnode](Include--Common--listnode), [self](Include--Common--self), [sharedplayer](Include--Common--sharedplayer), [small_records](Include--Common--small_records), [vector4f](Include--Common--vector4f), [channel_layouts](Include--Engine--Audio--channel_layouts), [cartridge_dma_and_audio_timing_views](Include--Texture--cartridge_dma_and_audio_timing_views), [types](Include--types), [RAXPlayer](Source--Engine--Audio--RAXPlayer), [channel](Source--Engine--Audio--channel), [loader](Source--Engine--Cache--loader), [Source/Engine/session](Source--Engine--session)
 - Used By: none
 - Related Blobs: none

@@ -8,20 +8,14 @@ Source: `Source/Menu/Items/character.c`
 
 ## Data
 
-### struct CharacterPreviewMenuContext
-
-```c
-struct CharacterPreviewMenuContext
-```
-
-No docblock yet.
+None.
 
 ## Functions
 
 ### Items_HandleCharacterPreviewSelectionGerman
 
 ```c
-s32 Items_HandleCharacterPreviewSelectionGerman(s32 widget, CharacterPreviewMenuContext *menuContext, s32 owner);
+s32 Items_HandleCharacterPreviewSelectionGerman(s32 widget, MenuBuildState *menuContext, s32 owner);
 ```
 
 Handles input on the character preview row of the German build.
@@ -60,6 +54,6 @@ Returns: the row result.
 
 ## Related
 
-- Uses: [rg](Include--Common--rg), [menu_createmenufromparameters](Include--Menu--menu_createmenufromparameters), [teammenu](Include--Menu--teammenu), [scene_dispatchandrecyclequeuedtriggers](Include--Ovlgame--scene_dispatchandrecyclequeuedtriggers)
+- Uses: [rg](Include--Common--rg), [built_menu](Include--Menu--built_menu), [menu_createmenufromparameters](Include--Menu--menu_createmenufromparameters), [teammenu](Include--Menu--teammenu), [scene_dispatchandrecyclequeuedtriggers](Include--Ovlgame--scene_dispatchandrecyclequeuedtriggers)
 - Used By: none
 - Related Blobs: none

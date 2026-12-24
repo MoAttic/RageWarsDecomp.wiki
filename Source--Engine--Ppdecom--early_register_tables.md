@@ -24,6 +24,6 @@ None.
 
 ## Related
 
-- Uses: [types](Include--types)
+- Uses: none
 - Used By: none
 - Related Blobs: none

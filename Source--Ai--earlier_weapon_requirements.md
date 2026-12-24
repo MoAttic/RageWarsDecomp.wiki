@@ -8,14 +8,6 @@ Source: `Source/Ai/earlier_weapon_requirements.c`
 
 ## Data
 
-### struct EarlierWeaponTableHeader
-
-```c
-struct EarlierWeaponTableHeader
-```
-
-No docblock yet.
-
 ### struct EarlierAmmoRequirement
 
 ```c
@@ -32,6 +24,6 @@ None.
 
 ## Related
 
-- Uses: [weapon_fire_state_table_row](Include--Ai--weapon_fire_state_table_row)
+- Uses: [weapon_fire_state_table_row](Include--Ai--weapon_fire_state_table_row), [weapon_fire_state_table](Include--Data--WeaponCallbacks--weapon_fire_state_table)
 - Used By: none
 - Related Blobs: none
