@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Engine--Cache--mutex_layouts) | [Up](Home) | [Next](Include--Engine--Instance--insthdr_layouts)
+[Prev](Include--Engine--Audio--channel_layouts) | [Up](Home) | [Next](Include--Engine--Instance--insthdr_layouts)
 
 # gobjinst_layouts
 
@@ -32,18 +32,6 @@ Behavior:
 
 - The draw callback MUST be set before the actor is drawn.
 
-### struct InteractionModeInfo
-
-```c
-struct InteractionModeInfo
-```
-
-Interaction mode of an actor state.
-
-Behavior:
-
-- Holds the entry and update callbacks, the collision settings the actor moves with and the interaction flags of one mode. Flag 0x10000 MUST refuse the interaction of a kind 1 actor.
-
 ### struct InteractionActor
 
 ```c
@@ -64,6 +52,6 @@ None.
 
 ## Related
 
-- Uses: [actorresourceheader](Include--Common--actorresourceheader), [level_actor](Include--Common--level_actor), [packed](Include--Common--packed), [sharedplayer](Include--Common--sharedplayer), [types](Include--types)
+- Uses: [actorresourceheader](Include--Common--actorresourceheader), [level_actor](Include--Common--level_actor), [packed](Include--Common--packed), [rec](Include--Common--rec), [sharedplayer](Include--Common--sharedplayer), [types](Include--types)
 - Used By: [gobjinst](Source--Engine--Instance--gobjinst)
 - Related Blobs: none

@@ -156,6 +156,6 @@ Returns: Number of players (0 to 4) whose selection state is 1 or 2.
 
 ## Related
 
-- Uses: [selectionscreenstate](Include--Common--selectionscreenstate), [frontend_drawmodelpreview](Include--Frontend--frontend_drawmodelpreview), [material_color_and_fog_views](Include--Render--material_color_and_fog_views), [types](Include--types)
+- Uses: [results_text](Include--Common--results_text), [selectionscreenstate](Include--Common--selectionscreenstate), [frontend_drawmodelpreview](Include--Frontend--frontend_drawmodelpreview), [material_color_and_fog_views](Include--Render--material_color_and_fog_views), [types](Include--types)
 - Used By: none
 - Related Blobs: none

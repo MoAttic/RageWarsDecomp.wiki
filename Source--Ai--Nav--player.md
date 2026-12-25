@@ -412,7 +412,7 @@ Gives the character's engagement value adjusted for the player's difficulty.
 
 Behavior:
 
-- Multiplies definition->engagement by g_difficultyEngagementScale, then by g_difficultyEngagementDefaultMultiplier at difficulty 0 or g_difficultyEngagementOtherMultiplier at 2; difficulty 1 is unscaled. Any other difficulty is rewritten to 0 in the player profile and treated as 0.
+- Multiplies definition->accuracy by g_difficultyEngagementScale, then by g_difficultyEngagementDefaultMultiplier at difficulty 0 or g_difficultyEngagementOtherMultiplier at 2; difficulty 1 is unscaled. Any other difficulty is rewritten to 0 in the player profile and treated as 0.
 
 Parameters:
 
@@ -430,7 +430,7 @@ Gives the character's aggression adjusted for the player's difficulty.
 
 Behavior:
 
-- Multiplies definition->aggression by g_aiAggressionBaseScale, then by the easy scale at difficulty 0 or the hard scale at 2; difficulty 1 is unscaled. Any other difficulty is rewritten to 0 in the player profile and treated as 0.
+- Multiplies definition->aggressiveness by g_aiAggressionBaseScale, then by the easy scale at difficulty 0 or the hard scale at 2; difficulty 1 is unscaled. Any other difficulty is rewritten to 0 in the player profile and treated as 0.
 
 Parameters:
 
@@ -448,7 +448,7 @@ Gives the character's characterSetting value adjusted for the player's difficult
 
 Behavior:
 
-- Multiplies definition->characterSetting by g_aiCharacterSettingBaseScale, then by the easy scale at difficulty 0 or the hard scale at 2; difficulty 1 is unscaled. Any other difficulty is rewritten to 0 in the player profile and treated as 0.
+- Multiplies definition->evasiveness by g_aiCharacterSettingBaseScale, then by the easy scale at difficulty 0 or the hard scale at 2; difficulty 1 is unscaled. Any other difficulty is rewritten to 0 in the player profile and treated as 0.
 
 Parameters:
 
@@ -466,7 +466,7 @@ Gives the character's attack range value adjusted for the player's difficulty.
 
 Behavior:
 
-- Multiplies definition->attackRange by g_aiAttackRangeBaseScale, then by the easy scale at difficulty 0 or the hard scale at 2; difficulty 1 is unscaled. Any other difficulty is rewritten to 0 in the player profile and treated as 0.
+- Multiplies definition->awareness by g_aiAttackRangeBaseScale, then by the easy scale at difficulty 0 or the hard scale at 2; difficulty 1 is unscaled. Any other difficulty is rewritten to 0 in the player profile and treated as 0.
 
 Parameters:
 
@@ -484,7 +484,7 @@ Places a stalled computer player again for the round once its stall counter pass
 
 Behavior:
 
-- The limit on resetState is 30, or 900 when g_gameSettings.counters.enabled is set and controls->mode is 12 or 15. Past it, resetState is zeroed and Player_PlacePlayerForRound is called. With counters enabled the call happens only for team 0 when controls->active is 0 or m_nTalsetLives is 3, and for other teams only in mode 12 or 15.
+- The limit on resetState is 30, or 900 when g_gameSettings.counters.enabled is set and the profile's character is 12 or 15. Past it, resetState is zeroed and Player_PlacePlayerForRound is called. With counters enabled the call happens for a profile with enabled clear only when its active byte is 0 or m_nTalsetLives is 3, and for any other profile only when its character is 12 or 15.
 
 Parameters:
 

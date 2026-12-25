@@ -73,7 +73,7 @@ Parameters:
 ### ContPad_ClearControllerInput
 
 ```c
-void ContPad_ClearControllerInput(Shared_Input *object);
+void ContPad_ClearControllerInput(ControllerInput *object);
 ```
 
 Clears the analog and button fields of a controller input record.
@@ -109,5 +109,5 @@ Returns: The remapped button mask.
 ## Related
 
 - Uses: [animation_pool](Include--Common--animation_pool), [types](Include--types)
-- Used By: [Source/Ai/Nav/player](Source--Ai--Nav--player), [Source/Ai/player](Source--Ai--player), [playerai](Source--Ai--playerai), [Source/Ovlgame/player](Source--Ovlgame--player)
+- Used By: [Source/Ai/Nav/player](Source--Ai--Nav--player), [Source/Ai/player](Source--Ai--player), [player_updateplayercamera](Source--Ai--player_updateplayercamera), [playerai](Source--Ai--playerai), [Source/Ovlgame/player](Source--Ovlgame--player)
 - Related Blobs: none

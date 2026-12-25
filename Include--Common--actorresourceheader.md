@@ -8,6 +8,30 @@ Source: `Include/Common/actorresourceheader.h`
 
 ## Data
 
+### struct IntelligenceHead
+
+```c
+struct IntelligenceHead
+```
+
+The leading words of an intelligence record, ahead of its type settings.
+
+Behavior:
+
+- The type settings MUST follow at the next word boundary.
+
+### struct ActorBoneTwistState
+
+```c
+struct ActorBoneTwistState
+```
+
+AI state of an actor, starting at LevelActor::behaviorFlags.
+
+Behavior:
+
+- Impact twist MUST NOT start in mode 60 or while the countdown is 23 or more.
+
 ### struct ActorResourceHeader
 
 ```c
@@ -31,18 +55,6 @@ Node record of model section five.
 Behavior:
 
 - Records MUST be indexed with the byte stride stored in the section header.
-
-### struct ActorBoneTwistState
-
-```c
-struct ActorBoneTwistState
-```
-
-AI state of an actor, starting at LevelActor::behaviorFlags.
-
-Behavior:
-
-- Impact twist MUST NOT start in mode 60 or while the countdown is 23 or more.
 
 ### struct Scratch
 
@@ -124,6 +136,6 @@ None.
 
 ## Related
 
-- Uses: [runtime_declarations](Include--Common--runtime_declarations), [sharedplayer](Include--Common--sharedplayer), [types](Include--types)
-- Used By: [obj](Include--Common--obj), [gobjinst_layouts](Include--Engine--Instance--gobjinst_layouts), [gobjinst](Source--Engine--Instance--gobjinst), [events](Source--Engine--events)
+- Uses: [runtime_declarations](Include--Common--runtime_declarations), [sharedplayer](Include--Common--sharedplayer), [vector](Include--Common--vector), [types](Include--types)
+- Used By: [breakable_hits](Include--Common--breakable_hits), [obj](Include--Common--obj), [rec](Include--Common--rec), [gobjinst_layouts](Include--Engine--Instance--gobjinst_layouts), [gobjinst](Source--Engine--Instance--gobjinst), [events](Source--Engine--events)
 - Related Blobs: none

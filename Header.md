@@ -307,9 +307,10 @@ Page: [actorrec](Include--Common--actorrec)
 
 Page: [actorresourceheader](Include--Common--actorresourceheader)
 
+- [actorresourceheader struct IntelligenceHead](Include--Common--actorresourceheader#struct-intelligencehead): The leading words of an intelligence record, ahead of its type settings.
+- [actorresourceheader struct ActorBoneTwistState](Include--Common--actorresourceheader#struct-actorbonetwiststate): AI state of an actor, starting at LevelActor::behaviorFlags.
 - [actorresourceheader struct ActorResourceHeader](Include--Common--actorresourceheader#struct-actorresourceheader): Section zero of a model resource.
 - [actorresourceheader struct ModelBoneRecord](Include--Common--actorresourceheader#struct-modelbonerecord): Node record of model section five.
-- [actorresourceheader struct ActorBoneTwistState](Include--Common--actorresourceheader#struct-actorbonetwiststate): AI state of an actor, starting at LevelActor::behaviorFlags.
 - [actorresourceheader struct Scratch](Include--Common--actorresourceheader#struct-scratch): Scratch area for matrix and vector math.
 - [actorresourceheader struct Camera](Include--Common--actorresourceheader#struct-camera): Draw settings seen by the projected model pass.
 - [actorresourceheader struct AnimInfo](Include--Common--actorresourceheader#struct-animinfo): Prepared animation sample of one model pose.
@@ -515,7 +516,6 @@ Page: [brain](Include--Common--brain)
 Page: [breakable_hits](Include--Common--breakable_hits)
 
 - [breakable_hits struct BreakableHitContext](Include--Common--breakable_hits#struct-breakablehitcontext): The level actor as hit handling reads it, with its team ids and hit counters.
-- [breakable_hits struct IntelligenceHead](Include--Common--breakable_hits#struct-intelligencehead): The leading words of an intelligence record, ahead of its type settings.
 - [breakable_hits struct BreakableDefinition](Include--Common--breakable_hits#struct-breakabledefinition): Definition of an action actor: the intelligence record head and its action settings.
 
 ## Include/Common/callback.h
@@ -801,7 +801,6 @@ Page: [integerstate2c](Include--Common--integerstate2c)
 - [integerstate2c struct Shared_Arg0](Include--Common--integerstate2c#struct-shared_arg0): The navigation graph as object linking sees it.
 - [integerstate2c struct NavigationRawByteStorage](Include--Common--integerstate2c#struct-navigationrawbytestorage): A byte window onto loaded navigation data.
 - [integerstate2c struct Shared_WeaponSlot](Include--Common--integerstate2c#struct-shared_weaponslot): A level actor as object linking sees it.
-- [integerstate2c struct AiCharacterDefinition](Include--Common--integerstate2c#struct-aicharacterdefinition): A character definition as the computer player reads it.
 - [integerstate2c struct AiConfig](Include--Common--integerstate2c#struct-aiconfig): Timing settings of one computer player action.
 
 ## Include/Common/label.h
@@ -1076,7 +1075,6 @@ Page: [name](Include--Common--name)
 
 Page: [navigation_actor_search_views](Include--Common--navigation_actor_search_views)
 
-- [navigation_actor_search_views struct WeaponSelectionDefinition](Include--Common--navigation_actor_search_views#struct-weaponselectiondefinition): A character definition as weapon selection reads it.
 - [navigation_actor_search_views struct PlayerWeaponsGetAmmoCapacity](Include--Common--navigation_actor_search_views#struct-playerweaponsgetammocapacity): A player as the ammo capacity lookup sees it.
 - [navigation_actor_search_views struct PlayerViewRenderListNode](Include--Common--navigation_actor_search_views#struct-playerviewrenderlistnode): A listed player as first person weapon drawing sees it.
 - [navigation_actor_search_views struct PlayerViewListNode](Include--Common--navigation_actor_search_views#struct-playerviewlistnode): A listed player as third person drawing sees it.
@@ -1336,11 +1334,10 @@ Page: [rec](Include--Common--rec)
 
 - [rec struct TriggeredPathActorPositionWords](Include--Common--rec#struct-triggeredpathactorpositionwords): No docblock yet.
 - [rec struct WaypointFlags](Include--Common--rec#struct-waypointflags): No docblock yet.
-- [rec struct CPlatformIntelligence](Include--Common--rec#struct-cplatformintelligence): No docblock yet.
-- [rec struct ActorMotionDefinition](Include--Common--rec#struct-actormotiondefinition): No docblock yet.
-- [rec struct ActorMotionResource](Include--Common--rec#struct-actormotionresource): No docblock yet.
-- [rec struct ActorMotionHooks](Include--Common--rec#struct-actormotionhooks): No docblock yet.
-- [rec struct ActorMotionState](Include--Common--rec#struct-actormotionstate): No docblock yet.
+- [rec struct InteractionModeInfo](Include--Common--rec#struct-interactionmodeinfo): Entry of an AI mode.
+- [rec struct CPlatformIntelligence](Include--Common--rec#struct-cplatformintelligence): Platform intelligence settings, the type settings of a platform or door definition.
+- [rec struct ActorMotionResource](Include--Common--rec#struct-actormotionresource): Intelligence record of a moving device.
+- [rec struct ActorMotionState](Include--Common--rec#struct-actormotionstate): AI state of a moving device: the actor AI state followed by the device words.
 
 ## Include/Common/record.h
 
@@ -1641,33 +1638,13 @@ Page: [sharedplayer](Include--Common--sharedplayer)
 
 - [sharedplayer struct Box](Include--Common--sharedplayer#struct-box): No docblock yet.
 - [sharedplayer struct MemoryUsageStats](Include--Common--sharedplayer#struct-memoryusagestats): No docblock yet.
-- [sharedplayer struct Settings](Include--Common--sharedplayer#struct-settings): No docblock yet.
-- [sharedplayer struct Held](Include--Common--sharedplayer#struct-held): No docblock yet.
-- [sharedplayer struct Model](Include--Common--sharedplayer#struct-model): No docblock yet.
 - [sharedplayer struct Shared_Quad](Include--Common--sharedplayer#struct-shared_quad): No docblock yet.
-- [sharedplayer struct Mount](Include--Common--sharedplayer#struct-mount): No docblock yet.
-- [sharedplayer struct Rider](Include--Common--sharedplayer#struct-rider): No docblock yet.
 - [sharedplayer struct Profile](Include--Common--sharedplayer#struct-profile): No docblock yet.
 - [sharedplayer struct Matrix](Include--Common--sharedplayer#struct-matrix): No docblock yet.
-- [sharedplayer struct Controls](Include--Common--sharedplayer#struct-controls): No docblock yet.
-- [sharedplayer struct Shared_Emitter](Include--Common--sharedplayer#struct-shared_emitter): No docblock yet.
-- [sharedplayer struct Shared_Effect](Include--Common--sharedplayer#struct-shared_effect): No docblock yet.
-- [sharedplayer struct Record](Include--Common--sharedplayer#struct-record): No docblock yet.
-- [sharedplayer struct Shared_Body](Include--Common--sharedplayer#struct-shared_body): No docblock yet.
-- [sharedplayer struct Shared_Input](Include--Common--sharedplayer#struct-shared_input): No docblock yet.
 - [sharedplayer struct Shared_Slot](Include--Common--sharedplayer#struct-shared_slot): No docblock yet.
-- [sharedplayer struct Body](Include--Common--sharedplayer#struct-body): No docblock yet.
-- [sharedplayer struct Controller](Include--Common--sharedplayer#struct-controller): No docblock yet.
-- [sharedplayer struct Ctrl](Include--Common--sharedplayer#struct-ctrl): No docblock yet.
 - [sharedplayer struct PlayerActionPhysics](Include--Common--sharedplayer#struct-playeractionphysics): No docblock yet.
-- [sharedplayer struct Mode](Include--Common--sharedplayer#struct-mode): No docblock yet.
-- [sharedplayer struct StateInfo](Include--Common--sharedplayer#struct-stateinfo): No docblock yet.
 - [sharedplayer struct Character](Include--Common--sharedplayer#struct-character): No docblock yet.
-- [sharedplayer struct PakStatusProfile](Include--Common--sharedplayer#struct-pakstatusprofile): No docblock yet.
-- [sharedplayer struct ActorEmitterSource](Include--Common--sharedplayer#struct-actoremittersource): No docblock yet.
-- [sharedplayer struct PakMenuSlot](Include--Common--sharedplayer#struct-pakmenuslot): No docblock yet.
 - [sharedplayer struct Saved](Include--Common--sharedplayer#struct-saved): No docblock yet.
-- [sharedplayer struct PlayerSavedProfileOwner](Include--Common--sharedplayer#struct-playersavedprofileowner): No docblock yet.
 
 ## Include/Common/sky_layers.h
 
@@ -1851,7 +1828,6 @@ Page: [weapon_marker_and_profile_views](Include--Common--weapon_marker_and_profi
 
 - [weapon_marker_and_profile_views struct WeaponMarkerActorContext](Include--Common--weapon_marker_and_profile_views#struct-weaponmarkeractorcontext): A weapon actor as the per frame weapon update sees it.
 - [weapon_marker_and_profile_views struct ObjectWeaponsNextAvailableWeapon](Include--Common--weapon_marker_and_profile_views#struct-objectweaponsnextavailableweapon): A player as the replacement weapon search sees it.
-- [weapon_marker_and_profile_views struct WeaponAnimationState](Include--Common--weapon_marker_and_profile_views#struct-weaponanimationstate): A player controller as the barrel spin updates see it.
 - [weapon_marker_and_profile_views struct MarkerNode](Include--Common--weapon_marker_and_profile_views#struct-markernode): A player as the red marker drawing sees it through the actor link.
 - [weapon_marker_and_profile_views struct MarkerActor](Include--Common--weapon_marker_and_profile_views#struct-markeractor): An actor as the red marker drawing receives it.
 
@@ -2237,30 +2213,23 @@ Page: [sequencer](Source--Engine--Audio--sequencer)
 
 Page: [Source/Engine/Cache/cache](Source--Engine--Cache--cache)
 
-- [Source/Engine/Cache/cache struct Manager](Source--Engine--Cache--cache#struct-manager): The resource manager from its request queue onward, g_resourceRequestManager.
+- [Source/Engine/Cache/cache struct Manager](Source--Engine--Cache--cache#struct-manager): Request queues, frame slot counters, heap lock and activity state of the resource cache, g_resourceRequestManager.
 - [Source/Engine/Cache/cache struct ResourceNodePair](Source--Engine--Cache--cache#struct-resourcenodepair): Pair of cache resource nodes.
-- [Source/Engine/Cache/cache struct ResourceLockState](Source--Engine--Cache--cache#struct-resourcelockstate): The resource manager from its selected frame slot onward, g_resourceSlotLockState.
+- [Source/Engine/Cache/cache struct ResourceLockState](Source--Engine--Cache--cache#struct-resourcelockstate): Selected frame slot, completion worker and queues of the resource cache, g_resourceSlotLockState.
+- [Source/Engine/Cache/cache struct ResourceCompaction](Source--Engine--Cache--cache#struct-resourcecompaction): Compaction cursor, request records and node lists of the resource cache, g_resourceAllocationCandidate.
 - [Source/Engine/Cache/cache struct ResMgr](Source--Engine--Cache--cache#struct-resmgr): Resource manager of the cache, g_resourceCacheManager.
 
 ## Include/Engine/Cache/heap.h
 
 Page: [heap](Source--Engine--Cache--heap)
 
-- [heap struct HeapArena_Heap](Source--Engine--Cache--heap#struct-heaparena_heap): A heap record as the coalesce and claim calls see it.
-- [heap struct Heap](Source--Engine--Cache--heap#struct-heap): A first-fit heap over a byte range.
-- [heap struct HeapFreeBlockList](Source--Engine--Cache--heap#struct-heapfreeblocklist): A heap record as the front and back allocators see it.
+- [heap struct Heap](Source--Engine--Cache--heap#struct-heap): A first-fit heap over a byte range, such as the game's main heap g_runtimeHeap.
 
 ## Include/Engine/Cache/mutex.h
 
 Page: [mutex](Source--Engine--Cache--mutex)
 
 - [mutex struct MenuRules](Source--Engine--Cache--mutex#struct-menurules): Recursive lock made of a message queue, its single message slot and a depth count.
-
-## Include/Engine/Cache/mutex_layouts.h
-
-Page: [mutex_layouts](Include--Engine--Cache--mutex_layouts)
-
-- [mutex_layouts struct Object](Include--Engine--Cache--mutex_layouts#struct-object): A recursive style lock made of a message queue, its slot and a depth count.
 
 ## Include/Engine/Instance/gobjinst.h
 
@@ -2280,7 +2249,6 @@ Page: [gobjinst_layouts](Include--Engine--Instance--gobjinst_layouts)
 
 - [gobjinst_layouts struct Shared_FrameProfile](Include--Engine--Instance--gobjinst_layouts#struct-shared_frameprofile): Timing record of one profiled frame section.
 - [gobjinst_layouts struct SceneObject](Include--Engine--Instance--gobjinst_layouts#struct-sceneobject): Actor seen by the cached display list draw.
-- [gobjinst_layouts struct InteractionModeInfo](Include--Engine--Instance--gobjinst_layouts#struct-interactionmodeinfo): Interaction mode of an actor state.
 - [gobjinst_layouts struct InteractionActor](Include--Engine--Instance--gobjinst_layouts#struct-interactionactor): Actor tested for an interaction.
 
 ## Include/Engine/Instance/insthdr.h
@@ -2529,22 +2497,11 @@ Page: [archivedata](Include--Frontend--archivedata)
 
 Page: [Include/Frontend/frontend](Include--Frontend--frontend)
 
-- [Include/Frontend/frontend struct FieldRow](Include--Frontend--frontend#struct-fieldrow): One 12 byte row of a frontend table that leads with a value word.
 - [Include/Frontend/frontend struct sm_font_char](Include--Frontend--frontend#struct-sm_font_char): Font records contain a four-byte header and 147 eight-byte glyph records.
 - [Include/Frontend/frontend struct GlyphBuffer](Include--Frontend--frontend#struct-glyphbuffer): A font glyph table: a header word followed by 147 glyph records.
 - [Include/Frontend/frontend struct MenuWidget](Include--Frontend--frontend#struct-menuwidget): A menu widget node in the sibling and child tree of a frontend screen.
-- [Include/Frontend/frontend struct TextSpriteGlyphKey](Include--Frontend--frontend#struct-textspriteglyphkey): Partial view of a text sprite whose only named field is the glyph key at offset 0x14.
 - [Include/Frontend/frontend struct StateFlags](Include--Frontend--frontend#struct-stateflags): A pair of halfwords holding a state value and its flags.
-- [Include/Frontend/frontend struct StateFrontendUpdateOptionsPageExit](Include--Frontend--frontend#struct-statefrontendupdateoptionspageexit): State record of the options page whose menu pointer sits at offset 0 and exit value at offset 0x20.
-- [Include/Frontend/frontend struct ListScreenRecord](Include--Frontend--frontend#struct-listscreenrecord): One player slot record of a list screen, 0x96 bytes with the active flag at 0x78 and the controller, character, costume and bot flag after it.
 - [Include/Frontend/frontend struct FrontendTextureTimerEntry](Include--Frontend--frontend#struct-frontendtexturetimerentry): Use record of one cached menu texture or font, holding its id and whether it is retained.
-- [Include/Frontend/frontend struct Label](Include--Frontend--frontend#struct-label): Partial view of a label widget whose only named field is the text pointer at offset 0x38.
-- [Include/Frontend/frontend struct RecordFrontendSetPreviewModel](Include--Frontend--frontend#struct-recordfrontendsetpreviewmodel): Partial view of a preview owner with a count at offset 0 and a model handle at offset 0x34.
-- [Include/Frontend/frontend struct HudStatusShared_MatchRules](Include--Frontend--frontend#struct-hudstatusshared_matchrules): The match rule block of the shared settings, holding the time limit, hud visibility, team and squad scores, count rule, squads and markers.
-- [Include/Frontend/frontend struct Pair14](Include--Frontend--frontend#struct-pair14): Partial view of a record holding two halfwords at offset 0x14.
-- [Include/Frontend/frontend struct List](Include--Frontend--frontend#struct-list): Partial view of a list widget that holds its visible size, maximum, cursor, scroll and minimum positions from offset 0x48.
-- [Include/Frontend/frontend struct Status](Include--Frontend--frontend#struct-status): Partial view of a 150 byte player slot status with the active flag at 0x78, the kind at 0x80 and the pending clear flag at 0x91.
-- [Include/Frontend/frontend struct HudStatusShared_Settings](Include--Frontend--frontend#struct-hudstatusshared_settings): The shared match settings: flags, selection, hud state, the eight player roster, language, match rules and the human won result.
 
 ## Include/Frontend/frontend_address_symbols.h
 

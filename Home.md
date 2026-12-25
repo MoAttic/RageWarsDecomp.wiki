@@ -70,7 +70,7 @@
   - [actor_definition](Include--Common--actor_definition): 4 types, 0 functions
   - [actor_header](Include--Common--actor_header): 1 type, 0 functions
   - [actorrec](Include--Common--actorrec): 6 types, 0 functions
-  - [actorresourceheader](Include--Common--actorresourceheader): 9 types, 0 functions
+  - [actorresourceheader](Include--Common--actorresourceheader): 10 types, 0 functions
   - [ai_behaviour_types](Include--Common--ai_behaviour_types): 5 types, 0 functions
   - [aiprofile](Include--Common--aiprofile): 7 types, 0 functions
   - [alauxbus_s](Include--Common--alauxbus_s): 7 types, 0 functions
@@ -90,7 +90,7 @@
   - [audio_voice_allocation](Include--Common--audio_voice_allocation): 3 types, 0 functions
   - [box_contact](Include--Common--box_contact): 7 types, 0 functions
   - [brain](Include--Common--brain): 2 types, 0 functions
-  - [breakable_hits](Include--Common--breakable_hits): 3 types, 0 functions
+  - [breakable_hits](Include--Common--breakable_hits): 2 types, 0 functions
   - [callback](Include--Common--callback): 4 types, 0 functions
   - [camera_shake](Include--Common--camera_shake): 2 types, 0 functions
   - [cartridgereadworker](Include--Common--cartridgereadworker): 8 types, 0 functions
@@ -121,7 +121,7 @@
   - [group](Include--Common--group): 1 type, 0 functions
   - [heap_arena](Include--Common--heap_arena): 5 types, 0 functions
   - [hud_effects](Include--Common--hud_effects): 14 types, 0 functions
-  - [integerstate2c](Include--Common--integerstate2c): 5 types, 0 functions
+  - [integerstate2c](Include--Common--integerstate2c): 4 types, 0 functions
   - [label](Include--Common--label): 1 type, 0 functions
   - [legacy_collision_actor](Include--Common--legacy_collision_actor): 4 types, 0 functions
   - [lens_flare](Include--Common--lens_flare): 3 types, 0 functions
@@ -156,7 +156,7 @@
   - [mtx](Include--Common--mtx): 1 type, 0 functions
   - [multiplayeroptions](Include--Common--multiplayeroptions): 6 types, 0 functions
   - [name](Include--Common--name): 9 types, 0 functions
-  - [navigation_actor_search_views](Include--Common--navigation_actor_search_views): 9 types, 0 functions
+  - [navigation_actor_search_views](Include--Common--navigation_actor_search_views): 8 types, 0 functions
   - [navigation_graph](Include--Common--navigation_graph): 5 types, 5 functions
   - [navigation_node_and_route_views](Include--Common--navigation_node_and_route_views): 2 types, 0 functions
   - [note_state](Include--Common--note_state): 2 types, 0 functions
@@ -185,7 +185,7 @@
   - [player_score_table](Include--Common--player_score_table): 4 types, 0 functions
   - [probe](Include--Common--probe): 7 types, 0 functions
   - [propgeometry](Include--Common--propgeometry): 4 types, 0 functions
-  - [rec](Include--Common--rec): 7 types, 0 functions
+  - [rec](Include--Common--rec): 6 types, 0 functions
   - [record](Include--Common--record): 1 type, 0 functions
   - [rectangle_draw](Include--Common--rectangle_draw): 1 type, 0 functions
   - [rendercounters](Include--Common--rendercounters): 1 type, 0 functions
@@ -213,7 +213,7 @@
   - [shared_optionsscreen](Include--Common--shared_optionsscreen): 4 types, 0 functions
   - [shared_particleinstance](Include--Common--shared_particleinstance): 15 types, 0 functions
   - [shared_scratch](Include--Common--shared_scratch): 1 type, 0 functions
-  - [sharedplayer](Include--Common--sharedplayer): 29 types, 0 functions
+  - [sharedplayer](Include--Common--sharedplayer): 9 types, 0 functions
   - [sky_layers](Include--Common--sky_layers): 3 types, 0 functions
   - [small_records](Include--Common--small_records): 17 types, 0 functions
   - [snapshot_actor](Include--Common--snapshot_actor): 3 types, 0 functions
@@ -233,7 +233,7 @@
   - [vector](Include--Common--vector): 1 type, 0 functions
   - [vector4f](Include--Common--vector4f): 10 types, 0 functions
   - [virtual_pager](Include--Common--virtual_pager): 7 types, 0 functions
-  - [weapon_marker_and_profile_views](Include--Common--weapon_marker_and_profile_views): 5 types, 0 functions
+  - [weapon_marker_and_profile_views](Include--Common--weapon_marker_and_profile_views): 4 types, 0 functions
   - [weapon_unlock_presets](Include--Common--weapon_unlock_presets): 2 types, 0 functions
   - [widget_tree](Include--Common--widget_tree): 11 types, 0 functions
   - [world](Include--Common--world): 9 types, 0 functions
@@ -266,10 +266,8 @@
   - Audio
     - [audio](Include--Engine--Audio--audio): 1 type, 0 functions
     - [channel_layouts](Include--Engine--Audio--channel_layouts): 6 types, 0 functions
-  - Cache
-    - [mutex_layouts](Include--Engine--Cache--mutex_layouts): 1 type, 0 functions
   - Instance
-    - [gobjinst_layouts](Include--Engine--Instance--gobjinst_layouts): 4 types, 0 functions
+    - [gobjinst_layouts](Include--Engine--Instance--gobjinst_layouts): 3 types, 0 functions
     - [insthdr_layouts](Include--Engine--Instance--insthdr_layouts): 3 types, 0 functions
   - Unicol
     - [instcol_layouts](Include--Engine--Unicol--instcol_layouts): 1 type, 0 functions
@@ -277,7 +275,7 @@
       - [polycol_tracegeometry](Include--Engine--Unicol--Polycol--polycol_tracegeometry): 1 type, 0 functions
 - Frontend
   - [archivedata](Include--Frontend--archivedata): 8 types, 0 functions
-  - [frontend](Include--Frontend--frontend): 16 types, 0 functions
+  - [frontend](Include--Frontend--frontend): 5 types, 0 functions
   - [frontend_address_symbols](Include--Frontend--frontend_address_symbols): 3 types, 0 functions
   - [frontend_dispatchplayercountevent](Include--Frontend--frontend_dispatchplayercountevent): 1 type, 0 functions
   - [frontend_drawmodelpreview](Include--Frontend--frontend_drawmodelpreview): 2 types, 0 functions
@@ -542,7 +540,7 @@
     - [cache](Source--Engine--Cache--cache): 5 types, 80 functions
     - [decmprsr](Source--Engine--Cache--decmprsr): 0 types, 8 functions
     - [hashtable](Source--Engine--Cache--hashtable): 1 type, 5 functions
-    - [heap](Source--Engine--Cache--heap): 3 types, 8 functions
+    - [heap](Source--Engine--Cache--heap): 1 type, 8 functions
     - [list](Source--Engine--Cache--list): 0 types, 14 functions
     - [loader](Source--Engine--Cache--loader): 0 types, 7 functions
     - [mutex](Source--Engine--Cache--mutex): 1 type, 2 functions
