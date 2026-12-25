@@ -305,7 +305,7 @@
 - Gfx
   - [player_updatefragtagselection_data](Include--Gfx--player_updatefragtagselection_data): 1 type, 0 functions
 - Io
-  - [controller_request](Include--Io--controller_request): 2 types, 0 functions
+  - [controller_request](Include--Io--controller_request): 1 type, 0 functions
   - [debug_memory](Include--Io--debug_memory): 3 types, 0 functions
 - Math
   - [doublebits](Include--Math--doublebits): 1 type, 0 functions
