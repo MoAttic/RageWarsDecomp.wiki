@@ -1310,12 +1310,10 @@ Page: [player_score_table](Include--Common--player_score_table)
 Page: [probe](Include--Common--probe)
 
 - [probe struct SoundRequest](Include--Common--probe#struct-soundrequest): No docblock yet.
-- [probe struct ActorDirectionTiltInput](Include--Common--probe#struct-actordirectiontiltinput): No docblock yet.
-- [probe struct Probe](Include--Common--probe#struct-probe): No docblock yet.
-- [probe struct Resource_u1](Include--Common--probe#struct-resource_u1): No docblock yet.
+- [probe struct EnemyCollisionDefinition](Include--Common--probe#struct-enemycollisiondefinition): Enemy definition as collision queries read it: the common header followed by the enemy settings.
+- [probe struct CylinderCollisionDefinition](Include--Common--probe#struct-cylindercollisiondefinition): Definition with a collision cylinder right after the common header.
+- [probe struct DestructibleCollisionDefinition](Include--Common--probe#struct-destructiblecollisiondefinition): Destructible definition, named as in the retail CDestructibleIntelligence_t record.
 - [probe struct CollisionShapeResource](Include--Common--probe#struct-collisionshaperesource): No docblock yet.
-- [probe struct State_u1](Include--Common--probe#struct-state_u1): No docblock yet.
-- [probe struct Actor_u1](Include--Common--probe#struct-actor_u1): No docblock yet.
 
 ## Include/Common/propgeometry.h
 
@@ -1336,6 +1334,7 @@ Page: [rec](Include--Common--rec)
 - [rec struct CPlatformIntelligence](Include--Common--rec#struct-cplatformintelligence): Platform intelligence settings, the type settings of a platform or door definition.
 - [rec struct ActorMotionResource](Include--Common--rec#struct-actormotionresource): Intelligence record of a moving device.
 - [rec struct ActorMotionState](Include--Common--rec#struct-actormotionstate): AI state of a moving device: the actor AI state followed by the device words.
+- [rec struct WeaponFireState](Include--Common--rec#struct-weaponfirestate): AI state of a weapon actor: the common actor AI state followed by the weapon words.
 
 ## Include/Common/record.h
 
@@ -1498,14 +1497,9 @@ Page: [runtime_declarations](Include--Common--runtime_declarations)
 - [runtime_declarations struct PakNotesMenu](Include--Common--runtime_declarations#struct-paknotesmenu): No docblock yet.
 - [runtime_declarations struct PakStatusPakSaveMenu](Include--Common--runtime_declarations#struct-pakstatuspaksavemenu): No docblock yet.
 - [runtime_declarations struct VoiceVolumeParameters](Include--Common--runtime_declarations#struct-voicevolumeparameters): No docblock yet.
-- [runtime_declarations struct PatrolBot](Include--Common--runtime_declarations#struct-patrolbot): No docblock yet.
-- [runtime_declarations struct PatrolPlayer](Include--Common--runtime_declarations#struct-patrolplayer): No docblock yet.
-- [runtime_declarations struct PatrolActor](Include--Common--runtime_declarations#struct-patrolactor): No docblock yet.
 - [runtime_declarations struct Plan](Include--Common--runtime_declarations#struct-plan): No docblock yet.
 - [runtime_declarations struct PlayerList](Include--Common--runtime_declarations#struct-playerlist): No docblock yet.
 - [runtime_declarations struct PlayerRankInner](Include--Common--runtime_declarations#struct-playerrankinner): No docblock yet.
-- [runtime_declarations struct SoundPlayerSlot](Include--Common--runtime_declarations#struct-soundplayerslot): No docblock yet.
-- [runtime_declarations struct SoundPlayerSlotPool](Include--Common--runtime_declarations#struct-soundplayerslotpool): No docblock yet.
 - [runtime_declarations struct ResultsHeadingName](Include--Common--runtime_declarations#struct-resultsheadingname): No docblock yet.
 - [runtime_declarations struct ResultsHeadingCharacter](Include--Common--runtime_declarations#struct-resultsheadingcharacter): No docblock yet.
 - [runtime_declarations struct ResultsHeadingStage](Include--Common--runtime_declarations#struct-resultsheadingstage): No docblock yet.
@@ -1798,15 +1792,9 @@ Page: [vector](Include--Common--vector)
 Page: [vector4f](Include--Common--vector4f)
 
 - [vector4f struct CQuatern_t](Include--Common--vector4f#struct-cquatern_t): No docblock yet.
-- [vector4f struct Hook](Include--Common--vector4f#struct-hook): No docblock yet.
-- [vector4f struct WeaponFireState](Include--Common--vector4f#struct-weaponfirestate): No docblock yet.
 - [vector4f struct FloatOrWord](Include--Common--vector4f#struct-floatorword): No docblock yet.
-- [vector4f struct SettingsE](Include--Common--vector4f#struct-settingse): No docblock yet.
-- [vector4f struct SliderStepRecord](Include--Common--vector4f#struct-slidersteprecord): No docblock yet.
 - [vector4f struct Info](Include--Common--vector4f#struct-info): No docblock yet.
-- [vector4f struct Shared_Actor](Include--Common--vector4f#struct-shared_actor): No docblock yet.
 - [vector4f struct WeaponActionRecord](Include--Common--vector4f#struct-weaponactionrecord): No docblock yet.
-- [vector4f struct Owner](Include--Common--vector4f#struct-owner): No docblock yet.
 
 ## Include/Common/virtual_pager.h
 

@@ -225,5 +225,5 @@ None.
 ## Related
 
 - Uses: [level_actor](Include--Common--level_actor), [motion_step](Include--Common--motion_step), [output](Include--Common--output), [rendersortrecord](Include--Common--rendersortrecord), [resident_event_handler](Include--Common--resident_event_handler), [sharedplayer](Include--Common--sharedplayer), [vector4f](Include--Common--vector4f), [types](Include--types), [cbarrel](Source--Ai--cbarrel), [graphics_math](Source--Engine--graphics_math)
-- Used By: [polycol_tracegeometry](Include--Engine--Unicol--Polycol--polycol_tracegeometry), [PLTFMCOL](Source--Engine--Unicol--PLTFMCOL), [polycol](Source--Engine--Unicol--polycol)
+- Used By: [polycol_tracegeometry](Include--Engine--Unicol--Polycol--polycol_tracegeometry), [insthdr](Source--Engine--Instance--insthdr), [PLTFMCOL](Source--Engine--Unicol--PLTFMCOL), [polycol](Source--Engine--Unicol--polycol)
 - Related Blobs: none

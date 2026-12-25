@@ -80,6 +80,22 @@ Behavior:
 
 - Setup MUST clear the device words before the first update.
 
+### struct WeaponFireState
+
+```c
+struct WeaponFireState
+```
+
+AI state of a weapon actor: the common actor AI state followed by the weapon words.
+
+Behavior:
+
+- Weapon modes, timers and handlers MUST live in ai; a weapon switch MUST reset the weapon words.
+
+Invariants:
+
+- pad140 holds a word no weapon code reads.
+
 ## Functions
 
 None.
@@ -89,5 +105,5 @@ None.
 ## Related
 
 - Uses: [actorresourceheader](Include--Common--actorresourceheader), [runtime_declarations](Include--Common--runtime_declarations), [sharedplayer](Include--Common--sharedplayer), [vector4f](Include--Common--vector4f), [types](Include--types)
-- Used By: [actionai_layouts](Include--Ai--Devices--actionai_layouts), [movingai_layouts](Include--Ai--Devices--movingai_layouts), [cbarrel_layouts](Include--Ai--cbarrel_layouts), [animationtriggerdefinition](Include--Common--animationtriggerdefinition), [navigation_node_and_route_views](Include--Common--navigation_node_and_route_views), [gobjinst_layouts](Include--Engine--Instance--gobjinst_layouts), [Include/Render/movingai](Include--Render--movingai), [actionhit](Source--Ai--Devices--actionhit), [damageai](Source--Ai--Devices--damageai), [Source/Ai/Devices/movingai](Source--Ai--Devices--movingai), [trigger_links](Source--Engine--trigger_links)
+- Used By: [actionai_layouts](Include--Ai--Devices--actionai_layouts), [movingai_layouts](Include--Ai--Devices--movingai_layouts), [cbarrel_layouts](Include--Ai--cbarrel_layouts), [animationtriggerdefinition](Include--Common--animationtriggerdefinition), [navigation_node_and_route_views](Include--Common--navigation_node_and_route_views), [gobjinst_layouts](Include--Engine--Instance--gobjinst_layouts), [Include/Render/movingai](Include--Render--movingai), [actionhit](Source--Ai--Devices--actionhit), [damageai](Source--Ai--Devices--damageai), [Source/Ai/Devices/movingai](Source--Ai--Devices--movingai), [turretai](Source--Ai--Enemies--turretai), [Source/Ai/weapon](Source--Ai--weapon), [weaponai](Source--Ai--weaponai), [trigger_links](Source--Engine--trigger_links)
 - Related Blobs: none

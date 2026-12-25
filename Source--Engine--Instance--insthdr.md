@@ -492,7 +492,7 @@ Returns: 0x4000 when the bit is set, otherwise 0; 0 for other definition kinds.
 ### InstHdr_GetActorShadowRadius
 
 ```c
-f32 InstHdr_GetActorShadowRadius(Actor_u1 *actor);
+f32 InstHdr_GetActorShadowRadius(LevelActor *actor);
 ```
 
 Returns the shadow radius of an actor according to its definition kind.
@@ -510,7 +510,7 @@ Returns: The radius in world units; g_defaultActorShadowRadius for other kinds.
 ### InstHdr_GetInactiveActorHeight
 
 ```c
-f32 InstHdr_GetInactiveActorHeight(Actor_u1 *actor);
+f32 InstHdr_GetInactiveActorHeight(LevelActor *actor);
 ```
 
 Returns the definition height used for an actor by interaction and inactivity code.
@@ -1087,6 +1087,6 @@ Returns: 0 for definition kinds 1, 4, 9 and 11, otherwise 1.
 
 ## Related
 
-- Uses: [Include/Ai/player_layouts](Include--Ai--player_layouts), [actor_header](Include--Common--actor_header), [obj](Include--Common--obj), [objb](Include--Common--objb), [probe](Include--Common--probe), [vector](Include--Common--vector), [insthdr_layouts](Include--Engine--Instance--insthdr_layouts), [Include/Frontend/frontend](Include--Frontend--frontend), [types](Include--types), [gregion](Source--Engine--gregion)
+- Uses: [Include/Ai/player_layouts](Include--Ai--player_layouts), [collision_ray](Include--Anim--collision_ray), [actor_header](Include--Common--actor_header), [obj](Include--Common--obj), [objb](Include--Common--objb), [probe](Include--Common--probe), [vector](Include--Common--vector), [insthdr_layouts](Include--Engine--Instance--insthdr_layouts), [Include/Frontend/frontend](Include--Frontend--frontend), [types](Include--types), [gregion](Source--Engine--gregion)
 - Used By: [wheel](Source--Ai--Nav--wheel), [cbarrel](Source--Ai--cbarrel), [player_updateplayercamera](Source--Ai--player_updateplayercamera), [PLTFMCOL](Source--Engine--Unicol--PLTFMCOL), [unicol](Source--Engine--Unicol--unicol), [Source/Engine/session](Source--Engine--session)
 - Related Blobs: none

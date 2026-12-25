@@ -183,9 +183,9 @@
   - [player_join_requests](Include--Common--player_join_requests): 3 types, 0 functions
   - [player_pool_and_inode_cache_views](Include--Common--player_pool_and_inode_cache_views): 3 types, 0 functions
   - [player_score_table](Include--Common--player_score_table): 4 types, 0 functions
-  - [probe](Include--Common--probe): 7 types, 0 functions
+  - [probe](Include--Common--probe): 5 types, 0 functions
   - [propgeometry](Include--Common--propgeometry): 4 types, 0 functions
-  - [rec](Include--Common--rec): 6 types, 0 functions
+  - [rec](Include--Common--rec): 7 types, 0 functions
   - [record](Include--Common--record): 1 type, 0 functions
   - [rectangle_draw](Include--Common--rectangle_draw): 1 type, 0 functions
   - [rendercounters](Include--Common--rendercounters): 1 type, 0 functions
@@ -202,7 +202,7 @@
   - [round_state_variants](Include--Common--round_state_variants): 0 types, 8 functions
   - [route_chase_records](Include--Common--route_chase_records): 2 types, 0 functions
   - [route_cursor](Include--Common--route_cursor): 1 type, 0 functions
-  - [runtime_declarations](Include--Common--runtime_declarations): 75 types, 0 functions
+  - [runtime_declarations](Include--Common--runtime_declarations): 70 types, 0 functions
   - [scene_switch](Include--Common--scene_switch): 4 types, 0 functions
   - [selectionscreenstate](Include--Common--selectionscreenstate): 6 types, 0 functions
   - [self](Include--Common--self): 5 types, 0 functions
@@ -231,7 +231,7 @@
   - [track_transform_keys](Include--Common--track_transform_keys): 3 types, 0 functions
   - [trigger_and_float_value_operations](Include--Common--trigger_and_float_value_operations): 0 types, 1 function
   - [vector](Include--Common--vector): 1 type, 0 functions
-  - [vector4f](Include--Common--vector4f): 10 types, 0 functions
+  - [vector4f](Include--Common--vector4f): 4 types, 0 functions
   - [virtual_pager](Include--Common--virtual_pager): 7 types, 0 functions
   - [weapon_marker_and_profile_views](Include--Common--weapon_marker_and_profile_views): 4 types, 0 functions
   - [weapon_unlock_presets](Include--Common--weapon_unlock_presets): 2 types, 0 functions
