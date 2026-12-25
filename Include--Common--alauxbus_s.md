@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](Include--Common--aiprofile) | [Up](Home) | [Next](Include--Common--albank_s)
+[Prev](Include--Common--aiprofile) | [Up](Home) | [Next](Include--Common--alparam_s)
 
 # alauxbus_s
 
