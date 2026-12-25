@@ -119,7 +119,7 @@
   - [gameplay_transition](Include--Common--gameplay_transition): 3 types, 0 functions
   - [geometry_blend_and_instance_views](Include--Common--geometry_blend_and_instance_views): 6 types, 0 functions
   - [group](Include--Common--group): 1 type, 0 functions
-  - [heap_arena](Include--Common--heap_arena): 5 types, 0 functions
+  - [heap_arena](Include--Common--heap_arena): 3 types, 0 functions
   - [hud_effects](Include--Common--hud_effects): 14 types, 0 functions
   - [integerstate2c](Include--Common--integerstate2c): 4 types, 0 functions
   - [label](Include--Common--label): 1 type, 0 functions

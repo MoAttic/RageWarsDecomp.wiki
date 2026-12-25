@@ -597,7 +597,7 @@ Parameters:
 ### Geometry_QueueModelInstance
 
 ```c
-void Geometry_QueueModelInstance(void **a, void *b, s32 c, void *d, void *e, s32 f);
+void Geometry_QueueModelInstance(void **model, void *matrix, s32 segmented, void *lights, void *vertices, s32 textureFrame);
 ```
 
 Queues one instance of a loaded model for the batched draw.
@@ -608,12 +608,12 @@ Behavior:
 
 Parameters:
 
-- `a`: Model resource handle.
-- `b`: Model matrix or matrix array; MUST stay valid until the batch is flushed.
-- `c`: Non-zero when b is bound to segment 1.
-- `d`: Lighting block, may be null.
-- `e`: Segment 2 base, or null for the model's section 0.
-- `f`: Texture frame selector stored for the batch.
+- `model`: Model resource handle.
+- `matrix`: Model matrix or matrix array; MUST stay valid until the batch is flushed.
+- `segmented`: Non-zero when matrix is bound to segment 1.
+- `lights`: Lighting block, may be null.
+- `vertices`: Segment 2 base, or null for the model's section 0.
+- `textureFrame`: Texture frame selector stored for the batch.
 
 Note: With 256 resources already locked in the batch the instance is dropped.
 
@@ -920,6 +920,6 @@ Parameters:
 
 ## Related
 
-- Uses: [effectcontribution](Include--Common--effectcontribution), [geometry_blend_and_instance_views](Include--Common--geometry_blend_and_instance_views), [packedmeshmaterial](Include--Common--packedmeshmaterial), [rendercounters](Include--Common--rendercounters), [runtime_declarations](Include--Common--runtime_declarations), [self](Include--Common--self), [shared_gameslot](Include--Common--shared_gameslot), [Include/Engine/cache](Include--Engine--cache), [geometry_layouts](Include--Engine--geometry_layouts), [material_color_and_fog_views](Include--Render--material_color_and_fog_views), [rangenode](Include--Render--rangenode), [contact_effect](Include--System--contact_effect), [engine_data_source](Include--System--engine_data_source), [cartridge_dma_and_audio_timing_views](Include--Texture--cartridge_dma_and_audio_timing_views), [textload_loadtextureframe](Include--Texture--textload_loadtextureframe), [types](Include--types), [events](Source--Engine--events), [Source/Engine/session](Source--Engine--session), [textload](Source--Engine--textload)
+- Uses: [effectcontribution](Include--Common--effectcontribution), [geometry_blend_and_instance_views](Include--Common--geometry_blend_and_instance_views), [packedmeshmaterial](Include--Common--packedmeshmaterial), [rendercounters](Include--Common--rendercounters), [runtime_declarations](Include--Common--runtime_declarations), [self](Include--Common--self), [shared_gameslot](Include--Common--shared_gameslot), [weapon_marker_and_profile_views](Include--Common--weapon_marker_and_profile_views), [Include/Engine/cache](Include--Engine--cache), [geometry_layouts](Include--Engine--geometry_layouts), [material_color_and_fog_views](Include--Render--material_color_and_fog_views), [rangenode](Include--Render--rangenode), [contact_effect](Include--System--contact_effect), [engine_data_source](Include--System--engine_data_source), [cartridge_dma_and_audio_timing_views](Include--Texture--cartridge_dma_and_audio_timing_views), [textload_loadtextureframe](Include--Texture--textload_loadtextureframe), [types](Include--types), [events](Source--Engine--events), [Source/Engine/session](Source--Engine--session), [textload](Source--Engine--textload)
 - Used By: [particle](Source--Engine--particle)
 - Related Blobs: none

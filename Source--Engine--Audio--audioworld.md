@@ -1361,6 +1361,6 @@ Parameters:
 
 ## Related
 
-- Uses: [self](Include--Common--self), [sharedplayer](Include--Common--sharedplayer), [vector4f](Include--Common--vector4f), [channel_layouts](Include--Engine--Audio--channel_layouts), [cartridge_dma_and_audio_timing_views](Include--Texture--cartridge_dma_and_audio_timing_views), [types](Include--types), [RAXPlayer](Source--Engine--Audio--RAXPlayer), [channel](Source--Engine--Audio--channel), [Source/Engine/session](Source--Engine--session)
+- Uses: [self](Include--Common--self), [sharedplayer](Include--Common--sharedplayer), [vector4f](Include--Common--vector4f), [channel_layouts](Include--Engine--Audio--channel_layouts), [cartridge_dma_and_audio_timing_views](Include--Texture--cartridge_dma_and_audio_timing_views), [types](Include--types), [RAXPlayer](Source--Engine--Audio--RAXPlayer), [channel](Source--Engine--Audio--channel), [sequencer](Source--Engine--Audio--sequencer), [vhandler](Source--Engine--Virtual--vhandler), [Source/Engine/session](Source--Engine--session)
 - Used By: none
 - Related Blobs: none
