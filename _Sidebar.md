@@ -72,6 +72,7 @@
     - [albank_s](Include--Common--albank_s)
     - [alparam_s](Include--Common--alparam_s)
     - [alsequenceplayer](Include--Common--alsequenceplayer)
+    - [anim](Include--Common--anim)
     - [animation](Include--Common--animation)
     - [animation_pool](Include--Common--animation_pool)
     - [animationtriggerdefinition](Include--Common--animationtriggerdefinition)

@@ -375,6 +375,12 @@ Page: [alsequenceplayer](Include--Common--alsequenceplayer)
 
 - [alsequenceplayer postNextSeqEvent](Include--Common--alsequenceplayer#postnextseqevent): Posts the next sequence reference event of a sequence player: reads the next delta, wraps the sequence back to the loop start when the loop end is reached, and queues the event delayed by delta ticks scaled by microseconds per tick.
 
+## Include/Common/anim.h
+
+Page: [anim](Include--Common--anim)
+
+- [anim struct Anim](Include--Common--anim#struct-anim): Playback state of one animation track.
+
 ## Include/Common/animation.h
 
 Page: [animation](Include--Common--animation)
@@ -691,7 +697,6 @@ Page: [game_session](Include--Common--game_session)
 
 Page: [gameplay_camera](Include--Common--gameplay_camera)
 
-- [gameplay_camera struct UnitVp](Include--Common--gameplay_camera#struct-unitvp): No docblock yet.
 - [gameplay_camera struct UnitVtx](Include--Common--gameplay_camera#struct-unitvtx): No docblock yet.
 - [gameplay_camera struct SkyLayerRuntime](Include--Common--gameplay_camera#struct-skylayerruntime): No docblock yet.
 - [gameplay_camera struct Scene](Include--Common--gameplay_camera#struct-scene): No docblock yet.
@@ -838,8 +843,6 @@ Page: [Include/Common/level](Include--Common--level)
 
 Page: [level_actor](Include--Common--level_actor)
 
-- [level_actor struct CollisionInfo](Include--Common--level_actor#struct-collisioninfo): No docblock yet.
-- [level_actor struct ActorCollisionResource](Include--Common--level_actor#struct-actorcollisionresource): No docblock yet.
 - [level_actor struct LevelActor](Include--Common--level_actor#struct-levelactor): No docblock yet.
 
 ## Include/Common/level_goal.h
@@ -918,7 +921,6 @@ Page: [loadout](Include--Common--loadout)
 
 Page: [localdecoderange](Include--Common--localdecoderange)
 
-- [localdecoderange struct Anim](Include--Common--localdecoderange#struct-anim): Playback state of one animation track.
 - [localdecoderange struct Pack](Include--Common--localdecoderange#struct-pack): Header of a packed resource.
 - [localdecoderange struct CGameAnimateState_t](Include--Common--localdecoderange#struct-cgameanimatestate_t): Playback state of a game animation.
 
@@ -1657,7 +1659,6 @@ Page: [sharedplayer](Include--Common--sharedplayer)
 - [sharedplayer struct Shared_Emitter](Include--Common--sharedplayer#struct-shared_emitter): No docblock yet.
 - [sharedplayer struct Shared_Effect](Include--Common--sharedplayer#struct-shared_effect): No docblock yet.
 - [sharedplayer struct Record](Include--Common--sharedplayer#struct-record): No docblock yet.
-- [sharedplayer struct PlayerCamera](Include--Common--sharedplayer#struct-playercamera): No docblock yet.
 - [sharedplayer struct Shared_Body](Include--Common--sharedplayer#struct-shared_body): No docblock yet.
 - [sharedplayer struct Shared_Input](Include--Common--sharedplayer#struct-shared_input): No docblock yet.
 - [sharedplayer struct Shared_Slot](Include--Common--sharedplayer#struct-shared_slot): No docblock yet.
@@ -2285,7 +2286,7 @@ Page: [gobjinst_layouts](Include--Engine--Instance--gobjinst_layouts)
 
 - [gobjinst_layouts struct Shared_FrameProfile](Include--Engine--Instance--gobjinst_layouts#struct-shared_frameprofile): Timing record of one profiled frame section.
 - [gobjinst_layouts struct SceneObject](Include--Engine--Instance--gobjinst_layouts#struct-sceneobject): Actor seen by the cached display list draw.
-- [gobjinst_layouts struct InteractionModeInfo](Include--Engine--Instance--gobjinst_layouts#struct-interactionmodeinfo): AI mode entry an actor is attached to.
+- [gobjinst_layouts struct InteractionModeInfo](Include--Engine--Instance--gobjinst_layouts#struct-interactionmodeinfo): Interaction mode of an actor state.
 - [gobjinst_layouts struct InteractionActor](Include--Engine--Instance--gobjinst_layouts#struct-interactionactor): Actor tested for an interaction.
 
 ## Include/Engine/Instance/insthdr.h

@@ -77,6 +77,7 @@
   - [albank_s](Include--Common--albank_s): 1 type, 0 functions
   - [alparam_s](Include--Common--alparam_s): 7 types, 0 functions
   - [alsequenceplayer](Include--Common--alsequenceplayer): 0 types, 1 function
+  - [anim](Include--Common--anim): 1 type, 0 functions
   - [animation](Include--Common--animation): 3 types, 0 functions
   - [animation_pool](Include--Common--animation_pool): 5 types, 0 functions
   - [animationtriggerdefinition](Include--Common--animationtriggerdefinition): 21 types, 0 functions
@@ -111,7 +112,7 @@
   - [frontend_video_mode](Include--Common--frontend_video_mode): 4 types, 0 functions
   - [game_player_and_menu_state](Include--Common--game_player_and_menu_state): 1 type, 0 functions
   - [game_session](Include--Common--game_session): 1 type, 0 functions
-  - [gameplay_camera](Include--Common--gameplay_camera): 12 types, 0 functions
+  - [gameplay_camera](Include--Common--gameplay_camera): 11 types, 0 functions
   - [gameplay_movement](Include--Common--gameplay_movement): 6 types, 1 function
   - [gameplay_reactions](Include--Common--gameplay_reactions): 5 types, 0 functions
   - [gameplay_settings](Include--Common--gameplay_settings): 1 type, 0 functions
@@ -126,7 +127,7 @@
   - [legacy_collision_actor](Include--Common--legacy_collision_actor): 4 types, 0 functions
   - [lens_flare](Include--Common--lens_flare): 3 types, 0 functions
   - [level](Include--Common--level): 1 type, 0 functions
-  - [level_actor](Include--Common--level_actor): 3 types, 0 functions
+  - [level_actor](Include--Common--level_actor): 1 type, 0 functions
   - [level_goal](Include--Common--level_goal): 1 type, 0 functions
   - [level_input](Include--Common--level_input): 1 type, 0 functions
   - [level_placement](Include--Common--level_placement): 1 type, 0 functions
@@ -136,7 +137,7 @@
   - [listnode](Include--Common--listnode): 14 types, 0 functions
   - [lldivresult](Include--Common--lldivresult): 1 type, 0 functions
   - [loadout](Include--Common--loadout): 1 type, 0 functions
-  - [localdecoderange](Include--Common--localdecoderange): 3 types, 0 functions
+  - [localdecoderange](Include--Common--localdecoderange): 2 types, 0 functions
   - [manager](Include--Common--manager): 6 types, 0 functions
   - [match_settings](Include--Common--match_settings): 3 types, 0 functions
   - [material_tree](Include--Common--material_tree): 3 types, 0 functions
@@ -213,7 +214,7 @@
   - [shared_optionsscreen](Include--Common--shared_optionsscreen): 4 types, 0 functions
   - [shared_particleinstance](Include--Common--shared_particleinstance): 15 types, 0 functions
   - [shared_scratch](Include--Common--shared_scratch): 1 type, 0 functions
-  - [sharedplayer](Include--Common--sharedplayer): 30 types, 0 functions
+  - [sharedplayer](Include--Common--sharedplayer): 29 types, 0 functions
   - [sky_layers](Include--Common--sky_layers): 3 types, 0 functions
   - [small_records](Include--Common--small_records): 17 types, 0 functions
   - [snapshot_actor](Include--Common--snapshot_actor): 3 types, 0 functions
