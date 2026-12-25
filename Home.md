@@ -273,7 +273,7 @@
     - [gobjinst_layouts](Include--Engine--Instance--gobjinst_layouts): 4 types, 0 functions
     - [insthdr_layouts](Include--Engine--Instance--insthdr_layouts): 3 types, 0 functions
   - Unicol
-    - [instcol_layouts](Include--Engine--Unicol--instcol_layouts): 2 types, 0 functions
+    - [instcol_layouts](Include--Engine--Unicol--instcol_layouts): 1 type, 0 functions
     - Polycol
       - [polycol_tracegeometry](Include--Engine--Unicol--Polycol--polycol_tracegeometry): 1 type, 0 functions
 - Frontend
@@ -561,7 +561,7 @@
     - [PLTFMCOL](Source--Engine--Unicol--PLTFMCOL): 1 type, 8 functions
     - [accepts](Source--Engine--Unicol--accepts): 0 types, 3 functions
     - [collide](Source--Engine--Unicol--collide): 0 types, 29 functions
-    - [instcol](Source--Engine--Unicol--instcol): 3 types, 11 functions
+    - [instcol](Source--Engine--Unicol--instcol): 2 types, 11 functions
     - [plane](Source--Engine--Unicol--plane): 0 types, 23 functions
     - [polycol](Source--Engine--Unicol--polycol): 0 types, 12 functions
     - [unicol](Source--Engine--Unicol--unicol): 0 types, 5 functions
