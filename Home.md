@@ -72,14 +72,14 @@
   - [actorrec](Include--Common--actorrec): 6 types, 0 functions
   - [actorresourceheader](Include--Common--actorresourceheader): 9 types, 0 functions
   - [ai_behaviour_types](Include--Common--ai_behaviour_types): 5 types, 0 functions
-  - [aiprofile](Include--Common--aiprofile): 8 types, 0 functions
+  - [aiprofile](Include--Common--aiprofile): 7 types, 0 functions
   - [alauxbus_s](Include--Common--alauxbus_s): 7 types, 0 functions
   - [albank_s](Include--Common--albank_s): 1 type, 0 functions
   - [alparam_s](Include--Common--alparam_s): 7 types, 0 functions
   - [alsequenceplayer](Include--Common--alsequenceplayer): 0 types, 1 function
   - [animation](Include--Common--animation): 3 types, 0 functions
   - [animation_pool](Include--Common--animation_pool): 5 types, 0 functions
-  - [animationtriggerdefinition](Include--Common--animationtriggerdefinition): 32 types, 0 functions
+  - [animationtriggerdefinition](Include--Common--animationtriggerdefinition): 21 types, 0 functions
   - [approachlocation](Include--Common--approachlocation): 0 types, 1 function
   - [archive_chunk_images](Include--Common--archive_chunk_images): 7 types, 0 functions
   - [argb_color](Include--Common--argb_color): 1 type, 0 functions
@@ -90,7 +90,7 @@
   - [audio_voice_allocation](Include--Common--audio_voice_allocation): 3 types, 0 functions
   - [box_contact](Include--Common--box_contact): 7 types, 0 functions
   - [brain](Include--Common--brain): 2 types, 0 functions
-  - [breakable_hits](Include--Common--breakable_hits): 2 types, 0 functions
+  - [breakable_hits](Include--Common--breakable_hits): 3 types, 0 functions
   - [callback](Include--Common--callback): 4 types, 0 functions
   - [camera_shake](Include--Common--camera_shake): 2 types, 0 functions
   - [cartridgereadworker](Include--Common--cartridgereadworker): 8 types, 0 functions
@@ -112,7 +112,7 @@
   - [game_player_and_menu_state](Include--Common--game_player_and_menu_state): 1 type, 0 functions
   - [game_session](Include--Common--game_session): 1 type, 0 functions
   - [gameplay_camera](Include--Common--gameplay_camera): 12 types, 0 functions
-  - [gameplay_movement](Include--Common--gameplay_movement): 10 types, 1 function
+  - [gameplay_movement](Include--Common--gameplay_movement): 6 types, 1 function
   - [gameplay_reactions](Include--Common--gameplay_reactions): 5 types, 0 functions
   - [gameplay_settings](Include--Common--gameplay_settings): 1 type, 0 functions
   - [gameplay_sound_table](Include--Common--gameplay_sound_table): 1 type, 3 functions
@@ -154,14 +154,14 @@
   - [model_tree_region_operations](Include--Common--model_tree_region_operations): 2 types, 0 functions
   - [motion_step](Include--Common--motion_step): 2 types, 0 functions
   - [mtx](Include--Common--mtx): 1 type, 0 functions
-  - [multiplayeroptions](Include--Common--multiplayeroptions): 7 types, 0 functions
+  - [multiplayeroptions](Include--Common--multiplayeroptions): 6 types, 0 functions
   - [name](Include--Common--name): 9 types, 0 functions
   - [navigation_actor_search_views](Include--Common--navigation_actor_search_views): 9 types, 0 functions
   - [navigation_graph](Include--Common--navigation_graph): 5 types, 5 functions
   - [navigation_node_and_route_views](Include--Common--navigation_node_and_route_views): 2 types, 0 functions
   - [note_state](Include--Common--note_state): 2 types, 0 functions
   - [numberpadscreen](Include--Common--numberpadscreen): 2 types, 0 functions
-  - [obj](Include--Common--obj): 11 types, 0 functions
+  - [obj](Include--Common--obj): 7 types, 0 functions
   - [objb](Include--Common--objb): 8 types, 0 functions
   - [object_instance_transform_and_render_views](Include--Common--object_instance_transform_and_render_views): 6 types, 0 functions
   - [os_timer_nodes](Include--Common--os_timer_nodes): 2 types, 0 functions
@@ -206,7 +206,7 @@
   - [scene_switch](Include--Common--scene_switch): 4 types, 0 functions
   - [selectionscreenstate](Include--Common--selectionscreenstate): 6 types, 0 functions
   - [self](Include--Common--self): 5 types, 0 functions
-  - [session_state](Include--Common--session_state): 5 types, 0 functions
+  - [session_state](Include--Common--session_state): 4 types, 0 functions
   - [shared_debugfield](Include--Common--shared_debugfield): 2 types, 0 functions
   - [shared_gameslot](Include--Common--shared_gameslot): 3 types, 0 functions
   - [shared_menuselection](Include--Common--shared_menuselection): 2 types, 0 functions
@@ -409,7 +409,7 @@
   - [weapon_state_tables](Include--WeaponStateTables--weapon_state_tables): 1 type, 0 functions
 - Weapons
   - [aim_types](Include--Weapons--aim_types): 2 types, 0 functions
-  - [player_inventory](Include--Weapons--player_inventory): 2 types, 0 functions
+  - [player_inventory](Include--Weapons--player_inventory): 0 types, 1 function
   - [weapon_switch_actions](Include--Weapons--weapon_switch_actions): 2 types, 0 functions
 - World
   - [collision_records](Include--World--collision_records): 2 types, 0 functions

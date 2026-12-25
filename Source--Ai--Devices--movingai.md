@@ -24,7 +24,7 @@ Picks the random wait before a triggered spawner next fires.
 
 Behavior:
 
-- Stores a random value between the definition's `delayMinimum` and `delayMaximum` in the state delay (`speed`). When `g_gameSettings.local` is nonzero and the session option `sessionOptionResetMode` is `n >= 3`, replaces it with `delay * k_triggerDelayPercentScale * (100 - (n - 2) * 25)`.
+- Stores a random value between the definition's `intervalMinimum` and `intervalMaximum` in the state delay (`speed`). When `g_gameSettings.local` is nonzero and the session option `sessionOptionResetMode` is `n >= 3`, replaces it with `delay * k_triggerDelayPercentScale * (100 - (n - 2) * 25)`.
 
 Parameters:
 
@@ -41,7 +41,7 @@ Fires a triggered spawner once its wait has elapsed and it is allowed to spawn.
 
 Behavior:
 
-- Zeroes the state timer and returns when the spawn kind (`enabled`) is 0 and either id field is -1, when the live spawn count (`motionState->animation`) equals the definition's `animation` limit, or when definition flag 2 and actor flag 0x200 are both set. Returns without touching the timer when definition flag 1 is clear and `remainingCount` is not above 0. Otherwise requests state 1 once the timer reaches the delay (`speed`).
+- Zeroes the state timer and returns when the generator `kind` is 0 and either id field is -1, when the live spawn count (`motionState->animation`) equals the definition's `maxActive` limit, or when definition flag 2 and actor flag 0x200 are both set. Returns without touching the timer when definition flag 1 is clear and `remainingCount` is not above 0. Otherwise requests state 1 once the timer reaches the delay (`speed`).
 
 Parameters:
 
@@ -638,6 +638,6 @@ Parameters:
 
 ## Related
 
-- Uses: [Include/Ai/Devices/Movingai/movingai](Include--Ai--Devices--Movingai--movingai), [movingai_layouts](Include--Ai--Devices--movingai_layouts), [animationtriggerdefinition](Include--Common--animationtriggerdefinition), [listheader](Include--Common--listheader), [rec](Include--Common--rec), [world](Include--Common--world), [pak_load](Include--Menu--pak_load), [Include/Render/movingai](Include--Render--movingai), [track_drawtrackoverlay](Include--Track--track_drawtrackoverlay), [types](Include--types), [gregion](Source--Engine--gregion), [Source/Engine/session](Source--Engine--session)
+- Uses: [Include/Ai/Devices/Movingai/movingai](Include--Ai--Devices--Movingai--movingai), [movingai_layouts](Include--Ai--Devices--movingai_layouts), [animationtriggerdefinition](Include--Common--animationtriggerdefinition), [listheader](Include--Common--listheader), [rec](Include--Common--rec), [Include/Common/results](Include--Common--results), [world](Include--Common--world), [pak_load](Include--Menu--pak_load), [Include/Render/movingai](Include--Render--movingai), [track_drawtrackoverlay](Include--Track--track_drawtrackoverlay), [types](Include--types), [gregion](Source--Engine--gregion), [Source/Engine/session](Source--Engine--session)
 - Used By: none
 - Related Blobs: none

@@ -290,7 +290,7 @@ Fires a weapon effect for a player, spending ammo, advancing the fire animation 
 
 Behavior:
 
-- Returns for states below 2, 16 and 17. Ammo is spent when the effect matches the weapon's fire records, or for weapons 0 and 16 (which spend none); an emptied weapon whose slot type is 3 or 7 is removed. That path also advances the fire animation or consumes its timer and clears animationDone. Always spawns the group with Particle_SpawnEffectGroup, decrements effectResetFlag for effects 1044 and 1069 and increments g_playerCountedShots except for weapons 9, 20 and 21. Some effect ids leave gear set to 1.
+- Returns for states below 2, 16 and 17. Ammo is spent when the effect matches the weapon's fire records, or for weapons 0 and 16 (which spend none); an emptied weapon whose slot type is 3 or 7 is removed. That path also advances the fire animation or consumes its timer and clears animationPending. Always spawns the group with Particle_SpawnEffectGroup, decrements effectResetFlag for effects 1044 and 1069 and increments g_playerCountedShots except for weapons 9, 20 and 21. Some effect ids leave gear set to 1.
 
 Parameters:
 
@@ -511,13 +511,13 @@ Returns: 1 when a qualifying player reaches the target, otherwise 0.
 s32 Player_CheckTeamPointWin(struct Shared_World *world);
 ```
 
-Pointer hazard: The search for an active roster entry is unbounded.
+Pointer hazard: The search for an enabled roster entry is unbounded.
 
 Reports whether a team has reached the point target, recording whether it is the human team.
 
 Behavior:
 
-- Returns 0 when the match rules pointTarget is 0. With a trial kind set, the human team is that of the first active roster entry. Scans five team point totals: a human team win sets humanWon to 1; another team's win clears it and counts only when no trial kind is set.
+- Returns 0 when the match rules pointTarget is 0. With a trial kind set, the human team is that of the first enabled roster entry. Scans five team point totals: a human team win sets humanWon to 1; another team's win clears it and counts only when no trial kind is set.
 
 Parameters:
 
@@ -687,6 +687,6 @@ Note: At squared distance at or below g_playerForceMarkerMaximumDistance the uns
 
 ## Related
 
-- Uses: [Include/Achieve/achieve](Include--Achieve--achieve), [Include/Ai/Nav/Patrol/patrol](Include--Ai--Nav--Patrol--patrol), [Include/Ai/Weapon/weapon](Include--Ai--Weapon--weapon), [aiprofile](Include--Common--aiprofile), [animationtriggerdefinition](Include--Common--animationtriggerdefinition), [approachlocation](Include--Common--approachlocation), [gameplay_reactions](Include--Common--gameplay_reactions), [integerstate2c](Include--Common--integerstate2c), [menu_ui_providers](Include--Common--menu_ui_providers), [pakqueuestate](Include--Common--pakqueuestate), [player_score_table](Include--Common--player_score_table), [self](Include--Common--self), [shared_debugfield](Include--Common--shared_debugfield), [sharedplayer](Include--Common--sharedplayer), [vector4f](Include--Common--vector4f), [player_settings_text](Include--Menu--player_settings_text), [material_color_and_fog_views](Include--Render--material_color_and_fog_views), [rangenode](Include--Render--rangenode), [shared_reactioninteraction](Include--Render--shared_reactioninteraction), [weapon_switch_actions](Include--Weapons--weapon_switch_actions), [types](Include--types), [cteamselect](Source--Ai--cteamselect), [contpad](Source--Engine--contpad), [Source/Engine/session](Source--Engine--session), [pakinterfacescreen](Source--Ui--Tsmos--Screens--pakinterfacescreen)
+- Uses: [Include/Achieve/achieve](Include--Achieve--achieve), [Include/Ai/Nav/Patrol/patrol](Include--Ai--Nav--Patrol--patrol), [Include/Ai/Weapon/weapon](Include--Ai--Weapon--weapon), [aiprofile](Include--Common--aiprofile), [animationtriggerdefinition](Include--Common--animationtriggerdefinition), [approachlocation](Include--Common--approachlocation), [gameplay_reactions](Include--Common--gameplay_reactions), [integerstate2c](Include--Common--integerstate2c), [menu_ui_providers](Include--Common--menu_ui_providers), [pakqueuestate](Include--Common--pakqueuestate), [player_score_table](Include--Common--player_score_table), [self](Include--Common--self), [shared_debugfield](Include--Common--shared_debugfield), [sharedplayer](Include--Common--sharedplayer), [vector4f](Include--Common--vector4f), [player_settings_text](Include--Menu--player_settings_text), [material_color_and_fog_views](Include--Render--material_color_and_fog_views), [rangenode](Include--Render--rangenode), [shared_reactioninteraction](Include--Render--shared_reactioninteraction), [weapon_switch_actions](Include--Weapons--weapon_switch_actions), [types](Include--types), [cteamselect](Source--Ai--cteamselect), [player_updateplayercamera](Source--Ai--player_updateplayercamera), [contpad](Source--Engine--contpad), [Source/Engine/session](Source--Engine--session), [pakinterfacescreen](Source--Ui--Tsmos--Screens--pakinterfacescreen)
 - Used By: [Source/Ai/player](Source--Ai--player)
 - Related Blobs: none

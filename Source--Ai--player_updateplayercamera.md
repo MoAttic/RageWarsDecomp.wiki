@@ -165,7 +165,7 @@ Returns: 1 when the player is left in the requested state, otherwise 0.
 ### Player_UpdateMovementSpeedFactor
 
 ```c
-void Player_UpdateMovementSpeedFactor(void *actorView, void *bodyActor, struct ModelBlend *ground);
+void Player_UpdateMovementSpeedFactor(void *actorView, void *bodyActor, struct RegionSet *ground);
 ```
 
 Recomputes how strongly a player's velocity translates into movement this frame.
@@ -215,7 +215,7 @@ Grants ammo to one of a player's slots without exceeding its capacity.
 
 Behavior:
 
-- Takes capacity from the definition, or, when controllerMode is 1, the base table plus a profile bonus for human players. Below capacity, adds amount and clamps; filling an empty slot 0, 1 or 2 also sets pendingWeapon to 1, 5 or 4.
+- Takes capacity from the definition, or, when controllerMode is 1, the base table plus a profile bonus for human players. Below capacity, adds amount and clamps; filling an empty slot 0, 1 or 2 also sets weaponWheel.m_DisplaySlot to 1, 5 or 4.
 
 Parameters:
 
@@ -313,7 +313,7 @@ Integrates a walking player's forward, strafe and boost speeds into this frame's
 
 Behavior:
 
-- Does nothing during a cinema sequence or while lockState is set. Accelerates or decays stick and lateralSpeed, clamps their combined motion, adds forward and side boosts (actionFlags 8 and 4, input6B8 1 and 2) and adds the result times movementTimeScale to previousPosition. A boost adds 7.5 cooldown and plays the boost sound.
+- Does nothing during a cinema sequence or while lockState is set. Accelerates or decays stick and lateralSpeed, clamps their combined motion, adds forward and side boosts (actionFlags 8 and 4, buttonHistory[1] 1 and 2) and adds the result times movementTimeScale to previousPosition. A boost adds 7.5 cooldown and plays the boost sound.
 
 Parameters:
 
@@ -376,6 +376,6 @@ Parameters:
 
 ## Related
 
-- Uses: [Include/Ai/Weapon/weapon](Include--Ai--Weapon--weapon), [playerai_updatedelayeddamage__player](Include--Ai--playerai_updatedelayeddamage__player), [game_session](Include--Common--game_session), [gameplay_camera](Include--Common--gameplay_camera), [player_action_and_pose_views](Include--Common--player_action_and_pose_views), [small_records](Include--Common--small_records), [vector](Include--Common--vector), [types](Include--types), [cteamselect](Source--Ai--cteamselect), [insthdr](Source--Engine--Instance--insthdr), [PLTFMCOL](Source--Engine--Unicol--PLTFMCOL), [instcol](Source--Engine--Unicol--instcol), [gregion](Source--Engine--gregion)
-- Used By: [multiplayeroptions](Include--Common--multiplayeroptions), [attack_selectweightedattackbehavior](Include--Game--attack_selectweightedattackbehavior), [Source/Ai/player](Source--Ai--player), [Source/Menu/pak](Source--Menu--pak)
+- Uses: [Include/Ai/Weapon/weapon](Include--Ai--Weapon--weapon), [Include/Ai/player_layouts](Include--Ai--player_layouts), [playerai_updatedelayeddamage__player](Include--Ai--playerai_updatedelayeddamage__player), [game_session](Include--Common--game_session), [gameplay_camera](Include--Common--gameplay_camera), [player_action_and_pose_views](Include--Common--player_action_and_pose_views), [small_records](Include--Common--small_records), [vector](Include--Common--vector), [types](Include--types), [cteamselect](Source--Ai--cteamselect), [insthdr](Source--Engine--Instance--insthdr), [PLTFMCOL](Source--Engine--Unicol--PLTFMCOL), [instcol](Source--Engine--Unicol--instcol), [gregion](Source--Engine--gregion)
+- Used By: [multiplayeroptions](Include--Common--multiplayeroptions), [attack_selectweightedattackbehavior](Include--Game--attack_selectweightedattackbehavior), [Source/Ai/player](Source--Ai--player), [playerai](Source--Ai--playerai), [Source/Menu/pak](Source--Menu--pak), [Source/Ovlgame/player](Source--Ovlgame--player), [ai](Source--ai)
 - Related Blobs: none

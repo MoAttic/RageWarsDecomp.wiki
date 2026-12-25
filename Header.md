@@ -331,14 +331,13 @@ Page: [ai_behaviour_types](Include--Common--ai_behaviour_types)
 
 Page: [aiprofile](Include--Common--aiprofile)
 
-- [aiprofile struct PlayerHudEffect](Include--Common--aiprofile#struct-playerhudeffect): No docblock yet.
-- [aiprofile struct AiProfile](Include--Common--aiprofile#struct-aiprofile): No docblock yet.
-- [aiprofile struct ResourceLoadState](Include--Common--aiprofile#struct-resourceloadstate): No docblock yet.
-- [aiprofile struct Player](Include--Common--aiprofile#struct-player): No docblock yet.
-- [aiprofile struct CCameraText_t](Include--Common--aiprofile#struct-ccameratext_t): No docblock yet.
-- [aiprofile struct ModelBlend](Include--Common--aiprofile#struct-modelblend): No docblock yet.
-- [aiprofile struct AnimationEventHeader](Include--Common--aiprofile#struct-animationeventheader): No docblock yet.
-- [aiprofile struct CollisionQuery](Include--Common--aiprofile#struct-collisionquery): No docblock yet.
+- [aiprofile struct PlayerHudEffect](Include--Common--aiprofile#struct-playerhudeffect): HUD model effect block of a player.
+- [aiprofile struct AiProfile](Include--Common--aiprofile#struct-aiprofile): Saved player profile.
+- [aiprofile struct ResourceLoadState](Include--Common--aiprofile#struct-resourceloadstate): Resource load bookkeeping.
+- [aiprofile struct Player](Include--Common--aiprofile#struct-player): Player record of a match.
+- [aiprofile struct CCameraText_t](Include--Common--aiprofile#struct-ccameratext_t): Camera text message node.
+- [aiprofile struct AnimationEventHeader](Include--Common--aiprofile#struct-animationeventheader): Animation event section header.
+- [aiprofile struct CollisionQuery](Include--Common--aiprofile#struct-collisionquery): Collision query words.
 
 ## Include/Common/alauxbus_s.h
 
@@ -398,10 +397,9 @@ Page: [animation_pool](Include--Common--animation_pool)
 
 Page: [animationtriggerdefinition](Include--Common--animationtriggerdefinition)
 
-- [animationtriggerdefinition struct AnimationTriggerDefinition](Include--Common--animationtriggerdefinition#struct-animationtriggerdefinition): Trigger settings of an actor: flags, animation ids and delay bounds.
-- [animationtriggerdefinition struct AnimationTriggerResource](Include--Common--animationtriggerdefinition#struct-animationtriggerresource): An actor definition that wraps an animation trigger.
-- [animationtriggerdefinition struct ActionInfo](Include--Common--animationtriggerdefinition#struct-actioninfo): Action settings of an actor definition.
-- [animationtriggerdefinition struct Damage](Include--Common--animationtriggerdefinition#struct-damage): Damage stages of an actor definition.
+- [animationtriggerdefinition struct Half54E0](Include--Common--animationtriggerdefinition#struct-half54e0): A sound word split in halves, 0x54E0 layout.
+- [animationtriggerdefinition struct Word54E0](Include--Common--animationtriggerdefinition#struct-word54e0): A sound word read whole or in halves, 0x54E0 layout.
+- [animationtriggerdefinition struct Damage](Include--Common--animationtriggerdefinition#struct-damage): Destructible settings of an actor definition: health, activation and death effects and damage stages.
 - [animationtriggerdefinition struct Health](Include--Common--animationtriggerdefinition#struct-health): Health words of an actor motion state.
 - [animationtriggerdefinition struct Hit](Include--Common--animationtriggerdefinition#struct-hit): A hit delivered to an actor.
 - [animationtriggerdefinition struct Action](Include--Common--animationtriggerdefinition#struct-action): The motion state as a timed action uses it.
@@ -410,26 +408,16 @@ Page: [animationtriggerdefinition](Include--Common--animationtriggerdefinition)
 - [animationtriggerdefinition struct Descriptor](Include--Common--animationtriggerdefinition#struct-descriptor): An actor definition as damage handling reads it.
 - [animationtriggerdefinition struct Damageable](Include--Common--animationtriggerdefinition#struct-damageable): A level actor that takes damage.
 - [animationtriggerdefinition struct Cell](Include--Common--animationtriggerdefinition#struct-cell): The motion state as trigger range tests see it.
-- [animationtriggerdefinition struct Access_s32_40](Include--Common--animationtriggerdefinition#struct-access_s32_40): An actor definition as its value word is read.
-- [animationtriggerdefinition struct ActorActionDescriptor](Include--Common--animationtriggerdefinition#struct-actoractiondescriptor): An actor definition as timed action setup reads it.
 - [animationtriggerdefinition struct Half5324](Include--Common--animationtriggerdefinition#struct-half5324): A sound word split in halves, 0x5324 layout.
 - [animationtriggerdefinition struct Word5324](Include--Common--animationtriggerdefinition#struct-word5324): A sound word read whole or in halves, 0x5324 layout.
-- [animationtriggerdefinition struct Rec5324](Include--Common--animationtriggerdefinition#struct-rec5324): Activation settings in the 0x5324 layout.
-- [animationtriggerdefinition struct Hold5324](Include--Common--animationtriggerdefinition#struct-hold5324): An actor definition that carries the 0x5324 settings.
+- [animationtriggerdefinition struct Rec5324](Include--Common--animationtriggerdefinition#struct-rec5324): Activation settings: the head of the destructible settings.
+- [animationtriggerdefinition struct Hold5324](Include--Common--animationtriggerdefinition#struct-hold5324): An actor definition that carries the activation settings.
+- [animationtriggerdefinition struct Access_s32_40](Include--Common--animationtriggerdefinition#struct-access_s32_40): An actor definition as its value word is read.
 - [animationtriggerdefinition struct Pos5324](Include--Common--animationtriggerdefinition#struct-pos5324): An actor position as a vector or three words, 0x5324 layout.
 - [animationtriggerdefinition struct Obj5324](Include--Common--animationtriggerdefinition#struct-obj5324): A level actor as the 0x5324 activation reads it.
-- [animationtriggerdefinition struct Half54E0](Include--Common--animationtriggerdefinition#struct-half54e0): A sound word split in halves, 0x54E0 layout.
-- [animationtriggerdefinition struct Word54E0](Include--Common--animationtriggerdefinition#struct-word54e0): A sound word read whole or in halves, 0x54E0 layout.
-- [animationtriggerdefinition struct Rec54E0](Include--Common--animationtriggerdefinition#struct-rec54e0): Activation settings in the 0x54E0 layout.
-- [animationtriggerdefinition struct Hold54E0](Include--Common--animationtriggerdefinition#struct-hold54e0): An actor definition that carries the 0x54E0 settings.
-- [animationtriggerdefinition struct Pos54E0](Include--Common--animationtriggerdefinition#struct-pos54e0): An actor position as a vector or three words, 0x54E0 layout.
-- [animationtriggerdefinition struct Obj54E0](Include--Common--animationtriggerdefinition#struct-obj54e0): A level actor as the 0x54E0 activation reads it.
-- [animationtriggerdefinition struct SpawnDefinition](Include--Common--animationtriggerdefinition#struct-spawndefinition): What a spawner creates.
-- [animationtriggerdefinition struct SpawnDispatchDefinition](Include--Common--animationtriggerdefinition#struct-spawndispatchdefinition): A spawner definition with its spawn settings.
-- [animationtriggerdefinition struct SpawnDispatchActor](Include--Common--animationtriggerdefinition#struct-spawndispatchactor): A spawned level actor and its list link.
-- [animationtriggerdefinition struct SpawnDispatchObject](Include--Common--animationtriggerdefinition#struct-spawndispatchobject): A spawner level actor.
+- [animationtriggerdefinition struct SpawnDefinition](Include--Common--animationtriggerdefinition#struct-spawndefinition): Generator settings of a spawner: what it creates, how many and how often.
+- [animationtriggerdefinition struct ActorActionDescriptor](Include--Common--animationtriggerdefinition#struct-actoractiondescriptor): A spawner definition with its generator settings.
 - [animationtriggerdefinition struct SpawnDispatchOwner](Include--Common--animationtriggerdefinition#struct-spawndispatchowner): The motion state as spawners and damageable actors install their handlers.
-- [animationtriggerdefinition struct SpawnDispatchConfig](Include--Common--animationtriggerdefinition#struct-spawndispatchconfig): Game settings as spawn dispatch reads them.
 
 ## Include/Common/approachlocation.h
 
@@ -527,7 +515,8 @@ Page: [brain](Include--Common--brain)
 Page: [breakable_hits](Include--Common--breakable_hits)
 
 - [breakable_hits struct BreakableHitContext](Include--Common--breakable_hits#struct-breakablehitcontext): The level actor as hit handling reads it, with its team ids and hit counters.
-- [breakable_hits struct BreakableDefinition](Include--Common--breakable_hits#struct-breakabledefinition): An actor definition as breakable setup reads it.
+- [breakable_hits struct IntelligenceHead](Include--Common--breakable_hits#struct-intelligencehead): The leading words of an intelligence record, ahead of its type settings.
+- [breakable_hits struct BreakableDefinition](Include--Common--breakable_hits#struct-breakabledefinition): Definition of an action actor: the intelligence record head and its action settings.
 
 ## Include/Common/callback.h
 
@@ -719,16 +708,12 @@ Page: [gameplay_camera](Include--Common--gameplay_camera)
 
 Page: [gameplay_movement](Include--Common--gameplay_movement)
 
-- [gameplay_movement struct Shared_Model](Include--Common--gameplay_movement#struct-shared_model): No docblock yet.
-- [gameplay_movement struct Shared_StateInfo](Include--Common--gameplay_movement#struct-shared_stateinfo): No docblock yet.
-- [gameplay_movement struct Shared_Surface](Include--Common--gameplay_movement#struct-shared_surface): No docblock yet.
-- [gameplay_movement struct Shared_PickupDef](Include--Common--gameplay_movement#struct-shared_pickupdef): No docblock yet.
-- [gameplay_movement struct Shared_Pickup](Include--Common--gameplay_movement#struct-shared_pickup): No docblock yet.
-- [gameplay_movement struct Shared_CharInfo](Include--Common--gameplay_movement#struct-shared_charinfo): No docblock yet.
-- [gameplay_movement struct Shared_Profile](Include--Common--gameplay_movement#struct-shared_profile): No docblock yet.
-- [gameplay_movement struct Shared_Hud](Include--Common--gameplay_movement#struct-shared_hud): No docblock yet.
-- [gameplay_movement struct Shared_Shadow](Include--Common--gameplay_movement#struct-shared_shadow): No docblock yet.
-- [gameplay_movement struct Shared_Voice](Include--Common--gameplay_movement#struct-shared_voice): No docblock yet.
+- [gameplay_movement struct Shared_Model](Include--Common--gameplay_movement#struct-shared_model): The head of a level region as body movement reads it.
+- [gameplay_movement struct Shared_StateInfo](Include--Common--gameplay_movement#struct-shared_stateinfo): One movement state of a player: its handlers, flag word and animation.
+- [gameplay_movement struct RegionDamageWord](Include--Common--gameplay_movement#struct-regiondamageword): The death damage and second flag set of a level region, as one word.
+- [gameplay_movement struct Shared_PickupDef](Include--Common--gameplay_movement#struct-shared_pickupdef): Definition of a placed warp entrance: the intelligence record head and its warp settings.
+- [gameplay_movement struct Shared_Pickup](Include--Common--gameplay_movement#struct-shared_pickup): A placed warp entrance actor.
+- [gameplay_movement struct Shared_Profile](Include--Common--gameplay_movement#struct-shared_profile): A player profile as the profile menu reads its quantity.
 - [gameplay_movement strideSound](Include--Common--gameplay_movement#stridesound): Reads the sound value of a word table entry: the low half of the encoded word, sign extended.
 
 ## Include/Common/gameplay_reactions.h
@@ -1076,7 +1061,6 @@ Page: [multiplayeroptions](Include--Common--multiplayeroptions)
 - [multiplayeroptions struct PickupHealthActorDefinition](Include--Common--multiplayeroptions#struct-pickuphealthactordefinition): Pickup definition that carries a health half word.
 - [multiplayeroptions struct MovementDescriptor](Include--Common--multiplayeroptions#struct-movementdescriptor): Character definition as read by movement and pickup setup.
 - [multiplayeroptions struct DraftAimWeapon](Include--Common--multiplayeroptions#struct-draftaimweapon): Leading part of a weapon information record.
-- [multiplayeroptions struct HudTickerWords](Include--Common--multiplayeroptions#struct-hudtickerwords): Words the heads up display keeps in the player record beyond those the record names.
 
 ## Include/Common/name.h
 
@@ -1146,16 +1130,12 @@ Page: [numberpadscreen](Include--Common--numberpadscreen)
 
 Page: [obj](Include--Common--obj)
 
-- [obj struct TurretSetupState](Include--Common--obj#struct-turretsetupstate): No docblock yet.
-- [obj struct Obj](Include--Common--obj#struct-obj): No docblock yet.
-- [obj struct TurretPlayerRelation](Include--Common--obj#struct-turretplayerrelation): No docblock yet.
-- [obj struct Segment](Include--Common--obj#struct-segment): No docblock yet.
-- [obj struct Result](Include--Common--obj#struct-result): No docblock yet.
-- [obj struct CTurretIntelligence_t](Include--Common--obj#struct-cturretintelligence_t): No docblock yet.
-- [obj struct NavigationTrack](Include--Common--obj#struct-navigationtrack): No docblock yet.
-- [obj struct NavActor](Include--Common--obj#struct-navactor): No docblock yet.
-- [obj struct NavVec](Include--Common--obj#struct-navvec): No docblock yet.
-- [obj struct RotationObject](Include--Common--obj#struct-rotationobject): No docblock yet.
+- [obj struct TurretSetupState](Include--Common--obj#struct-turretsetupstate): Runtime state of a turret actor, from the start of its AI state.
+- [obj struct CTurretIntelligence_t](Include--Common--obj#struct-cturretintelligence_t): Turret intelligence settings, the turret part of an actor definition.
+- [obj struct NavigationTrack](Include--Common--obj#struct-navigationtrack): An actor definition as turrets and moving devices read it: the intelligence record head and its type settings.
+- [obj struct NavActor](Include--Common--obj#struct-navactor): A navigation actor seen as a player, a level actor or an owner record.
+- [obj struct NavVec](Include--Common--obj#struct-navvec): A navigation vector with a fourth word.
+- [obj struct RotationObject](Include--Common--obj#struct-rotationobject): A turret state as its mounting direction is read.
 - [obj struct WeaponEventSource](Include--Common--obj#struct-weaponeventsource): No docblock yet.
 
 ## Include/Common/objb.h
@@ -1598,7 +1578,6 @@ Page: [self](Include--Common--self)
 Page: [session_state](Include--Common--session_state)
 
 - [session_state struct MessageList](Include--Common--session_state#struct-messagelist): The open menus of one owner: an intrusive list of menu nodes and the slot the next menu takes.
-- [session_state struct RosterEntry](Include--Common--session_state#struct-rosterentry): Roster record of one player slot, 0x96 bytes apart.
 - [session_state struct Settings580](Include--Common--session_state#struct-settings580): The option bytes and eight player roster at the start of the game settings record.
 - [session_state struct GameRules](Include--Common--session_state#struct-gamerules): The match clock, limits, scores and frag tag and capture the flag state, laid out as CGameStatus.
 - [session_state struct GameSessionState](Include--Common--session_state#struct-gamesessionstate): The fallback camera message list, the globals up to the game settings and the settings record, as one run of memory.
@@ -3054,9 +3033,9 @@ Page: [teammenu](Include--Menu--teammenu)
 
 - [teammenu struct CBarrelWeapon_t](Include--Menu--teammenu#struct-cbarrelweapon_t): The weapon barrel (wheel) menu: CBarrel_t and CBarrelWeapon_t of the debug catalog.
 - [teammenu struct CBarrel_t](Include--Menu--teammenu#struct-cbarrel_t): The weapon wheel with its mode, timers, rotation, glow, 36 weapon slots and selection state.
-- [teammenu struct Item](Include--Menu--teammenu#struct-item): One drawn item of the team wheel with its slot, weapon, position, icon and size.
 - [teammenu struct TeamMenuSlot](Include--Menu--teammenu#struct-teammenuslot): One slot of the team wheel: its team, enabled state, angle, angular velocity and scale.
 - [teammenu struct TeamMenu](Include--Menu--teammenu#struct-teammenu): The team wheel menu: its phase, opening amount, spin, four slots, cursor and hover.
+- [teammenu struct Item](Include--Menu--teammenu#struct-item): One drawn item of the team wheel with its slot, weapon, position, icon and size.
 - [teammenu struct Entry](Include--Menu--teammenu#struct-entry): The wheel seen from one slot: offsetting the menu by a slot stride lands its team and enabled words.
 - [teammenu struct TeamMenuIcon](Include--Menu--teammenu#struct-teammenuicon): One icon of the team wheel with its slot, position, icon and size.
 - [teammenu struct MenuCteamselectDrawTeamWheel](Include--Menu--teammenu#struct-menucteamselectdrawteamwheel): The wheel as drawing reads it.
@@ -3467,8 +3446,7 @@ Page: [aim_types](Include--Weapons--aim_types)
 
 Page: [player_inventory](Include--Weapons--player_inventory)
 
-- [player_inventory struct WeaponStatus](Include--Weapons--player_inventory#struct-weaponstatus): Weapon status of a player.
-- [player_inventory struct WeaponPlayer](Include--Weapons--player_inventory#struct-weaponplayer): Player fields of the weapon inventory.
+- [player_inventory Achieve_EnableLevelWeapons](Include--Weapons--player_inventory#achieve_enablelevelweapons): Grants the weapons listed in the level data to a player.
 
 ## Include/Weapons/weapon_switch_actions.h
 

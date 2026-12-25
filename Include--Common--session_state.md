@@ -20,18 +20,6 @@ Behavior:
 
 - Head of the on-screen menu list, with its link offsets, live node count and list rotation.
 
-### struct RosterEntry
-
-```c
-struct RosterEntry
-```
-
-Roster record of one player slot, 0x96 bytes apart.
-
-Behavior:
-
-- Session code reads whether the slot is active and which team it plays for.
-
 ### struct Settings580
 
 ```c
@@ -77,5 +65,5 @@ None.
 ## Related
 
 - Uses: [gameplay_settings](Include--Common--gameplay_settings), [types](Include--types)
-- Used By: [game_session](Include--Common--game_session), [gameplay_camera](Include--Common--gameplay_camera), [runtime_declarations](Include--Common--runtime_declarations), [shared_optionsscreen](Include--Common--shared_optionsscreen), [textlayermetrics](Include--Common--textlayermetrics), [player_rules](Include--Game--player_rules), [menu_createmenufromparameters](Include--Menu--menu_createmenufromparameters), [nav](Source--Ai--nav)
+- Used By: [game_session](Include--Common--game_session), [gameplay_camera](Include--Common--gameplay_camera), [runtime_declarations](Include--Common--runtime_declarations), [shared_optionsscreen](Include--Common--shared_optionsscreen), [textlayermetrics](Include--Common--textlayermetrics), [player_rules](Include--Game--player_rules), [menu_createmenufromparameters](Include--Menu--menu_createmenufromparameters), [spawnai](Source--Ai--Devices--spawnai), [nav](Source--Ai--nav)
 - Related Blobs: none
