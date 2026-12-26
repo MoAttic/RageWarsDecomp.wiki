@@ -48,14 +48,6 @@ struct BarrelWordPair
 
 No docblock yet.
 
-### struct Location
-
-```c
-struct Location
-```
-
-No docblock yet.
-
 ### struct BarrelSequenceCursor
 
 ```c
@@ -834,6 +826,6 @@ Note: Despite their names, the two limit globals are passed as the sound volume.
 
 ## Related
 
-- Uses: [cbarrel_layouts](Include--Ai--cbarrel_layouts), [output](Include--Common--output), [route_chase_records](Include--Common--route_chase_records), [runtime_declarations](Include--Common--runtime_declarations), [sharedplayer](Include--Common--sharedplayer), [audio](Include--Engine--Audio--audio), [pak_load](Include--Menu--pak_load), [teammenu](Include--Menu--teammenu), [types](Include--types), [insthdr](Source--Engine--Instance--insthdr)
+- Uses: [cbarrel_layouts](Include--Ai--cbarrel_layouts), [output](Include--Common--output), [route_chase_records](Include--Common--route_chase_records), [runtime_declarations](Include--Common--runtime_declarations), [sharedplayer](Include--Common--sharedplayer), [audio](Include--Engine--Audio--audio), [pak_load](Include--Menu--pak_load), [teammenu](Include--Menu--teammenu), [Include/Render/movingai](Include--Render--movingai), [types](Include--types), [insthdr](Source--Engine--Instance--insthdr)
 - Used By: [turretai_layouts](Include--Ai--Enemies--turretai_layouts), [collision_ray](Include--Anim--collision_ray), [Source/Ai/player](Source--Ai--player), [events](Source--Engine--events), [Source/Engine/scene](Source--Engine--scene)
 - Related Blobs: none

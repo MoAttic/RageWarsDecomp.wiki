@@ -61,7 +61,7 @@ Parameters:
 ### Playerai_GetRouteCursorPoint
 
 ```c
-ApproachLocation *Playerai_GetRouteCursorPoint(Cursor *cursor);
+PathMotionWaypoint *Playerai_GetRouteCursorPoint(Cursor *cursor);
 ```
 
 Pointer hazard: Neither the route index nor the frame is range checked.
@@ -81,7 +81,7 @@ Returns: Pointer into the route's point table.
 ### Playerai_GetRouteCursorNextPoint
 
 ```c
-void *Playerai_GetRouteCursorNextPoint(Cursor *cursor);
+PathMotionWaypoint *Playerai_GetRouteCursorNextPoint(Cursor *cursor);
 ```
 
 Pointer hazard: Neither the route index nor the frame is range checked.
@@ -687,6 +687,6 @@ Note: At squared distance at or below g_playerForceMarkerMaximumDistance the uns
 
 ## Related
 
-- Uses: [Include/Achieve/achieve](Include--Achieve--achieve), [Include/Ai/Nav/Patrol/patrol](Include--Ai--Nav--Patrol--patrol), [Include/Ai/Weapon/weapon](Include--Ai--Weapon--weapon), [aiprofile](Include--Common--aiprofile), [animationtriggerdefinition](Include--Common--animationtriggerdefinition), [approachlocation](Include--Common--approachlocation), [gameplay_reactions](Include--Common--gameplay_reactions), [integerstate2c](Include--Common--integerstate2c), [menu_ui_providers](Include--Common--menu_ui_providers), [pakqueuestate](Include--Common--pakqueuestate), [player_score_table](Include--Common--player_score_table), [self](Include--Common--self), [shared_debugfield](Include--Common--shared_debugfield), [sharedplayer](Include--Common--sharedplayer), [vector4f](Include--Common--vector4f), [player_settings_text](Include--Menu--player_settings_text), [material_color_and_fog_views](Include--Render--material_color_and_fog_views), [rangenode](Include--Render--rangenode), [shared_reactioninteraction](Include--Render--shared_reactioninteraction), [weapon_switch_actions](Include--Weapons--weapon_switch_actions), [types](Include--types), [cteamselect](Source--Ai--cteamselect), [player_updateplayercamera](Source--Ai--player_updateplayercamera), [contpad](Source--Engine--contpad), [Source/Engine/session](Source--Engine--session), [pakinterfacescreen](Source--Ui--Tsmos--Screens--pakinterfacescreen)
+- Uses: [Include/Achieve/achieve](Include--Achieve--achieve), [Include/Ai/Nav/Patrol/patrol](Include--Ai--Nav--Patrol--patrol), [Include/Ai/Weapon/weapon](Include--Ai--Weapon--weapon), [aiprofile](Include--Common--aiprofile), [animationtriggerdefinition](Include--Common--animationtriggerdefinition), [approachlocation](Include--Common--approachlocation), [gameplay_reactions](Include--Common--gameplay_reactions), [integerstate2c](Include--Common--integerstate2c), [menu_ui_providers](Include--Common--menu_ui_providers), [pakqueuestate](Include--Common--pakqueuestate), [player_score_table](Include--Common--player_score_table), [self](Include--Common--self), [shared_debugfield](Include--Common--shared_debugfield), [sharedplayer](Include--Common--sharedplayer), [vector4f](Include--Common--vector4f), [player_settings_text](Include--Menu--player_settings_text), [material_color_and_fog_views](Include--Render--material_color_and_fog_views), [Include/Render/movingai](Include--Render--movingai), [rangenode](Include--Render--rangenode), [shared_reactioninteraction](Include--Render--shared_reactioninteraction), [weapon_switch_actions](Include--Weapons--weapon_switch_actions), [types](Include--types), [cteamselect](Source--Ai--cteamselect), [player_updateplayercamera](Source--Ai--player_updateplayercamera), [contpad](Source--Engine--contpad), [Source/Engine/session](Source--Engine--session), [pakinterfacescreen](Source--Ui--Tsmos--Screens--pakinterfacescreen)
 - Used By: [Source/Ai/player](Source--Ai--player)
 - Related Blobs: none

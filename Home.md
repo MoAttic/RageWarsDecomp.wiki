@@ -99,7 +99,7 @@
   - [channel_set](Include--Common--channel_set): 3 types, 0 functions
   - [characterselectionroot](Include--Common--characterselectionroot): 3 types, 0 functions
   - [cheatcode](Include--Common--cheatcode): 3 types, 0 functions
-  - [colorentry](Include--Common--colorentry): 2 types, 0 functions
+  - [colorentry](Include--Common--colorentry): 1 type, 0 functions
   - [compressed_sequence_and_event_views](Include--Common--compressed_sequence_and_event_views): 6 types, 0 functions
   - [contreadformat](Include--Common--contreadformat): 6 types, 0 functions
   - [ctx](Include--Common--ctx): 2 types, 0 functions
@@ -215,7 +215,7 @@
   - [shared_scratch](Include--Common--shared_scratch): 1 type, 0 functions
   - [sharedplayer](Include--Common--sharedplayer): 9 types, 0 functions
   - [sky_layers](Include--Common--sky_layers): 3 types, 0 functions
-  - [small_records](Include--Common--small_records): 17 types, 0 functions
+  - [small_records](Include--Common--small_records): 16 types, 0 functions
   - [snapshot_actor](Include--Common--snapshot_actor): 3 types, 0 functions
   - [sound_player_parameter_events](Include--Common--sound_player_parameter_events): 3 types, 0 functions
   - [soundvoicepool](Include--Common--soundvoicepool): 8 types, 0 functions
@@ -372,7 +372,7 @@
 - Render
   - [animation_frame_and_ribbon_views](Include--Render--animation_frame_and_ribbon_views): 2 types, 0 functions
   - [material_color_and_fog_views](Include--Render--material_color_and_fog_views): 4 types, 0 functions
-  - [movingai](Include--Render--movingai): 3 types, 0 functions
+  - [movingai](Include--Render--movingai): 4 types, 0 functions
   - [particle_spawninterpolatedtrail](Include--Render--particle_spawninterpolatedtrail): 2 types, 0 functions
   - [player_controller_reset_views](Include--Render--player_controller_reset_views): 3 types, 0 functions
   - [rangenode](Include--Render--rangenode): 5 types, 0 functions
@@ -434,7 +434,7 @@
   - [match_qualifies](Source--Achieve--match_qualifies): 0 types, 3 functions
   - [results](Source--Achieve--results): 0 types, 15 functions
 - Ai
-  - [cbarrel](Source--Ai--cbarrel): 8 types, 38 functions
+  - [cbarrel](Source--Ai--cbarrel): 7 types, 38 functions
   - [cteamselect](Source--Ai--cteamselect): 7 types, 21 functions
   - [earlier_weapon_requirements](Source--Ai--earlier_weapon_requirements): 1 type, 0 functions
   - [early_actor_states](Source--Ai--early_actor_states): 1 type, 0 functions
@@ -513,7 +513,7 @@
   - [ppdecom](Source--Engine--ppdecom): 0 types, 2 functions
   - [resource_sort](Source--Engine--resource_sort): 0 types, 2 functions
   - [rumble](Source--Engine--rumble): 2 types, 13 functions
-  - [scene](Source--Engine--scene): 9 types, 118 functions
+  - [scene](Source--Engine--scene): 8 types, 118 functions
   - [sched](Source--Engine--sched): 0 types, 6 functions
   - [session](Source--Engine--session): 6 types, 146 functions
   - [simppool](Source--Engine--simppool): 0 types, 2 functions
