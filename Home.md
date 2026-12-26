@@ -724,4 +724,9 @@
 - [PointerWidthHazardsOverlaysThree](PointerWidthHazardsOverlaysThree)
 - [PointerWidthHazardsOverlaysTwo](PointerWidthHazardsOverlaysTwo)
 - [PointerWidthHazardsStrides](PointerWidthHazardsStrides)
+- [UiTransitionsAlgorithms](UiTransitionsAlgorithms)
+- [UiTransitionsCurves](UiTransitionsCurves)
+- [UiTransitionsElements](UiTransitionsElements)
+- [UiTransitionsSpec](UiTransitionsSpec)
+- [UiTransitionsStationary](UiTransitionsStationary)
 <!-- cakeunbake:modules:end -->
