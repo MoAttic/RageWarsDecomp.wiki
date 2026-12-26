@@ -8,17 +8,17 @@ Source: `Include/Common/level.h`
 
 ## Data
 
-### struct ItemOvlSceneDispatchSelectedEntityKinds
+### struct Level
 
 ```c
-struct ItemOvlSceneDispatchSelectedEntityKinds
+struct Level
 ```
 
-World trigger whose activation code selects dispatch.
+World record whose trigger tables are dispatched.
 
 Behavior:
 
-- Only activation codes 1, 2, 4 and 10 MUST be dispatched at load.
+- Both record arrays MUST be walked by their matching counts.
 
 ## Functions
 

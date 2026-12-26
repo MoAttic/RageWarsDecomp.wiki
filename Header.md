@@ -827,7 +827,7 @@ Page: [lens_flare](Include--Common--lens_flare)
 
 Page: [Include/Common/level](Include--Common--level)
 
-- [Include/Common/level struct ItemOvlSceneDispatchSelectedEntityKinds](Include--Common--level#struct-itemovlscenedispatchselectedentitykinds): World trigger whose activation code selects dispatch.
+- [Include/Common/level struct Level](Include--Common--level#struct-level): World record whose trigger tables are dispatched.
 
 ## Include/Common/level_actor.h
 
@@ -874,7 +874,7 @@ Page: [listheader](Include--Common--listheader)
 - [listheader struct ListHeader](Include--Common--listheader#struct-listheader): No docblock yet.
 - [listheader struct Lists18](Include--Common--listheader#struct-lists18): No docblock yet.
 - [listheader struct WeightedTable](Include--Common--listheader#struct-weightedtable): No docblock yet.
-- [listheader struct Trigger](Include--Common--listheader#struct-trigger): No docblock yet.
+- [listheader struct Trigger](Include--Common--listheader#struct-trigger): The 20 byte trigger record of a level, also the record a solid face is stored in.
 
 ## Include/Common/listnode.h
 
@@ -1755,7 +1755,6 @@ Page: [timing_world](Include--Common--timing_world)
 Page: [track_spline](Include--Common--track_spline)
 
 - [track_spline struct TrackTimedItemEvent](Include--Common--track_spline#struct-tracktimeditemevent): No docblock yet.
-- [track_spline struct TriggerStateBitDescriptor](Include--Common--track_spline#struct-triggerstatebitdescriptor): No docblock yet.
 - [track_spline struct TrackOverlayNamedEntry](Include--Common--track_spline#struct-trackoverlaynamedentry): No docblock yet.
 - [track_spline struct SplineNode](Include--Common--track_spline#struct-splinenode): No docblock yet.
 - [track_spline struct Spline](Include--Common--track_spline#struct-spline): No docblock yet.
@@ -1844,7 +1843,6 @@ Page: [world](Include--Common--world)
 
 - [world struct BitReader](Include--Common--world#struct-bitreader): No docblock yet.
 - [world struct ResourceBitGrid](Include--Common--world#struct-resourcebitgrid): No docblock yet.
-- [world struct WorldTrigger](Include--Common--world#struct-worldtrigger): No docblock yet.
 - [world struct SceneResourceSixWordRecord](Include--Common--world#struct-sceneresourcesixwordrecord): No docblock yet.
 - [world struct WorldSectorExtent](Include--Common--world#struct-worldsectorextent): No docblock yet.
 - [world struct WorldSector](Include--Common--world#struct-worldsector): No docblock yet.
@@ -2403,7 +2401,6 @@ Page: [lighting](Source--Engine--lighting)
 Page: [link](Source--Engine--link)
 
 - [link struct LitModelObject](Source--Engine--link#struct-litmodelobject): The model object of a lit model resource, a vertex count and the vertices that follow it.
-- [link struct LinkTriggerRecord](Source--Engine--link#struct-linktriggerrecord): Trigger record as the sound triggers read it.
 
 ## Include/Engine/map.h
 
@@ -2883,7 +2880,6 @@ Page: [pak_load](Include--Menu--pak_load)
 - [pak_load rw_pak_other_note_dialog](Include--Menu--pak_load#rw_pak_other_note_dialog): Returns the dialog shown for a note of another game.
 - [pak_load rw_pak_load_error_dialog](Include--Menu--pak_load#rw_pak_load_error_dialog): Returns the dialog shown when loading failed.
 - [pak_load rw_pak_loaded_profile](Include--Menu--pak_load#rw_pak_loaded_profile): Returns the loaded profile record.
-- [pak_load struct Dialog](Include--Menu--pak_load#struct-dialog): A pak dialog with its entry table, callbacks, position and value: the definition a menu is built from.
 
 ## Include/Menu/pak_preview_views.h
 
@@ -3063,7 +3059,6 @@ Page: [render_buffer_resources](Include--Ovlgame--render_buffer_resources)
 
 Page: [scene_dispatchandrecyclequeuedtriggers](Include--Ovlgame--scene_dispatchandrecyclequeuedtriggers)
 
-- [scene_dispatchandrecyclequeuedtriggers struct Level](Include--Ovlgame--scene_dispatchandrecyclequeuedtriggers#struct-level): World record whose trigger tables are dispatched.
 - [scene_dispatchandrecyclequeuedtriggers struct SceneFrameItemBank](Include--Ovlgame--scene_dispatchandrecyclequeuedtriggers#struct-sceneframeitembank): Bank of frame item references.
 - [scene_dispatchandrecyclequeuedtriggers struct Ent](Include--Ovlgame--scene_dispatchandrecyclequeuedtriggers#struct-ent): Actor definition record scaled after unpacking.
 - [scene_dispatchandrecyclequeuedtriggers struct ParticleEffectRelocationFrame](Include--Ovlgame--scene_dispatchandrecyclequeuedtriggers#struct-particleeffectrelocationframe): Point set of a route whose frames carry item references.
@@ -3198,7 +3193,6 @@ Page: [scene_updateanddrawworld](Include--Scene--scene_updateanddrawworld)
 
 - [scene_updateanddrawworld struct FloorGrid](Include--Scene--scene_updateanddrawworld#struct-floorgrid): Grid of floor cells.
 - [scene_updateanddrawworld struct FloorPolygonTable](Include--Scene--scene_updateanddrawworld#struct-floorpolygontable): Counted polygon records in model resource section 2.
-- [scene_updateanddrawworld struct Entity](Include--Scene--scene_updateanddrawworld#struct-entity): A 20 byte load time trigger record, laid out like Trigger with its last byte in use.
 - [scene_updateanddrawworld struct GridAxisSection](Include--Scene--scene_updateanddrawworld#struct-gridaxissection): One axis of the floor grid.
 - [scene_updateanddrawworld struct WorldSectorExtentTable](Include--Scene--scene_updateanddrawworld#struct-worldsectorextenttable): Table of world sector extents.
 - [scene_updateanddrawworld struct ScenePropSection](Include--Scene--scene_updateanddrawworld#struct-scenepropsection): Section of scene props.

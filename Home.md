@@ -227,7 +227,7 @@
   - [texture](Include--Common--texture): 1 type, 0 functions
   - [texture_request](Include--Common--texture_request): 0 types, 2 functions
   - [timing_world](Include--Common--timing_world): 2 types, 0 functions
-  - [track_spline](Include--Common--track_spline): 10 types, 0 functions
+  - [track_spline](Include--Common--track_spline): 9 types, 0 functions
   - [track_transform_keys](Include--Common--track_transform_keys): 3 types, 0 functions
   - [trigger_and_float_value_operations](Include--Common--trigger_and_float_value_operations): 0 types, 1 function
   - [vector](Include--Common--vector): 1 type, 0 functions
@@ -236,7 +236,7 @@
   - [weapon_marker_and_profile_views](Include--Common--weapon_marker_and_profile_views): 4 types, 0 functions
   - [weapon_unlock_presets](Include--Common--weapon_unlock_presets): 2 types, 0 functions
   - [widget_tree](Include--Common--widget_tree): 11 types, 0 functions
-  - [world](Include--Common--world): 9 types, 0 functions
+  - [world](Include--Common--world): 8 types, 0 functions
   - [worldsortentry](Include--Common--worldsortentry): 5 types, 0 functions
 - Data
   - [g_unlockgatedlistscreen](Include--Data--g_unlockgatedlistscreen): 1 type, 0 functions
@@ -323,7 +323,7 @@
   - [optioneditstate](Include--Menu--optioneditstate): 3 types, 0 functions
   - [options_types](Include--Menu--options_types): 1 type, 0 functions
   - [pak_directory_views](Include--Menu--pak_directory_views): 1 type, 0 functions
-  - [pak_load](Include--Menu--pak_load): 1 type, 13 functions
+  - [pak_load](Include--Menu--pak_load): 0 types, 13 functions
   - [pak_preview_views](Include--Menu--pak_preview_views): 1 type, 0 functions
   - [pak_profile_prompt_views](Include--Menu--pak_profile_prompt_views): 6 types, 0 functions
   - [pak_prompt_lines](Include--Menu--pak_prompt_lines): 1 type, 0 functions
@@ -360,7 +360,7 @@
   - [ovlgame_initializeplayerpool](Include--Ovlgame--ovlgame_initializeplayerpool): 2 types, 0 functions
   - [player_layouts](Include--Ovlgame--player_layouts): 1 type, 0 functions
   - [render_buffer_resources](Include--Ovlgame--render_buffer_resources): 1 type, 0 functions
-  - [scene_dispatchandrecyclequeuedtriggers](Include--Ovlgame--scene_dispatchandrecyclequeuedtriggers): 6 types, 1 function
+  - [scene_dispatchandrecyclequeuedtriggers](Include--Ovlgame--scene_dispatchandrecyclequeuedtriggers): 5 types, 1 function
 - Pakinterfacescreen
   - [ovl1_j](Include--Pakinterfacescreen--ovl1_j): 1 type, 0 functions
 - Pickup
@@ -383,7 +383,7 @@
 - Resmgr
   - [resmgr_string_memory](Include--Resmgr--resmgr_string_memory): 1 type, 0 functions
 - Scene
-  - [scene_updateanddrawworld](Include--Scene--scene_updateanddrawworld): 6 types, 0 functions
+  - [scene_updateanddrawworld](Include--Scene--scene_updateanddrawworld): 5 types, 0 functions
   - [sceneprimaryactors](Include--Scene--sceneprimaryactors): 1 type, 0 functions
   - [simple_instance_record](Include--Scene--simple_instance_record): 1 type, 0 functions
 - Sched
@@ -505,7 +505,7 @@
   - [graphics_math](Source--Engine--graphics_math): 1 type, 109 functions
   - [gregion](Source--Engine--gregion): 1 type, 31 functions
   - [lighting](Source--Engine--lighting): 11 types, 11 functions
-  - [link](Source--Engine--link): 2 types, 5 functions
+  - [link](Source--Engine--link): 1 type, 5 functions
   - [lists](Source--Engine--lists): 0 types, 13 functions
   - [map](Source--Engine--map): 1 type, 2 functions
   - [mattable](Source--Engine--mattable): 1 type, 2 functions

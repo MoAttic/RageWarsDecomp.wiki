@@ -45,7 +45,7 @@ Returns: Pointer to the global game settings.
 ### rw_pak_no_space_dialog
 
 ```c
-static __inline__ char *rw_pak_no_space_dialog(void);
+static __inline__ struct MenuBuildDefinition *rw_pak_no_space_dialog(void);
 ```
 
 Returns the dialog text shown when the Controller Pak has no space.
@@ -55,7 +55,7 @@ Returns: The dialog text.
 ### rw_pak_save_success_dialog
 
 ```c
-static __inline__ char *rw_pak_save_success_dialog(void);
+static __inline__ struct MenuBuildDefinition *rw_pak_save_success_dialog(void);
 ```
 
 Returns the dialog text shown after a successful save.
@@ -65,7 +65,7 @@ Returns: The dialog text.
 ### rw_pak_save_error_dialog
 
 ```c
-static __inline__ char *rw_pak_save_error_dialog(void);
+static __inline__ struct MenuBuildDefinition *rw_pak_save_error_dialog(void);
 ```
 
 Returns the dialog text shown after a failed save.
@@ -86,6 +86,6 @@ Returns: Pointer to the note header view.
 
 ## Related
 
-- Uses: [note_state](Include--Common--note_state), [runtime_declarations](Include--Common--runtime_declarations), [shared_gameslot](Include--Common--shared_gameslot), [pakinterfacescreen](Source--Ui--Tsmos--Screens--pakinterfacescreen)
+- Uses: [note_state](Include--Common--note_state), [runtime_declarations](Include--Common--runtime_declarations), [shared_gameslot](Include--Common--shared_gameslot), [built_menu](Include--Menu--built_menu), [pakinterfacescreen](Source--Ui--Tsmos--Screens--pakinterfacescreen)
 - Used By: [snapshot](Source--Menu--Pak--snapshot), [timer](Source--Menu--Pak--timer), [pakinterfacescreen](Source--Ui--Tsmos--Screens--pakinterfacescreen)
 - Related Blobs: none

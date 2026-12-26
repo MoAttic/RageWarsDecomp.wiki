@@ -471,6 +471,6 @@ Returns: 1 for kind 1 with subkind 5, kind 9 with 4, or kind 10 with 3; otherwis
 
 ## Related
 
-- Uses: [menu_item_views](Include--Menu--menu_item_views), [pak_directory_views](Include--Menu--pak_directory_views), [teammenu](Include--Menu--teammenu), [track_drawtrackoverlay](Include--Track--track_drawtrackoverlay), [Source/Engine/session](Source--Engine--session)
+- Uses: [listheader](Include--Common--listheader), [menu_item_views](Include--Menu--menu_item_views), [pak_directory_views](Include--Menu--pak_directory_views), [teammenu](Include--Menu--teammenu), [track_drawtrackoverlay](Include--Track--track_drawtrackoverlay), [Source/Engine/session](Source--Engine--session)
 - Used By: none
 - Related Blobs: none

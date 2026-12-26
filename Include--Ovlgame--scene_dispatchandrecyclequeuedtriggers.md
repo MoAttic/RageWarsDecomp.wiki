@@ -8,18 +8,6 @@ Source: `Include/Ovlgame/scene_dispatchandrecyclequeuedtriggers.h`
 
 ## Data
 
-### struct Level
-
-```c
-struct Level
-```
-
-World record whose trigger tables are dispatched.
-
-Behavior:
-
-- Both record arrays MUST be walked by their matching counts.
-
 ### struct SceneFrameItemBank
 
 ```c

@@ -32,18 +32,6 @@ Behavior:
 
 - Region grid state of 0x25C bytes filled by Visdata_DecodeRegionGrid. It holds a bit reader, the grid origin, the last cell lookup and one signed code per cell of a 17x17 grid.
 
-### struct WorldTrigger
-
-```c
-struct WorldTrigger
-```
-
-No docblock yet.
-
-Behavior:
-
-- World trigger record with coordinates, lifetime, flags, kind, state, mode and the visibility group bit index.
-
 ### struct SceneResourceSixWordRecord
 
 ```c
@@ -125,5 +113,5 @@ None.
 ## Related
 
 - Uses: [effect_slot_pool](Include--Common--effect_slot_pool), [navigation_graph](Include--Common--navigation_graph), [Include/Common/results](Include--Common--results), [scene_switch](Include--Common--scene_switch), [shared_particleinstance](Include--Common--shared_particleinstance), [sharedplayer](Include--Common--sharedplayer), [ovlgame_initializedynamiclightpool](Include--Ovlgame--ovlgame_initializedynamiclightpool), [types](Include--types), [map](Source--Engine--map)
-- Used By: [animation_pool](Include--Common--animation_pool), [colorentry](Include--Common--colorentry), [game_session](Include--Common--game_session), [Include/Common/level](Include--Common--level), [polycol_tracegeometry](Include--Engine--Unicol--Polycol--polycol_tracegeometry), [scene_dispatchandrecyclequeuedtriggers](Include--Ovlgame--scene_dispatchandrecyclequeuedtriggers), [scene_updateanddrawworld](Include--Scene--scene_updateanddrawworld), [actionai](Source--Ai--Devices--actionai), [actionhit](Source--Ai--Devices--actionhit), [damageai](Source--Ai--Devices--damageai), [Source/Ai/Devices/movingai](Source--Ai--Devices--movingai), [playermatrix](Source--Ai--Devices--playermatrix), [spawnai](Source--Ai--Devices--spawnai), [turretai](Source--Ai--Enemies--turretai), [instcol](Source--Engine--Unicol--instcol), [link](Source--Engine--link), [Source/Engine/scene](Source--Engine--scene), [Source/Ovlgame/scene](Source--Ovlgame--scene)
+- Used By: [animation_pool](Include--Common--animation_pool), [colorentry](Include--Common--colorentry), [game_session](Include--Common--game_session), [Include/Common/level](Include--Common--level), [polycol_tracegeometry](Include--Engine--Unicol--Polycol--polycol_tracegeometry), [scene_dispatchandrecyclequeuedtriggers](Include--Ovlgame--scene_dispatchandrecyclequeuedtriggers), [scene_updateanddrawworld](Include--Scene--scene_updateanddrawworld), [actionai](Source--Ai--Devices--actionai), [actionhit](Source--Ai--Devices--actionhit), [damageai](Source--Ai--Devices--damageai), [Source/Ai/Devices/movingai](Source--Ai--Devices--movingai), [playermatrix](Source--Ai--Devices--playermatrix), [spawnai](Source--Ai--Devices--spawnai), [turretai](Source--Ai--Enemies--turretai), [instcol](Source--Engine--Unicol--instcol), [link](Source--Engine--link), [Source/Engine/scene](Source--Engine--scene), [Source/Menu/level](Source--Menu--level), [Source/Ovlgame/scene](Source--Ovlgame--scene)
 - Related Blobs: none
